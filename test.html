@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DzahX 3STEP LISTENING video list." />
+  <title>3STEP LISTENING | DzahX</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #030303;
+      --panel: #111113;
+      --panel-strong: #18181b;
+      --line: rgba(255, 255, 255, 0.14);
+      --text: #f7f7f2;
+      --muted: #b7b7aa;
+      --accent: #e9ff2f;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(circle at 50% -8%, rgba(233, 255, 47, 0.18), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    }
+
+    main {
+      width: min(100% - 28px, 760px);
+      margin: 0 auto;
+      padding: 36px 0 52px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 9vw, 52px);
+      line-height: 1;
+    }
+
+    .intro { margin: 0 0 26px; color: var(--muted); line-height: 1.6; }
+    .videos { display: grid; gap: 22px; }
+
+    .video-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--panel);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+    }
+
+    .thumbnail-link {
+      position: relative;
+      display: block;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--panel-strong);
+    }
+
+    .thumbnail {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      transition: transform 180ms ease;
+    }
+
+    .play-mark {
+      position: absolute;
+      inset: 50% auto auto 50%;
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: rgba(3, 3, 3, 0.82);
+      color: var(--accent);
+      font-size: 24px;
+      transform: translate(-50%, -50%);
+    }
+
+    .video-info { display: grid; gap: 12px; padding: 18px; }
+    .video-info h2 { margin: 0; font-size: 20px; line-height: 1.4; }
+    .video-info h2 a { color: var(--text); text-decoration: none; }
+
+    .published {
+      margin: 0;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .summary {
+      display: -webkit-box;
+      overflow: hidden;
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+    }
+
+    .chapters { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 2px; }
+
+    .chapter-button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 9px 12px;
+      border: 1px solid rgba(233, 255, 47, 0.35);
+      border-radius: 8px;
+      background: var(--panel-strong);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.3;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .status { color: var(--muted); }
+    .error { color: #ff7b9f; }
+
+    @media (hover: hover) {
+      .thumbnail-link:hover .thumbnail { transform: scale(1.025); }
+      .chapter-button:hover { border-color: var(--accent); }
+    }
+
+    @media (min-width: 680px) {
+      main { padding-top: 52px; }
+      .video-info { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>3STEP LISTENING</h1>
+    <p id="intro" class="intro">動画を読み込んでいます…</p>
+    <section id="videos" class="videos" aria-live="polite"></section>
+  </main>
+
+  <script>
+    const videosElement = document.querySelector("#videos");
+    const introElement = document.querySelector("#intro");
+
+    function getThumbnail(video) {
+      const thumbnails = video.thumbnails || {};
+      return thumbnails.maxres?.url
+        || thumbnails.standard?.url
+        || thumbnails.high?.url
+        || thumbnails.medium?.url
+        || thumbnails.default?.url
+        || `https://i.ytimg.com/vi/${encodeURIComponent(video.videoId)}/hqdefault.jpg`;
+    }
+
+    function getSummary(description = "") {
+      const chapterLine = /^\s*(?:\d{1,2}:)?\d{1,2}:\d{2}(?:\s+|\s*[-–—]\s*)/;
+      const markerLine = /学生意見発表風|DJ風|講演会風/;
+      const summary = description
+        .split(/\r?\n/)
+        .map((line) => line.trim())
+        .filter((line) => line && !chapterLine.test(line) && !markerLine.test(line))
+        .join(" ");
+
+      return summary || "3STEP LISTENING の動画です。";
+    }
+
+    function createVideoCard(video) {
+      const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(video.videoId)}`;
+      const article = document.createElement("article");
+      article.className = "video-card";
+
+      const thumbnailLink = document.createElement("a");
+      thumbnailLink.className = "thumbnail-link";
+      thumbnailLink.href = watchUrl;
+      thumbnailLink.target = "_blank";
+      thumbnailLink.rel = "noopener noreferrer";
+      thumbnailLink.setAttribute("aria-label", `${video.title}をYouTubeで見る`);
+
+      const image = document.createElement("img");
+      image.className = "thumbnail";
+      image.src = getThumbnail(video);
+      image.alt = `${video.title}のサムネイル`;
+      image.loading = "lazy";
+      image.decoding = "async";
+
+      const playMark = document.createElement("span");
+      playMark.className = "play-mark";
+      playMark.setAttribute("aria-hidden", "true");
+      playMark.textContent = "▶";
+      thumbnailLink.append(image, playMark);
+
+      const info = document.createElement("div");
+      info.className = "video-info";
+
+      const title = document.createElement("h2");
+      const titleLink = document.createElement("a");
+      titleLink.href = watchUrl;
+      titleLink.target = "_blank";
+      titleLink.rel = "noopener noreferrer";
+      titleLink.textContent = video.title;
+      title.append(titleLink);
+
+      const published = document.createElement("p");
+      published.className = "published";
+      published.textContent = new Intl.DateTimeFormat("ja-JP", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+      }).format(new Date(video.publishedAt));
+
+      const summary = document.createElement("p");
+      summary.className = "summary";
+      summary.textContent = getSummary(video.description);
+
+      const chapters = document.createElement("nav");
+      chapters.className = "chapters";
+      chapters.setAttribute("aria-label", `${video.title}のチャプター`);
+
+      (video.chapters || []).forEach((chapter) => {
+        const chapterLink = document.createElement("a");
+        chapterLink.className = "chapter-button";
+        chapterLink.href = `${watchUrl}&t=${Number(chapter.startSeconds) || 0}s`;
+        chapterLink.target = "_blank";
+        chapterLink.rel = "noopener noreferrer";
+        chapterLink.textContent = `${chapter.timestamp} ${chapter.title}`;
+        chapters.append(chapterLink);
+      });
+
+      info.append(title, published, summary);
+      if (chapters.childElementCount > 0) info.append(chapters);
+      article.append(thumbnailLink, info);
+      return article;
+    }
+
+    fetch("./videos.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((videos) => {
+        introElement.textContent = `${videos.length}本の3step動画`;
+        videosElement.replaceChildren(...videos.map(createVideoCard));
+      })
+      .catch((error) => {
+        introElement.textContent = "動画データを読み込めませんでした。";
+        const message = document.createElement("p");
+        message.className = "error";
+        message.textContent = `読み込みエラー: ${error.message}`;
+        videosElement.replaceChildren(message);
+      });
+  </script>
+</body>
+</html>
