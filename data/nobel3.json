@@ -1,0 +1,24 @@
+{
+  "title": "Nobel 3",
+  "description": "21世紀のノーベル賞をテーマに学ぶ、大学入試向けEasy Listeningシリーズ。",
+  "themes": [
+    {
+      "title": "大学入試 Easy Listening Nobel Physics: 21st Century",
+      "description": "21世紀のノーベル物理学賞を題材に、英語のリスニングを学びます。",
+      "videoUrl": "https://youtu.be/a2SL4B3cRjQ",
+      "scriptUrl": "https://booth.pm/ja/items/8231356"
+    },
+    {
+      "title": "大学入試 Easy Listening Nobel Chemistry: 21st Century",
+      "description": "21世紀のノーベル化学賞を題材に、英語のリスニングを学びます。",
+      "videoUrl": "https://youtu.be/tZ8bGSfob48",
+      "scriptUrl": "https://booth.pm/ja/items/8231371"
+    },
+    {
+      "title": "大学入試 Easy Listening Nobel Physiology or Medicine: 21st Century",
+      "description": "21世紀のノーベル生理学・医学賞を題材に、英語のリスニングを学びます。",
+      "videoUrl": "https://youtu.be/stcPWcibkOY",
+      "scriptUrl": "https://booth.pm/ja/items/8231386"
+    }
+  ]
+}
