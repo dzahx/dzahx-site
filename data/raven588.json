@@ -1,0 +1,11 @@
+{
+  "seriesTitle": "RAVEN588",
+  "description": "朗読・楽曲・カラオケ・PVでめぐる、RAVEN588の5本シリーズ。",
+  "videos": [
+    { "title": "RAVEN588 朗読版", "description": "物語の世界を声でたどる朗読バージョン。", "url": "https://youtu.be/ZucY2IQ1qPE" },
+    { "title": "RAVEN588 all songs", "description": "RAVEN588の楽曲をまとめて楽しめるオールソング版。", "url": "https://youtu.be/wUMwCI202XI" },
+    { "title": "RAVEN588 からおけ1", "description": "歌って楽しむためのカラオケ・パート1。", "url": "https://youtu.be/U9aMTJWnt4s" },
+    { "title": "RAVEN588 からおけ2", "description": "シリーズ後半を歌えるカラオケ・パート2。", "url": "https://youtu.be/uYDv5wEI6Cs" },
+    { "title": "RAVEN588 PV", "description": "RAVEN588の世界を映像で味わうプロモーションビデオ。", "url": "https://youtu.be/xXrTz-nOlLA" }
+  ]
+}
