@@ -77,6 +77,14 @@
         inset 0 0 70px rgba(255, 255, 255, 0.06);
     }
 
+    .logo-lockup {
+      display: grid;
+      justify-items: center;
+      gap: clamp(14px, 4vw, 20px);
+      width: 100%;
+      text-align: center;
+    }
+
     .logo {
       margin: 0;
       color: var(--text);
@@ -88,6 +96,36 @@
         0 0 22px rgba(233, 255, 47, 0.4),
         4px 0 0 rgba(0, 215, 255, 0.52),
         -4px 0 0 rgba(255, 77, 157, 0.44);
+    }
+
+    .logo-subtitle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(8px, 2.8vw, 14px);
+      width: min(72%, 250px);
+      margin: 0;
+      color: rgba(247, 247, 242, 0.88);
+      font-size: clamp(12px, 4vw, 17px);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: 0.16em;
+      white-space: nowrap;
+      text-shadow: 0 0 10px rgba(0, 215, 255, 0.46), 0 0 18px rgba(233, 255, 47, 0.2);
+    }
+
+    .logo-subtitle::before,
+    .logo-subtitle::after {
+      flex: 1 1 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(0, 215, 255, 0.85));
+      box-shadow: 0 0 7px rgba(0, 215, 255, 0.62);
+      content: "";
+    }
+
+    .logo-subtitle::after {
+      background: linear-gradient(90deg, rgba(233, 255, 47, 0.85), transparent);
+      box-shadow: 0 0 7px rgba(233, 255, 47, 0.52);
     }
 
     .tagline {
@@ -212,7 +250,10 @@
   <main class="page">
     <header class="hero" aria-label="DzahX">
       <div class="logo-mark">
-        <h1 class="logo">DzahX</h1>
+        <div class="logo-lockup">
+          <h1 class="logo">DzahX</h1>
+          <p class="logo-subtitle">Cyber 予備校</p>
+        </div>
       </div>
       <p class="tagline">Official links, music projects, materials, and related worlds.</p>
     </header>
