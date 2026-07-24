@@ -1,0 +1,36 @@
+{
+  "title": "RW1052 VERB",
+  "description": "動詞を朗読・リズム・韻・カラオケで身につける学習シリーズ。",
+  "sections": [
+    {
+      "id": "reading",
+      "title": "朗読版",
+      "description": "動詞を語尾分類順に確認できる朗読版です。",
+      "videos": [
+        { "title": "RW1052 VERB 朗読版 COMP", "url": "https://youtu.be/AY6hlJwBmW0" }
+      ]
+    },
+    {
+      "id": "song",
+      "title": "歌版",
+      "description": "歌詞カード順に、動詞をリズムと韻で覚えられます。",
+      "videos": [
+        { "title": "RW1052 VERB EX COMP　動詞はリズムと韻で覚える！", "url": "https://youtu.be/oQJTpxiPNFo" }
+      ]
+    },
+    {
+      "id": "karaoke",
+      "title": "カラオケ版",
+      "description": "歌詞カード順に練習できる、3本のカラオケ版です。",
+      "videos": [
+        { "title": "RW1052 VERB EX karaoke(TOV) #1", "url": "https://youtu.be/rFPDTpQRUfM" },
+        { "title": "RW1052 VERB EX karaoke(TOV) #2", "url": "https://youtu.be/GIZkVhIUthk" },
+        { "title": "RW1052 VERB EX karaoke(TOV) #3", "url": "https://youtu.be/jDoogyG9p3U" }
+      ]
+    }
+  ],
+  "lyricCards": [
+    { "label": "無料", "title": "無料歌詞カード", "description": "RW1052 VERBの歌詞カードを無料で確認できます。", "url": "https://booth.pm/ja/items/6950101", "type": "free" },
+    { "label": "有料", "title": "有料歌詞カード", "description": "RW1052 VERBの有料歌詞カードをBOOTHで購入できます。", "url": "https://booth.pm/ja/items/7486446", "type": "paid" }
+  ]
+}
