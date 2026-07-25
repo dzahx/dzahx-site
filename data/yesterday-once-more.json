@@ -1,0 +1,21 @@
+{
+  "title": "Yesterday, Once More.",
+  "subtitle": "12 Tenses / Passive Voice / Irregular Verbs",
+  "gptTraining": { "title": "GPT Voice Input Training", "items": [
+    {"title":"12 Tenses","url":"https://chatgpt.com/g/g-69037f79d09c81918ff5a19f01e78198-shi-zhi-tesuto"},
+    {"title":"Passive Voice","url":"https://chatgpt.com/g/g-690632da5fbc8191bca23722e579a993-shou-dong-tai"}
+  ]},
+  "sections": [
+    {"id":"tenses","title":"12 Tenses","videos":[
+      {"title":"12 Tenses - Active Voice / Second Person","japaneseTitle":"12時制 能動態 2人称編","youtubeId":"FlBW_mHel3Y","url":"https://youtube.com/shorts/FlBW_mHel3Y"},
+      {"title":"12 Tenses - Active Voice / Third Person Singular","japaneseTitle":"12時制 能動態 3人称単数編","youtubeId":"6SuYF16oMTs","url":"https://youtube.com/shorts/6SuYF16oMTs"},
+      {"title":"12 Tenses - Active and Passive Voice / Third Person Singular","japaneseTitle":"12時制 能動態＋受動態 3人称単数編","youtubeId":"NmFssa49GK4","url":"https://youtube.com/shorts/NmFssa49GK4"}
+    ]},
+    {"id":"relative-pronouns","title":"Relative Pronouns","videos":[
+      {"title":"Relative Pronouns + Tenses / Relative Pronouns + Passive Voice","japaneseTitle":"中高一貫 中学英語　関係代名詞＋時制 / 関係代名詞＋受動態","youtubeId":"EbGxRJuNtzs","url":"https://youtu.be/EbGxRJuNtzs"}
+    ]},
+    {"id":"irregular-verbs","title":"Irregular Verbs","videos":[
+      {"title":"Irregular Verbs 1","japaneseTitle":"不規則動詞1","youtubeId":"rpKUSoD9-Rg","url":"https://youtube.com/shorts/rpKUSoD9-Rg"}
+    ]}
+  ]
+}
