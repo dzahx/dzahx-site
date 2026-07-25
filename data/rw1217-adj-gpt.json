@@ -1,0 +1,32 @@
+{
+  "title":"RW1217 ADJ GPT音声入力トレーニング",
+  "description":"反意語で覚える形容詞1～5を、音声入力で練習できます。",
+  "categories":[
+    {"name":"反意語で覚える形容詞1","volumes":[
+      {"label":"Vol.1","url":"https://chatgpt.com/g/g-68fcf535ce388191a2855a8c35e8b2a9-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-1-vol-1"},
+      {"label":"Vol.2","url":"https://chatgpt.com/g/g-690094f2f4cc81918d76d8ede9eb2b55-rw1217-adj-fan-yi-yu-tejue-eruxing-rong-ci-1-vol-2"},
+      {"label":"Vol.3","url":"https://chatgpt.com/g/g-690095560bcc819183b1eb23ff654327-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-1-vol-3"},
+      {"label":"Vol.4","url":"https://chatgpt.com/g/g-690095a41adc81919f26c82013cc17ce-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-1-vol-4"},
+      {"label":"Vol.5","url":"https://chatgpt.com/g/g-6900964f40b48191a6701debbf8d7f12-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-1-vol-5"}]},
+    {"name":"反意語で覚える形容詞2","volumes":[
+      {"label":"Vol.1","url":"https://chatgpt.com/g/g-69009a2c07dc8191a545e1c0bd13cb9b-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-2-vol-1"},
+      {"label":"Vol.2","url":"https://chatgpt.com/g/g-69009a7a44548191bc1bcf83b6881650-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-2-vol-2"},
+      {"label":"Vol.3","url":"https://chatgpt.com/g/g-69009ad205e88191b1cd1742bf396d06-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-2-vol-3"}]},
+    {"name":"反意語で覚える形容詞3","volumes":[
+      {"label":"Vol.1","url":"https://chatgpt.com/g/g-69009b4ada588191a67663078e4992af-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-3-vol-1"},
+      {"label":"Vol.2","url":"https://chatgpt.com/g/g-69009b9c7f5c8191a20332dddbd1e756-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-3-vol-2"},
+      {"label":"Vol.3","url":"https://chatgpt.com/g/g-69009beb2d5481918529e69ef8f00c00-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-3-vol-3"},
+      {"label":"Vol.4","url":"https://chatgpt.com/g/g-69009c918ff48191830804e0a7db555d-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-3-vol-4"},
+      {"label":"Vol.5","url":"https://chatgpt.com/g/g-69009d1012e8819184bc240c8379af72-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-3-vol-5"}]},
+    {"name":"反意語で覚える形容詞4","volumes":[
+      {"label":"Vol.1","url":"https://chatgpt.com/g/g-6900ae13c66c819191890a6154f5041d-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-4-vol-1"},
+      {"label":"Vol.2","url":"https://chatgpt.com/g/g-6900ae7f60e081918e5d0d724a7d7276-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-4-vol-2"},
+      {"label":"Vol.3","url":"https://chatgpt.com/g/g-6900aec64fcc81918fe23cc426915408-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-4-vol-3"}]},
+    {"name":"反意語で覚える形容詞5","volumes":[
+      {"label":"Vol.1","url":"https://chatgpt.com/g/g-6900af4324448191a8896c8eba022e6c-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-5-vol-1"},
+      {"label":"Vol.2","url":"https://chatgpt.com/g/g-6900af8821e48191b7bbead6d544c653-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-5-vol-2"},
+      {"label":"Vol.3","url":"https://chatgpt.com/g/g-6900afdaa19c819189ba26b810febefe-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-5-vol-3"},
+      {"label":"Vol.4","url":"https://chatgpt.com/g/g-6900b02bb5488191af972b93116e4405-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-5-vol-4"},
+      {"label":"Vol.5","url":"https://chatgpt.com/g/g-6900b0a0f7748191bd7568a242f05cc0-rw1712-adj-fan-yi-yu-tejue-eruxing-rong-ci-5-vol-5"}]}
+  ]
+}

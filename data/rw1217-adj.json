@@ -1,0 +1,18 @@
+{
+  "title": "RW1217 ADJ",
+  "description": "形容詞を反意語や名詞との組み合わせで身につける学習シリーズ。",
+  "gptEntry": {"title":"GPT音声入力トレーニング","description":"反意語で覚える形容詞1～5を音声入力で練習","url":"./rw1217-adj-gpt.html"},
+  "sections": [
+    {"id":"reading","title":"朗読版","description":"形容詞を反意語や名詞とのセットで確認できる朗読版です。","videos":[
+      {"title":"RW1217 ADJ EX（1～284）朗読版","subtitle":"反意語で覚える形容詞1～5＋ing/pp","url":"https://youtu.be/Qv1ngcVVCgg"},
+      {"title":"RW1217 ADJ EX（285～518）朗読版","subtitle":"形容詞は名詞とセットで覚える","url":"https://youtu.be/PZoNh9n0h7s"},
+      {"title":"RW1217 ADJ EX（519～1130）朗読版","subtitle":"形容詞は名詞とセットで覚える","url":"https://youtu.be/g4N06TS535Y"}
+    ]},
+    {"id":"song","title":"歌版","description":"反対語の組み合わせを歌で覚えるバージョンです。","videos":[{"title":"RW1217 ADJ EX 歌版","subtitle":"反対語で覚える形容詞の歌1～5＋ing/ppの歌","url":"https://youtu.be/NEV5Z_WzRug"}]},
+    {"id":"karaoke","title":"カラオケ版","description":"反対語で覚える形容詞の歌を自分のペースで練習できます。","videos":[{"title":"反対語で覚える形容詞の歌1～5 karaoke (TOV)","url":"https://youtu.be/cao94mSaI9U"}]}
+  ],
+  "booth": [
+    {"label":"無料","title":"無料歌詞カード","description":"RW1217 ADJの歌詞カードを無料で確認できます。","url":"https://booth.pm/ja/items/7623353","type":"free"},
+    {"label":"有料","title":"有料版","description":"RW1217 ADJの有料版をBOOTHで確認できます。","url":"https://booth.pm/ja/items/7623353","type":"paid"}
+  ]
+}
