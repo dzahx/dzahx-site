@@ -1,0 +1,38 @@
+{
+  "brand": {
+    "name": "Board Cast",
+    "tagline": "English Reading Class",
+    "description": "現時点では「構造で読む文型」の教材を掲載しています。"
+  },
+  "categories": [
+    {
+      "id": "sentence-patterns",
+      "title": "Sentence Patterns",
+      "japaneseTitle": "構造で読む文型",
+      "videoClasses": [
+        {
+          "title": "Sentence Patterns 1–5 + Supplement",
+          "japaneseTitle": "構造で読む文型 1～5＋補足",
+          "youtubeId": "BJm62TpCeFk",
+          "url": "https://youtu.be/BJm62TpCeFk"
+        }
+      ],
+      "textbooks": [
+        {
+          "label": "FREE SAMPLE",
+          "variant": "free",
+          "title": "Sentence Patterns: Detailed Structural Reading — Sample Edition",
+          "japaneseTitle": "文型テキスト 構造で読む文型詳解 サンプル版",
+          "url": "https://booth.pm/ja/items/8439655"
+        },
+        {
+          "label": "FULL EDITION",
+          "variant": "full",
+          "title": "Sentence Patterns: Detailed Structural Reading",
+          "japaneseTitle": "文型テキスト 構造で読む文型詳解",
+          "url": "https://booth.pm/ja/items/8439635"
+        }
+      ]
+    }
+  ]
+}
