@@ -12,7 +12,7 @@
     {"id":"karaoke","title":"カラオケ版","description":"反対語で覚える形容詞の歌を自分のペースで練習できます。","videos":[{"title":"反対語で覚える形容詞の歌1～5 karaoke (TOV)","url":"https://youtu.be/cao94mSaI9U"}]}
   ],
   "booth": [
-    {"label":"無料","title":"無料歌詞カード","description":"RW1217 ADJの歌詞カードを無料で確認できます。","url":"https://booth.pm/ja/items/7623353","type":"free"},
+    {"label":"無料","title":"無料歌詞カード","description":"RW1217 ADJの歌詞カードを無料で確認できます。","url":"https://booth.pm/ja/items/7617987","type":"free"},
     {"label":"有料","title":"有料版","description":"RW1217 ADJの有料版をBOOTHで確認できます。","url":"https://booth.pm/ja/items/7623353","type":"paid"}
   ]
 }
