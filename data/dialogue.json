@@ -1,0 +1,23 @@
+{
+  "title": "Dialogue",
+  "subtitle": "Listening & Conversation",
+  "sections": [
+    {
+      "id": "conversation",
+      "title": "Conversation",
+      "items": [
+        {"id":"sales-talk-11-scenes","type":"video","englishTitle":"Sales Talk — 11 Scenes","japaneseTitle":"リスニング 2人会話 セールストーク 11場面","youtube":{"url":"https://youtu.be/M8-vMqhzg2Y","videoId":"M8-vMqhzg2Y"},"playlist":null,"script":"","timestamps":[]},
+        {"id":"casual-dialogue-40-conversations","type":"video","englishTitle":"Casual Dialogue — 40 Conversations","japaneseTitle":"リスニング 2人会話 カジュアル 40編\n聞き流し・倍速対応","youtube":{"url":"https://youtu.be/1y0b_PwaRIM","videoId":"1y0b_PwaRIM"},"playlist":null,"script":"","timestamps":[]},
+        {"id":"science-dialogue","type":"video","englishTitle":"Science Dialogue","japaneseTitle":"リスニング 2人会話 理科編\n聞き流し・倍速学習用","youtube":{"url":"https://youtu.be/bx3nW6sYxT8","videoId":"bx3nW6sYxT8"},"playlist":null,"script":"","timestamps":[]}
+      ]
+    },
+    {
+      "id": "proverbs",
+      "title": "Proverbs",
+      "items": [
+        {"id":"proverbs-dialogue-collection-1","type":"video","englishTitle":"Proverbs Dialogue Collection 1","japaneseTitle":"リスニング 諺まとめ 1","youtube":{"url":"https://youtu.be/PfbIlkna5oM","videoId":"PfbIlkna5oM"},"playlist":null,"script":"","timestamps":[]},
+        {"id":"proverbs-dialogue-collection-2","type":"video","englishTitle":"Proverbs Dialogue Collection 2","japaneseTitle":"リスニング 諺まとめ 2","youtube":{"url":"https://youtu.be/XFBNWAdj9vg","videoId":"XFBNWAdj9vg"},"playlist":null,"script":"","timestamps":[]}
+      ]
+    }
+  ]
+}
