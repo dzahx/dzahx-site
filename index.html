@@ -211,12 +211,30 @@
       line-height: 1;
     }
 
-    .footer {
+.footer {
+      display: grid;
+      gap: 10px;
       padding: 28px 0 0;
       color: #77776d;
       font-size: 12px;
       font-weight: 700;
       text-align: center;
+    }
+
+    .goatcounter-visitors {
+      justify-self: center;
+      color: rgba(183, 183, 170, 0.78);
+      font-family: "Courier New", monospace;
+      font-size: 10px;
+      font-weight: 800;
+      line-height: 1.4;
+      letter-spacing: 0.14em;
+      text-shadow: 0 0 8px rgba(0, 215, 255, 0.38);
+      white-space: nowrap;
+    }
+
+    .goatcounter-visitors[hidden] {
+      display: none;
     }
     @media (min-width: 680px) {
       .page {
@@ -375,9 +393,35 @@
       </a>
     </nav>
 
-    <footer class="footer">dzahx.com preview</footer>
+    <footer class="footer">
+      <span>dzahx.com preview</span>
+      <span id="goatcounter-visitors" class="goatcounter-visitors" aria-live="polite" hidden></span>
+    </footer>
   </main>
-  <script data-goatcounter="https://dzahx.goatcounter.com/count"
+    <script>
+    (() => {
+      const counter = document.querySelector("#goatcounter-visitors");
+      const isPublishedSite = location.protocol === "https:" && location.hostname !== "localhost" && location.hostname !== "127.0.0.1";
+      if (!counter || !isPublishedSite) return;
+
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 5000);
+      const path = encodeURIComponent(location.pathname);
+      fetch(`https://dzahx.goatcounter.com/counter/${path}.json`, { signal: controller.signal })
+        .then(response => {
+          if (!response.ok) throw new Error("Counter unavailable");
+          return response.json();
+        })
+        .then(data => {
+          if (typeof data.count !== "string" || !data.count.trim()) throw new Error("Invalid counter value");
+          counter.textContent = `VISITORS ${data.count}`;
+          counter.hidden = false;
+        })
+        .catch(() => {})
+        .finally(() => clearTimeout(timeout));
+    })();
+  </script>
+<script data-goatcounter="https://dzahx.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
