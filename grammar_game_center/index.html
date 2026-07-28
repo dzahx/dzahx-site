@@ -1,14 +1,52 @@
 <!DOCTYPE html>
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Grammar Game Center</title>
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 10%,rgba(107,220,255,.13),transparent 28%),radial-gradient(circle at 80% 0%,rgba(155,140,255,.13),transparent 30%),linear-gradient(160deg,#07101e,#0b1730 54%,#07101e);color:#f4f8ff;font-family:Inter,"Segoe UI","Noto Sans JP",sans-serif;padding:28px 14px 50px}main{width:min(780px,100%);margin:auto}header{text-align:center;margin-bottom:24px}h1{font-size:clamp(34px,8vw,58px);margin:0}header p{color:#a9bad3;letter-spacing:.18em;font-size:12px}.grid{display:grid;gap:13px}.card{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px;border-radius:17px;text-decoration:none;color:#f4f8ff;background:linear-gradient(180deg,rgba(16,28,50,.94),rgba(24,40,70,.92));border:1px solid rgba(136,196,255,.28);box-shadow:0 18px 45px rgba(0,0,0,.28)}.card:hover{border-color:#6bdcff;transform:translateY(-2px)}.card strong{font-size:21px}.card span{font-size:12px;color:#6bdcff;white-space:nowrap}footer{text-align:center;color:#a9bad3;font-size:12px;margin-top:25px}@media(min-width:650px){.grid{grid-template-columns:1fr 1fr}}
-</style></head><body><main><header><h1>GAME CENTER</h1><p>GRAMMAR FOUR-CHOICE CHALLENGE</p></header><section class="grid"><a class="card" href="tense.html"><strong>時制</strong><span>18 QUESTIONS</span></a>
-<a class="card" href="passive.html"><strong>受動態</strong><span>12 QUESTIONS</span></a>
-<a class="card" href="verbals.html"><strong>準動詞</strong><span>14 QUESTIONS</span></a>
-<a class="card" href="modals-subjunctive.html"><strong>助動詞・仮定法</strong><span>20 QUESTIONS</span></a>
-<a class="card" href="relatives.html"><strong>関係詞</strong><span>11 QUESTIONS</span></a>
-<a class="card" href="comparison.html"><strong>比較</strong><span>10 QUESTIONS</span></a>
-<a class="card" href="adjectives.html"><strong>形容詞</strong><span>10 QUESTIONS</span></a>
-<a class="card" href="adverbs.html"><strong>副詞</strong><span>9 QUESTIONS</span></a>
-<a class="card" href="nouns-articles-pronouns.html"><strong>名詞･冠詞・代名詞</strong><span>9 QUESTIONS</span></a></section><footer>DzahX Cyber 予備校</footer></main></body></html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Grammar Game Center</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;padding:28px 14px 50px;background:radial-gradient(circle at 20% 10%,rgba(107,220,255,.13),transparent 28%),radial-gradient(circle at 80% 0%,rgba(155,140,255,.13),transparent 30%),linear-gradient(160deg,#07101e,#0b1730 54%,#07101e);color:#f4f8ff;font-family:Inter,"Segoe UI","Noto Sans JP",sans-serif}
+    main{width:min(780px,100%);margin:auto}
+    header{text-align:center;margin-bottom:24px}
+    h1{margin:0;font-size:clamp(34px,8vw,58px)}
+    header p{color:#a9bad3;letter-spacing:.18em;font-size:12px}
+    .grid{display:grid;gap:13px}
+    .card{display:flex;align-items:center;justify-content:space-between;gap:18px;min-width:0;padding:22px;border:1px solid rgba(136,196,255,.32);border-radius:17px;background:linear-gradient(180deg,rgba(16,28,50,.94),rgba(24,40,70,.92));box-shadow:0 18px 45px rgba(0,0,0,.28);color:#f4f8ff;text-decoration:none}
+    .card:hover{border-color:#6bdcff;transform:translateY(-2px)}
+    .copy{display:grid;gap:6px;min-width:0}
+    .copy strong{font-size:clamp(20px,5vw,25px)}
+    .copy span{color:#c7d6ea;font-size:13px;line-height:1.45}
+    .copy small{color:#6bdcff;font-size:12px;font-weight:700;letter-spacing:.08em}
+    .arrow{flex:0 0 auto;color:#6bdcff;font-size:27px}
+    footer{text-align:center;color:#a9bad3;font-size:12px;margin-top:25px}
+    @media(min-width:650px){.card{padding:25px 28px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>GAME CENTER</h1>
+      <p>CHOOSE YOUR CHALLENGE</p>
+    </header>
+    <section class="grid">
+      <a class="card" href="./basic-grammar/index.html">
+        <span class="copy">
+          <strong>BASIC GRAMMAR</strong>
+          <span>Four-Choice Grammar Challenge</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="card" href="./rw1052-word-game/index.html">
+        <span class="copy">
+          <strong>RW1052 VERB</strong>
+          <span>English → Japanese Five-Choice Game</span>
+          <small>1051 Words</small>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </section>
+    <footer>DzahX Cyber 予備校</footer>
+  </main>
+</body>
+</html>
