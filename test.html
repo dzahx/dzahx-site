@@ -150,8 +150,21 @@
   <script>
     const videosElement = document.querySelector("#videos");
     const introElement = document.querySelector("#intro");
+    const addedVideo = {
+      title: "3step Listening 29",
+      description: "",
+      thumbnailUrl: "https://img.youtube.com/vi/_KLE2rb1fbQ/hqdefault.jpg",
+      videoId: "_KLE2rb1fbQ",
+      chapters: [],
+    };
+
+    function getVideoNumber(video) {
+      const match = video.title?.match(/\b3steps?\s+listening\s+(\d+)\b/i);
+      return match ? Number(match[1]) : null;
+    }
 
     function getThumbnail(video) {
+      if (video.thumbnailUrl) return video.thumbnailUrl;
       const thumbnails = video.thumbnails || {};
       return thumbnails.maxres?.url
         || thumbnails.standard?.url
@@ -211,11 +224,13 @@
 
       const published = document.createElement("p");
       published.className = "published";
-      published.textContent = new Intl.DateTimeFormat("ja-JP", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      }).format(new Date(video.publishedAt));
+      if (video.publishedAt) {
+        published.textContent = new Intl.DateTimeFormat("ja-JP", {
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+        }).format(new Date(video.publishedAt));
+      }
 
       const summary = document.createElement("p");
       summary.className = "summary";
@@ -235,7 +250,9 @@
         chapters.append(chapterLink);
       });
 
-      info.append(title, published, summary);
+      info.append(title);
+      if (video.publishedAt) info.append(published);
+      info.append(summary);
       if (chapters.childElementCount > 0) info.append(chapters);
       article.append(thumbnailLink, info);
       return article;
@@ -247,8 +264,12 @@
         return response.json();
       })
       .then((videos) => {
-        introElement.textContent = `${videos.length}本の3step動画`;
-        videosElement.replaceChildren(...videos.map(createVideoCard));
+        const numberedVideos = [...videos, addedVideo]
+          .filter((video) => getVideoNumber(video) !== null)
+          .sort((a, b) => getVideoNumber(a) - getVideoNumber(b));
+
+        introElement.textContent = `${numberedVideos.length}本の3step動画`;
+        videosElement.replaceChildren(...numberedVideos.map(createVideoCard));
       })
       .catch((error) => {
         introElement.textContent = "動画データを読み込めませんでした。";
