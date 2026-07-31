@@ -151,11 +151,16 @@
     const videosElement = document.querySelector("#videos");
     const introElement = document.querySelector("#intro");
     const addedVideo = {
-      title: "3step Listening 29",
-      description: "",
+      title: "3step Listening 29【NVIDIA】",
+      description: "同じ内容を ①高校生の意見発表風 → ②DJ・アナウンサー風 → ③講演会風 の順でスクロール表示。\n挿入・省略・言い換えのパターンに耳を慣らして、リスニングの処理速度と理解精度を上げよう。\n\nチャプター\n0:00 学生意見発表風 \n4:08 DJ風\n10:47 講演会風\n\nHPなら検索なしでOK\nhttps://dzahx.github.io/dzahx-site/index.html\nの3 STEP LISTENINGタブをpush \n\n\nリスニングの基礎　モノローグ編倍速聞き流しで！\nhttps://www.youtube.com/watch?　v=Chrau3EDa14&list=PLVq5LsxJomPIIUg1kigm3T3Woa12k7HH3&index=1\n\nリスニングの基礎　会話編倍速聞き流しで！\nhttps://www.youtube.com/watch?v=M8-vMqhzg2Y&list=PLVq5LsxJomPINA-PRxGWZEUopt6b64DcN&index=3\nhttps://www.youtube.com/watch?v=bx3nW6sYxT8&list=PLVq5LsxJomPINA-PRxGWZEUopt6b64DcN&index=2\n\n形式のitの歌\nhttps://youtube.com/shorts/O8nrtxsvipY\n不定詞構文の歌\nhttps://youtube.com/shorts/YjQiTs5PbWk\n動名詞構文の歌\nhttps://youtube.com/shorts/kXRMGG8RSf0\n分詞構文の歌\nhttps://youtu.be/fJlPIxUuSXI\n助動詞構文の歌\nhttps://youtube.com/shorts/Ov3qgJcBBD8\n仮定法構文の歌\nhttps://youtube.com/shorts/2BfmrUE584U\n関係詞1の歌\nhttps://youtube.com/shorts/wVF2G4vG3gk\n関係詞2の歌\nhttps://youtu.be/dcIpGBKJ92c\n比較構文の歌\nhttps://youtube.com/shorts/dxxCd11HdBI\n否定構文の歌\nhttps://youtube.com/shorts/_4kEChLwQdg\n強調構文の歌\nhttps://youtube.com/shorts/pBFIV6tRTt4\n接続詞の歌\nhttps://youtube.com/shorts/su__Pfi9z3s\n名詞構文の歌\nhttps://youtube.com/shorts/GxkVC7w-O18\n\nRW1052 VERB EX 英単語　動詞編 https://www.youtube.com/playlist?list=PLVq5LsxJomPLQt1S-biw4Pjw7p5IhM9lG\nRW1052 VERB EX Karaoke （Track Only Version) COMP https://www.youtube.com/playlist?",
+      publishedAt: "2026-07-30T07:00:19+09:00",
       thumbnailUrl: "https://img.youtube.com/vi/_KLE2rb1fbQ/hqdefault.jpg",
       videoId: "_KLE2rb1fbQ",
-      chapters: [],
+      chapters: [
+        { timestamp: "0:00", startSeconds: 0, title: "学生意見発表風" },
+        { timestamp: "4:08", startSeconds: 248, title: "DJ風" },
+        { timestamp: "10:47", startSeconds: 647, title: "講演会風" },
+      ],
     };
 
     function getVideoNumber(video) {
