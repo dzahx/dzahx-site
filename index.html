@@ -211,34 +211,6 @@
       line-height: 1;
     }
 
-    .dropdown { position: relative; }
-
-    .dropdown-toggle {
-      width: 100%;
-      color: inherit;
-      font: inherit;
-      text-align: left;
-      cursor: pointer;
-    }
-
-    .dropdown-toggle .arrow { transition: transform 0.2s ease; }
-
-    .dropdown-menu {
-      display: none;
-      gap: 8px;
-      padding: 8px 8px 0;
-    }
-
-    .dropdown.is-open .dropdown-menu { display: grid; }
-    .dropdown.is-open .dropdown-toggle .arrow { transform: rotate(90deg); }
-
-    .dropdown-menu .card {
-      grid-template-columns: 1fr auto;
-      min-height: 60px;
-      padding: 10px 14px;
-    }
-
-    .dropdown-menu .label strong { font-size: 15px; }
 
 .footer {
       display: grid;
@@ -289,11 +261,6 @@
           var(--panel);
       }
 
-      .dropdown:hover .dropdown-menu,
-      .dropdown:focus-within .dropdown-menu { display: grid; }
-
-      .dropdown:hover .dropdown-toggle .arrow,
-      .dropdown:focus-within .dropdown-toggle .arrow { transform: rotate(90deg); }
     }
   </style>
 </head>
@@ -391,30 +358,14 @@
         <span class="arrow" aria-hidden="true">›</span>
       </a>
 
-      <div class="dropdown">
-        <button class="card dropdown-toggle" type="button" aria-expanded="false" aria-controls="youtube-menu">
-          <span class="icon">YT</span>
-          <span class="label">
-            <strong>YouTube</strong>
-            <span>Videos and channel</span>
-          </span>
-          <span class="arrow" aria-hidden="true">›</span>
-        </button>
-        <div class="dropdown-menu" id="youtube-menu">
-          <a class="card" href="https://www.youtube.com/@DzahX" target="_blank" rel="noopener noreferrer">
-            <span class="label"><strong>YouTube Channel</strong></span>
-            <span class="arrow" aria-hidden="true">›</span>
-          </a>
-          <a class="card" href="https://www.youtube.com/playlist?list=PLVq5LsxJomPIji6f_io-Y3hWzVJ1Wiogn" target="_blank" rel="noopener noreferrer">
-            <span class="label"><strong>前置詞を使った熟語</strong></span>
-            <span class="arrow" aria-hidden="true">›</span>
-          </a>
-          <a class="card" href="https://youtu.be/jl6xETHTiBc" target="_blank" rel="noopener noreferrer">
-            <span class="label"><strong>スパーリング</strong></span>
-            <span class="arrow" aria-hidden="true">›</span>
-          </a>
-        </div>
-      </div>
+      <a class="card" href="./youtube.html">
+        <span class="icon">YT</span>
+        <span class="label">
+          <strong>YouTube</strong>
+          <span>Videos and channel</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
 
       <a class="card" href="https://dzah.booth.pm/" target="_blank" rel="noopener noreferrer">
         <span class="icon">BT</span>
@@ -460,29 +411,6 @@
   </main>
     <script>
     (() => {
-      const youtubeDropdown = document.querySelector(".dropdown");
-      const youtubeToggle = youtubeDropdown?.querySelector(".dropdown-toggle");
-
-      youtubeToggle?.addEventListener("click", () => {
-        const isOpen = youtubeDropdown.classList.toggle("is-open");
-        youtubeToggle.setAttribute("aria-expanded", String(isOpen));
-      });
-
-      document.addEventListener("click", event => {
-        if (!youtubeDropdown?.contains(event.target)) {
-          youtubeDropdown?.classList.remove("is-open");
-          youtubeToggle?.setAttribute("aria-expanded", "false");
-        }
-      });
-
-      document.addEventListener("keydown", event => {
-        if (event.key === "Escape") {
-          youtubeDropdown?.classList.remove("is-open");
-          youtubeToggle?.setAttribute("aria-expanded", "false");
-          youtubeToggle?.focus();
-        }
-      });
-
       const counter = document.querySelector("#goatcounter-visitors");
       const isPublishedSite = location.protocol === "https:" && location.hostname !== "localhost" && location.hostname !== "127.0.0.1";
       if (!counter || !isPublishedSite) return;
