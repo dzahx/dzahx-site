@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>反意語・語法 Web Test</title>
+<style>
+  :root {
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --text:#172033;
+    --sub:#6b7280;
+    --line:#dbe3ef;
+    --accent:#1667d9;
+    --ok:#138a4a;
+    --ng:#c93a3a;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;
+    background:var(--bg);
+    color:var(--text);
+  }
+  .wrap {
+    width:min(760px, 94vw);
+    margin:0 auto;
+    padding:20px 0 42px;
+  }
+  h1 {
+    font-size:clamp(25px,6vw,38px);
+    margin:8px 0 4px;
+  }
+  .lead {
+    color:var(--sub);
+    margin:0 0 18px;
+    line-height:1.7;
+  }
+  .card {
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:18px;
+    box-shadow:0 8px 24px rgba(18,38,63,.06);
+  }
+  .grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+  }
+  button {
+    border:0;
+    border-radius:14px;
+    padding:14px 12px;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.15s ease;
+  }
+  button:active { transform:scale(.985); }
+  .range-btn {
+    background:#eef4ff;
+    color:#174d94;
+    border:1px solid #cfe0fb;
+  }
+  .range-btn small {
+    display:block;
+    font-size:12px;
+    font-weight:600;
+    color:var(--sub);
+    margin-top:4px;
+  }
+  .primary {
+    width:100%;
+    background:var(--accent);
+    color:white;
+  }
+  .secondary {
+    width:100%;
+    background:#eef1f6;
+    color:#27334a;
+  }
+  .danger {
+    width:100%;
+    background:#fff1f1;
+    color:#9a2424;
+  }
+  .hidden { display:none !important; }
+  .section-title {
+    font-size:20px;
+    margin:0 0 12px;
+  }
+  .choice-counts {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:9px;
+    margin:14px 0;
+  }
+  .choice-counts button {
+    background:#f5f7fb;
+    color:#28354d;
+    border:1px solid var(--line);
+  }
+  .mode-row {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:9px;
+    margin:10px 0 16px;
+  }
+  .mode-btn {
+    background:#f5f7fb;
+    color:#28354d;
+    border:1px solid var(--line);
+  }
+  .selected {
+    outline:3px solid rgba(22,103,217,.18);
+    border-color:var(--accent) !important;
+    background:#eaf2ff !important;
+  }
+  .topbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    color:var(--sub);
+    font-size:14px;
+    margin-bottom:12px;
+  }
+  .progress {
+    height:9px;
+    background:#e8edf5;
+    border-radius:999px;
+    overflow:hidden;
+    margin-bottom:16px;
+  }
+  .progress > div {
+    height:100%;
+    width:0%;
+    background:var(--accent);
+    transition:.2s ease;
+  }
+  .qid {
+    color:var(--sub);
+    font-size:14px;
+    margin-bottom:7px;
+  }
+  .question {
+    font-size:clamp(24px,7vw,38px);
+    line-height:1.35;
+    font-weight:800;
+    margin:8px 0 18px;
+    overflow-wrap:anywhere;
+  }
+  .answers {
+    display:grid;
+    gap:10px;
+  }
+  .answer {
+    text-align:left;
+    background:white;
+    color:var(--text);
+    border:1px solid var(--line);
+    padding:15px;
+    font-weight:700;
+  }
+  .answer.correct {
+    border-color:var(--ok);
+    background:#eaf8f0;
+    color:#0d6c3a;
+  }
+  .answer.wrong {
+    border-color:var(--ng);
+    background:#fff0f0;
+    color:#9e2e2e;
+  }
+  .feedback {
+    min-height:28px;
+    margin:12px 0 0;
+    font-weight:800;
+  }
+  .result-main {
+    text-align:center;
+    padding:6px 0 15px;
+  }
+  .score {
+    font-size:54px;
+    font-weight:900;
+    letter-spacing:-2px;
+  }
+  .score-sub {
+    color:var(--sub);
+    font-size:15px;
+  }
+  .stats {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:9px;
+    margin:16px 0;
+  }
+  .stat {
+    border:1px solid var(--line);
+    background:#f8fafc;
+    border-radius:12px;
+    padding:12px 8px;
+    text-align:center;
+  }
+  .stat b {
+    display:block;
+    font-size:20px;
+  }
+  .stat span {
+    color:var(--sub);
+    font-size:12px;
+  }
+  .wrong-list {
+    margin:16px 0;
+    display:grid;
+    gap:8px;
+  }
+  .wrong-item {
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:10px 12px;
+    background:#fbfcfe;
+  }
+  .wrong-item b {
+    color:#9e2e2e;
+  }
+  .stack {
+    display:grid;
+    gap:9px;
+    margin-top:12px;
+  }
+  .mini {
+    color:var(--sub);
+    font-size:13px;
+    margin-top:10px;
+  }
+  @media (max-width:520px) {
+    .grid { grid-template-columns:1fr 1fr; }
+    .stats { grid-template-columns:1fr 1fr; }
+    .stats .stat:last-child { grid-column:1 / -1; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>反意語・語法 Web Test</h1>
+    <p class="lead">範囲を選んで、スマホでサッと確認。結果には正答率・所要時間・平均時間・間違えた番号を表示します。</p>
+  </header>
+
+  <section id="home" class="card">
+    <h2 class="section-title">1. 範囲を選ぶ</h2>
+    <div id="rangeButtons" class="grid"></div>
+    <p class="mini">※ 元データの分類をそのまま使っています。</p>
+  </section>
+
+  <section id="setup" class="card hidden">
+    <h2 class="section-title">2. 出題設定</h2>
+    <div id="selectedRange" style="font-weight:800;margin-bottom:8px;"></div>
+
+    <div style="margin-top:14px;font-weight:700;">問題数</div>
+    <div class="choice-counts">
+      <button data-count="10">10問</button>
+      <button data-count="20">20問</button>
+      <button data-count="all">全部</button>
+    </div>
+
+    <div style="margin-top:14px;font-weight:700;">出題方向</div>
+    <div class="mode-row">
+      <button class="mode-btn selected" data-mode="en-ja">英 → 日</button>
+      <button class="mode-btn" data-mode="ja-en">日 → 英</button>
+    </div>
+
+    <div class="stack">
+      <button id="startBtn" class="primary">テスト開始</button>
+      <button id="backHomeBtn" class="secondary">範囲選択へ戻る</button>
+    </div>
+  </section>
+
+  <section id="quiz" class="card hidden">
+    <div class="topbar">
+      <span id="progressText">1 / 10</span>
+      <span id="timer">0:00</span>
+    </div>
+    <div class="progress"><div id="progressBar"></div></div>
+
+    <div id="qId" class="qid"></div>
+    <div id="question" class="question"></div>
+    <div id="answers" class="answers"></div>
+    <div id="feedback" class="feedback"></div>
+  </section>
+
+  <section id="result" class="card hidden">
+    <h2 class="section-title">結果</h2>
+    <div class="result-main">
+      <div id="score" class="score"></div>
+      <div id="scoreSub" class="score-sub"></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b id="accuracy"></b><span>正答率</span></div>
+      <div class="stat"><b id="totalTime"></b><span>所要時間</span></div>
+      <div class="stat"><b id="avgTime"></b><span>1問平均</span></div>
+    </div>
+
+    <div id="wrongArea"></div>
+
+    <div class="stack">
+      <button id="retryWrongBtn" class="danger">間違いだけ再挑戦</button>
+      <button id="retrySameBtn" class="primary">同じ範囲でもう一度</button>
+      <button id="resultHomeBtn" class="secondary">範囲選択へ戻る</button>
+    </div>
+  </section>
+</div>
+
+<script>
+const WORDS = [{"id": 1, "category": "反形①", "en": "a broad way", "ja": "広い道"}, {"id": 2, "category": "反形①", "en": "a narrow path", "ja": "狭い小道"}, {"id": 3, "category": "反形①", "en": "a deep well", "ja": "深い井戸"}, {"id": 4, "category": "反形①", "en": "shallow waters", "ja": "浅瀬"}, {"id": 5, "category": "反形①", "en": "superficial knowledge", "ja": "浅い知識"}, {"id": 6, "category": "反形①", "en": "a profound insight", "ja": "深い洞察"}, {"id": 7, "category": "反形①", "en": "a horizontal axis", "ja": "水平軸"}, {"id": 8, "category": "反形①", "en": "a vertical angle", "ja": "鉛直角"}, {"id": 9, "category": "反形①", "en": "a stingy patron", "ja": "ケチな支援者"}, {"id": 10, "category": "反形①", "en": "a generous support", "ja": "気前のいい支援"}, {"id": 11, "category": "反形①", "en": "a loyal customer", "ja": "上顧客"}, {"id": 12, "category": "反形①", "en": "a treacherous colleague", "ja": "裏切る同僚"}, {"id": 13, "category": "反形①", "en": "compulsory collection", "ja": "強制徴収"}, {"id": 14, "category": "反形①", "en": "voluntary collection", "ja": "自主回収"}, {"id": 15, "category": "反形①", "en": "a previous method", "ja": "従来の方法"}, {"id": 16, "category": "反形①", "en": "subsequent progress", "ja": "その後の進捗状況"}, {"id": 17, "category": "反形①", "en": "a dynamic event", "ja": "力学現象"}, {"id": 18, "category": "反形①", "en": "static condition", "ja": "静止状態"}, {"id": 19, "category": "反形①", "en": "subjective evaluation", "ja": "主観的な評価"}, {"id": 20, "category": "反形①", "en": "objective assessment", "ja": "客観的な評価"}, {"id": 21, "category": "反形①", "en": "an ignorant critic", "ja": "無知な批評家"}, {"id": 22, "category": "反形①", "en": "a learned profession", "ja": "知的職業"}, {"id": 23, "category": "反形①", "en": "permanent employment", "ja": "終身雇用"}, {"id": 24, "category": "反形①", "en": "a temporary budget", "ja": "暫定予算"}, {"id": 25, "category": "反形①", "en": "nominal growth", "ja": "名目成長"}, {"id": 26, "category": "反形①", "en": "substantial growth", "ja": "実質成長"}, {"id": 27, "category": "反形①", "en": "an abstract concept", "ja": "抽象的な概念"}, {"id": 28, "category": "反形①", "en": "concrete measures", "ja": "具体的手段"}, {"id": 29, "category": "反形①", "en": "crude oil", "ja": "原油"}, {"id": 30, "category": "反形①", "en": "refined tastes", "ja": "上品な趣味"}, {"id": 31, "category": "反形①", "en": "a fertile meadow", "ja": "肥沃な牧草地"}, {"id": 32, "category": "反形①", "en": "barren wastes", "ja": "不毛の荒地"}, {"id": 33, "category": "反形①", "en": "a frugal shopper", "ja": "せこい買い物客"}, {"id": 34, "category": "反形①", "en": "wasteful expenditure", "ja": "無駄な出費"}, {"id": 35, "category": "反形①", "en": "an idealistic theory", "ja": "理想論"}, {"id": 36, "category": "反形①", "en": "a realistic chance", "ja": "現実的な可能性"}, {"id": 37, "category": "反形①", "en": "internal collapse", "ja": "内部崩壊"}, {"id": 38, "category": "反形①", "en": "an external wound", "ja": "外傷"}, {"id": 39, "category": "反形①", "en": "a mental ailment", "ja": "精神疾患"}, {"id": 40, "category": "反形①", "en": "physical abuse", "ja": "身体的虐待"}, {"id": 41, "category": "反形①", "en": "plastic surgery", "ja": "形成外科"}, {"id": 42, "category": "反形①", "en": "an elastic band", "ja": "輪ゴム"}, {"id": 43, "category": "反形①", "en": "rural depopulation", "ja": "田舎の人口減少"}, {"id": 44, "category": "反形①", "en": "urban congestion", "ja": "都市過密化"}, {"id": 45, "category": "反形①", "en": "absolute value", "ja": "絶対値"}, {"id": 46, "category": "反形①", "en": "relative density", "ja": "比重"}, {"id": 47, "category": "反形①", "en": "a conservative party", "ja": "保守的な政党"}, {"id": 48, "category": "反形①", "en": "a radical belief", "ja": "過激思想"}, {"id": 49, "category": "反形②", "en": "a cheerful personality", "ja": "明るい性格"}, {"id": 50, "category": "反形②", "en": "a gloomy expression", "ja": "暗い表情"}, {"id": 51, "category": "反形②", "en": "extensive reading", "ja": "多読"}, {"id": 52, "category": "反形②", "en": "intensive farming", "ja": "集約農業"}, {"id": 53, "category": "反形②", "en": "strong coffee", "ja": "濃いコーヒー"}, {"id": 54, "category": "反形②", "en": "weak tea", "ja": "薄いお茶"}, {"id": 55, "category": "反形②", "en": "a unanimous consent", "ja": "満場一致の賛成"}, {"id": 56, "category": "反形②", "en": "a split decision", "ja": "割れた判定"}, {"id": 57, "category": "反形②", "en": "a steep incline", "ja": "急斜面"}, {"id": 58, "category": "反形②", "en": "a gentle slope", "ja": "緩斜面"}, {"id": 59, "category": "反形②", "en": "a solid body", "ja": "固体"}, {"id": 60, "category": "反形②", "en": "a hollow body", "ja": "中空体"}, {"id": 61, "category": "反形②", "en": "fragrant molecules", "ja": "芳香分子"}, {"id": 62, "category": "反形②", "en": "a nasty odor", "ja": "悪臭"}, {"id": 63, "category": "反形②", "en": "durable articles", "ja": "耐久消費財"}, {"id": 64, "category": "反形②", "en": "a brittle fracture", "ja": "脆性破壊"}, {"id": 65, "category": "反形②", "en": "distant relatives", "ja": "遠い親戚"}, {"id": 66, "category": "反形②", "en": "nearby residents", "ja": "近隣住民"}, {"id": 67, "category": "反形②", "en": "a trifling incident", "ja": "些細な出来事"}, {"id": 68, "category": "反形②", "en": "a vital element", "ja": "不可欠な要素"}, {"id": 69, "category": "反形②", "en": "an acute attack", "ja": "急性発作"}, {"id": 70, "category": "反形②", "en": "chronic depression", "ja": "慢性的不況"}, {"id": 71, "category": "反形②", "en": "arrogant ignorance", "ja": "傲慢な無知"}, {"id": 72, "category": "反形②", "en": "a modest income", "ja": "ささやかな収入"}, {"id": 73, "category": "反形②", "en": "a definite conclusion", "ja": "明確な結論"}, {"id": 74, "category": "反形②", "en": "a vague impression", "ja": "曖昧な印象"}, {"id": 75, "category": "反形②", "en": "a sincere response", "ja": "誠実な対応"}, {"id": 76, "category": "反形②", "en": "malicious intent", "ja": "悪意"}, {"id": 77, "category": "反形②", "en": "an optimistic disposition", "ja": "楽観的な気質"}, {"id": 78, "category": "反形②", "en": "a pessimistic projection", "ja": "悲観的な予測"}, {"id": 79, "category": "反形②", "en": "a simple procedure", "ja": "簡単な手順"}, {"id": 80, "category": "反形②", "en": "a complicated process", "ja": "複雑な工程"}, {"id": 81, "category": "反形②", "en": "a calm tone", "ja": "穏やかな口調"}, {"id": 82, "category": "反形②", "en": "a rough sea", "ja": "荒れた海"}, {"id": 83, "category": "反形③", "en": "tame plants", "ja": "栽培植物"}, {"id": 84, "category": "反形③", "en": "wild dumping", "ja": "不法投棄"}, {"id": 85, "category": "反形③", "en": "a rigid substance", "ja": "剛性の高い物質"}, {"id": 86, "category": "反形③", "en": "a flexible deadline", "ja": "変更可能な期限"}, {"id": 87, "category": "反形③", "en": "explicit criteria", "ja": "明確な判断基準"}, {"id": 88, "category": "反形③", "en": "implicit assent", "ja": "暗黙の了解"}, {"id": 89, "category": "反形③", "en": "gradual nature", "ja": "漸進性"}, {"id": 90, "category": "反形③", "en": "an abrupt halt", "ja": "急停止"}, {"id": 91, "category": "反形③", "en": "an identical property", "ja": "同一の特性"}, {"id": 92, "category": "反形③", "en": "a dissimilar sequence", "ja": "異なる配列"}, {"id": 93, "category": "反形③", "en": "a defective structure", "ja": "欠陥構造"}, {"id": 94, "category": "反形③", "en": "perfect attendance", "ja": "皆勤"}, {"id": 95, "category": "反形③", "en": "an inevitable reason", "ja": "やむを得ない理由"}, {"id": 96, "category": "反形③", "en": "an avoidable conflict", "ja": "避けられる対立"}, {"id": 97, "category": "反形③", "en": "a paternal leave", "ja": "育児休暇"}, {"id": 98, "category": "反形③", "en": "a maternal instinct", "ja": "母性本能"}, {"id": 99, "category": "反形③", "en": "a limited edition", "ja": "限定版"}, {"id": 100, "category": "反形③", "en": "an infinite decimal", "ja": "無限小数"}, {"id": 101, "category": "反形③", "en": "a transparent excuse", "ja": "見え透いた言い訳"}, {"id": 102, "category": "反形③", "en": "an opaque crystal", "ja": "不透明結晶"}, {"id": 103, "category": "反形③", "en": "an inherent fault", "ja": "元々ある欠陥"}, {"id": 104, "category": "反形③", "en": "an acquired trait", "ja": "後天性形質"}, {"id": 105, "category": "反形③", "en": "a prominent figure", "ja": "著名人"}, {"id": 106, "category": "反形③", "en": "an unknown aspect", "ja": "未知の側面"}, {"id": 107, "category": "反形③", "en": "a dense crowd", "ja": "密集した群衆"}, {"id": 108, "category": "反形③", "en": "a sparse crowd", "ja": "まばらな群衆"}, {"id": 109, "category": "反形③", "en": "a singular noun", "ja": "単数名詞"}, {"id": 110, "category": "反形③", "en": "a plural noun", "ja": "複数名詞"}, {"id": 111, "category": "反形③", "en": "an accidental foul", "ja": "偶然の反則"}, {"id": 112, "category": "反形③", "en": "an intentional foul", "ja": "意図的な反則"}, {"id": 113, "category": "反形③", "en": "a loose knot", "ja": "ゆるい結び目"}, {"id": 114, "category": "反形③", "en": "a tight knot", "ja": "きつい結び目"}, {"id": 115, "category": "反形③", "en": "a diligent worker", "ja": "勤勉な労働者"}, {"id": 116, "category": "反形③", "en": "a lazy coworker", "ja": "怠惰な同僚"}, {"id": 117, "category": "反形③", "en": "an adverse wind", "ja": "逆風"}, {"id": 118, "category": "反形③", "en": "an favourable wind", "ja": "追い風"}, {"id": 119, "category": "反形③", "en": "a sharp knife", "ja": "鋭いナイフ"}, {"id": 120, "category": "反形③", "en": "a dull knife", "ja": "切れないナイフ"}, {"id": 121, "category": "反形③", "en": "a trivial issue", "ja": "些細な問題"}, {"id": 122, "category": "反形③", "en": "a significant tissue", "ja": "重要な組織"}, {"id": 123, "category": "反形③", "en": "eccentric conduct", "ja": "奇抜な行動"}, {"id": 124, "category": "反形③", "en": "a conventional notion", "ja": "従来の考え方"}, {"id": 125, "category": "反形③", "en": "biased coverage", "ja": "偏向報道"}, {"id": 126, "category": "反形③", "en": "a neutral faction", "ja": "中立派"}, {"id": 127, "category": "反形③", "en": "ordinary goods", "ja": "普通の品物"}, {"id": 128, "category": "反形③", "en": "a peculiar flavor", "ja": "特有の味"}, {"id": 129, "category": "反形③", "en": "a fragile artifact", "ja": "壊れやすい芸術品"}, {"id": 130, "category": "反形③", "en": "a robust container", "ja": "頑丈な容器"}, {"id": 131, "category": "反形③", "en": "permanent committee", "ja": "常任委員会"}, {"id": 132, "category": "反形③", "en": "an irresolute attitude", "ja": "優柔不断な態度"}, {"id": 133, "category": "反形③", "en": "a persistent disease", "ja": "持続性の病気"}, {"id": 134, "category": "反形③", "en": "fleeting emotions", "ja": "一時的な感情"}, {"id": 135, "category": "反形③", "en": "an eternal recurrence", "ja": "永劫回帰"}, {"id": 136, "category": "反形③", "en": "a transient affection", "ja": "つかの間の愛"}, {"id": 137, "category": "反形③", "en": "an ample incentive", "ja": "十分な動機"}, {"id": 138, "category": "反形③", "en": "insufficient preparation", "ja": "不十分な準備"}, {"id": 139, "category": "反形④", "en": "a tremendous feat", "ja": "とてつもない功績"}, {"id": 140, "category": "反形④", "en": "a tiny fragment", "ja": "小さな断片"}, {"id": 141, "category": "反形④", "en": "domestic balance", "ja": "国内収支"}, {"id": 142, "category": "反形④", "en": "a foreign debt", "ja": "対外債務"}, {"id": 143, "category": "反形④", "en": "vivid description", "ja": "鮮明な描写"}, {"id": 144, "category": "反形④", "en": "dim recollection", "ja": "ぼんやりとした記憶"}, {"id": 145, "category": "反形④", "en": "a swift passage", "ja": "迅速な通過"}, {"id": 146, "category": "反形④", "en": "tardy retribution", "ja": "遅れた報い"}, {"id": 147, "category": "反形④", "en": "an economical measure", "ja": "経済的措置"}, {"id": 148, "category": "反形④", "en": "an extravagant gesture", "ja": "派手な行動"}, {"id": 149, "category": "反形④", "en": "harmful chemicals", "ja": "有害な化学物質"}, {"id": 150, "category": "反形④", "en": "a beneficial feature", "ja": "有益な機能"}, {"id": 151, "category": "反形④", "en": "a stout body", "ja": "がっしりとした体"}, {"id": 152, "category": "反形④", "en": "a slender tip", "ja": "細い先端"}, {"id": 153, "category": "反形④", "en": "a savage manner", "ja": "野蛮な振る舞い"}, {"id": 154, "category": "反形④", "en": "civilized people", "ja": "文明人"}, {"id": 155, "category": "反形④", "en": "abundant particles", "ja": "豊富な粒子"}, {"id": 156, "category": "反形④", "en": "a scant reserve", "ja": "少ない備蓄"}, {"id": 157, "category": "反形④", "en": "a preceding interval", "ja": "前の間隔"}, {"id": 158, "category": "反形④", "en": "a following variable", "ja": "次の変数"}, {"id": 159, "category": "反形④", "en": "a courageous behaviour", "ja": "勇敢な行動"}, {"id": 160, "category": "反形④", "en": "a cowardly nature", "ja": "臆病な性質"}, {"id": 161, "category": "反形④", "en": "a coarse surface", "ja": "粗い表面"}, {"id": 162, "category": "反形④", "en": "a smooth texture", "ja": "滑らかな質感"}, {"id": 163, "category": "反形④", "en": "lean soil", "ja": "痩せた土"}, {"id": 164, "category": "反形④", "en": "a fat cell", "ja": "脂肪細胞"}, {"id": 165, "category": "反形④", "en": "a thin foil", "ja": "薄い薄片"}, {"id": 166, "category": "反形④", "en": "thick smoke", "ja": "濃い煙"}, {"id": 167, "category": "反形④", "en": "damp earth", "ja": "湿った土"}, {"id": 168, "category": "反形④", "en": "dry ash", "ja": "乾燥した灰"}, {"id": 169, "category": "反形④", "en": "a tough case", "ja": "難しい事例/固い箱"}, {"id": 170, "category": "反形④", "en": "tender meat", "ja": "やわらかい肉"}, {"id": 171, "category": "反形⑤", "en": "accessible concourses", "ja": "利用しやすい広場"}, {"id": 172, "category": "反形⑤", "en": "inaccessible resources", "ja": "入手不可な資源"}, {"id": 173, "category": "反形⑤", "en": "an authentic experience", "ja": "本物の経験"}, {"id": 174, "category": "反形⑤", "en": "inauthentic influence", "ja": "偽の影響"}, {"id": 175, "category": "反形⑤", "en": "a coherent policy", "ja": "一貫した政策"}, {"id": 176, "category": "反形⑤", "en": "an incoherent remedy", "ja": "支離滅裂な改善策"}, {"id": 177, "category": "反形⑤", "en": "a dispensable role", "ja": "不要な役割"}, {"id": 178, "category": "反形⑤", "en": "a indispensable goal", "ja": "不可欠な目標"}, {"id": 179, "category": "反形⑤", "en": "a famous astrologer", "ja": "有名な占星術師"}, {"id": 180, "category": "反形⑤", "en": "an infamous figure", "ja": "悪名高い人物"}, {"id": 181, "category": "反形⑤", "en": "a finite resource", "ja": "有限の資源"}, {"id": 182, "category": "反形⑤", "en": "an infinite universe", "ja": "無限の宇宙"}, {"id": 183, "category": "反形⑤", "en": "a legal framework", "ja": "法的枠組み"}, {"id": 184, "category": "反形⑤", "en": "an illegal drug", "ja": "違法薬物"}, {"id": 185, "category": "反形⑤", "en": "a literate population", "ja": "読み書きができる人口"}, {"id": 186, "category": "反形⑤", "en": "an illiterate population", "ja": "識字能力のない人口"}, {"id": 187, "category": "反形⑤", "en": "a mature market", "ja": "成熟市場"}, {"id": 188, "category": "反形⑤", "en": "immature behavior", "ja": "未熟な行動"}, {"id": 189, "category": "反形⑤", "en": "moral principles", "ja": "道徳的原則"}, {"id": 190, "category": "反形⑤", "en": "an immoral act", "ja": "非道徳的な行動"}, {"id": 191, "category": "反形⑤", "en": "mortal danger", "ja": "致命的な危険"}, {"id": 192, "category": "反形⑤", "en": "an immortal legend", "ja": "不滅の伝説"}, {"id": 193, "category": "反形⑤", "en": "a partial summary", "ja": "部分的要約"}, {"id": 194, "category": "反形⑤", "en": "an impartial inquiry", "ja": "公平な調査"}, {"id": 195, "category": "反形⑤", "en": "a patient manager", "ja": "我慢強い店長"}, {"id": 196, "category": "反形⑤", "en": "an impatient customer", "ja": "せっかちな顧客"}, {"id": 197, "category": "反形⑤", "en": "pending decisions", "ja": "保留中の決定"}, {"id": 198, "category": "反形⑤", "en": "an impending crisis", "ja": "差し迫った危機"}, {"id": 199, "category": "反形⑤", "en": "a polite interaction", "ja": "礼儀正しい交流"}, {"id": 200, "category": "反形⑤", "en": "an impolite reaction", "ja": "無礼な反応"}, {"id": 201, "category": "反形⑤", "en": "a rational choice", "ja": "合理的選択"}, {"id": 202, "category": "反形⑤", "en": "irrational advice", "ja": "理不尽な助言"}, {"id": 203, "category": "反形⑤", "en": "a regular pattern", "ja": "定期的なパターン"}, {"id": 204, "category": "反形⑤", "en": "an irregular heartbeat", "ja": "不規則な心拍"}, {"id": 205, "category": "反形⑤", "en": "relevant information", "ja": "関連する情報"}, {"id": 206, "category": "反形⑤", "en": "irrelevant speculation", "ja": "無関係な推測"}, {"id": 207, "category": "反形⑤", "en": "religious beliefs", "ja": "宗教的信念"}, {"id": 208, "category": "反形⑤", "en": "irreligious attitudes", "ja": "不敬な態度"}, {"id": 209, "category": "反形⑤", "en": "a resistible temptation", "ja": "断れる誘惑"}, {"id": 210, "category": "反形⑤", "en": "an irresistible invitation", "ja": "断れない招待"}, {"id": 211, "category": "反形⑤", "en": "resolute reliance", "ja": "断固たる信頼"}, {"id": 212, "category": "反形⑤", "en": "an irresolute stance", "ja": "優柔不断な姿勢"}, {"id": 213, "category": "反形⑤", "en": "sane reasoning", "ja": "良識的推論"}, {"id": 214, "category": "反形⑤", "en": "insane behavior", "ja": "狂気の行動"}, {"id": 215, "category": "反形⑤", "en": "a significant discovery", "ja": "重要な発見"}, {"id": 216, "category": "反形⑤", "en": "an insignificant anomaly", "ja": "取るに足らない例外"}, {"id": 217, "category": "反形⑤", "en": "a valid segment", "ja": "有効な区分"}, {"id": 218, "category": "反形⑤", "en": "an invalid argument", "ja": "無効な議論"}, {"id": 219, "category": "反形⑤", "en": "a visible effect", "ja": "目に見える効果"}, {"id": 220, "category": "反形⑤", "en": "an invisible defect", "ja": "目に見えない欠陥"}, {"id": 221, "category": "反形⑤", "en": "voluntary action", "ja": "自主的な行動"}, {"id": 222, "category": "反形⑤", "en": "an involuntary reaction", "ja": "不随意反応"}, {"id": 223, "category": "反形⑤", "en": "a dependent economy", "ja": "依存経済"}, {"id": 224, "category": "反形⑤", "en": "an independent colony", "ja": "独立した植民地"}, {"id": 225, "category": "反形⑤", "en": "an expensive investment", "ja": "高価な投資"}, {"id": 226, "category": "反形⑤", "en": "inexpensive equipment", "ja": "廉価な装置"}, {"id": 227, "category": "反形⑤", "en": "a possible outcome", "ja": "ありうる結果"}, {"id": 228, "category": "反形⑤", "en": "an impossible income", "ja": "不可能な収入"}, {"id": 229, "category": "反形⑤", "en": "a prudent applicant", "ja": "慎重な志願者"}, {"id": 230, "category": "反形⑤", "en": "an imprudent attendant", "ja": "軽率な係員"}, {"id": 231, "category": "反形⑤", "en": "a probable cause", "ja": "あり得る原因"}, {"id": 232, "category": "反形⑤", "en": "an improbable effect", "ja": "ありえない結果"}, {"id": 233, "category": "ing/pp", "en": "alarming statistics", "ja": "驚きの統計"}, {"id": 234, "category": "ing/pp", "en": "alarmed citizens", "ja": "驚いた市民"}, {"id": 235, "category": "ing/pp", "en": "an amazing performance", "ja": "驚異の演技"}, {"id": 236, "category": "ing/pp", "en": "an amazed audience", "ja": "驚いた観客"}, {"id": 237, "category": "ing/pp", "en": "an amusing anecdote", "ja": "面白い逸話"}, {"id": 238, "category": "ing/pp", "en": "an amused playmate", "ja": "楽しんでいる仲間"}, {"id": 239, "category": "ing/pp", "en": "an annoying procedure", "ja": "厄介な手続き"}, {"id": 240, "category": "ing/pp", "en": "an annoyed customer", "ja": "イライラした顧客"}, {"id": 241, "category": "ing/pp", "en": "astonishing results", "ja": "驚きの結果"}, {"id": 242, "category": "ing/pp", "en": "an astonished researcher", "ja": "驚いた研究者"}, {"id": 243, "category": "ing/pp", "en": "a bewildering maze", "ja": "混乱させる迷路"}, {"id": 244, "category": "ing/pp", "en": "a bewildered traveler", "ja": "困惑した旅行者"}, {"id": 245, "category": "ing/pp", "en": "a boring lecture", "ja": "つまらない講義"}, {"id": 246, "category": "ing/pp", "en": "a bored student", "ja": "退屈した学生"}, {"id": 247, "category": "ing/pp", "en": "confusing instructions", "ja": "わかりにくい指示"}, {"id": 248, "category": "ing/pp", "en": "confused users", "ja": "混乱した使用者"}, {"id": 249, "category": "ing/pp", "en": "depressing news", "ja": "悲しいニュース"}, {"id": 250, "category": "ing/pp", "en": "depressed viewers", "ja": "憂鬱な視聴者"}, {"id": 251, "category": "ing/pp", "en": "a disappointing result", "ja": "期待外れの結果"}, {"id": 252, "category": "ing/pp", "en": "a disappointed team", "ja": "失望したチーム"}, {"id": 253, "category": "ing/pp", "en": "discouraging feedback", "ja": "落胆させる反応"}, {"id": 254, "category": "ing/pp", "en": "a discouraged worker", "ja": "落胆した労働者"}, {"id": 255, "category": "ing/pp", "en": "disgusting behavior", "ja": "不愉快な行動"}, {"id": 256, "category": "ing/pp", "en": "a disgusted viewer", "ja": "嫌悪した視聴者"}, {"id": 257, "category": "ing/pp", "en": "a disturbing trend", "ja": "憂慮すべき傾向"}, {"id": 258, "category": "ing/pp", "en": "a disturbed habitat", "ja": "破壊された生息地"}, {"id": 259, "category": "ing/pp", "en": "an embarrassing situation", "ja": "恥ずかしい状況"}, {"id": 260, "category": "ing/pp", "en": "an embarrassed musician", "ja": "気まずいミュージシャン"}, {"id": 261, "category": "ing/pp", "en": "an exciting game", "ja": "ワクワクする試合"}, {"id": 262, "category": "ing/pp", "en": "excited spectators", "ja": "興奮した観衆"}, {"id": 263, "category": "ing/pp", "en": "exhausting training", "ja": "疲れる訓練"}, {"id": 264, "category": "ing/pp", "en": "an exhausted athlete", "ja": "疲れ果てたアスリート"}, {"id": 265, "category": "ing/pp", "en": "a fascinating discovery", "ja": "魅力的な発見"}, {"id": 266, "category": "ing/pp", "en": "a fascinated scientist", "ja": "魅了された科学者"}, {"id": 267, "category": "ing/pp", "en": "a frightening signboard", "ja": "恐ろしい看板"}, {"id": 268, "category": "ing/pp", "en": "a frightened child", "ja": "怯えた子供"}, {"id": 269, "category": "ing/pp", "en": "a humiliating experience", "ja": "恥ずかしい経験"}, {"id": 270, "category": "ing/pp", "en": "a humiliated individual", "ja": "屈辱を受けた人"}, {"id": 271, "category": "ing/pp", "en": "an interesting fact", "ja": "興味深い事実"}, {"id": 272, "category": "ing/pp", "en": "an interested party", "ja": "関心のある連中"}, {"id": 273, "category": "ing/pp", "en": "an irritating noise", "ja": "不快な騒音"}, {"id": 274, "category": "ing/pp", "en": "an irritated audience", "ja": "イライラした聴衆"}, {"id": 275, "category": "ing/pp", "en": "a scary story", "ja": "怖い話"}, {"id": 276, "category": "ing/pp", "en": "a scared animal", "ja": "怯えた動物"}, {"id": 277, "category": "ing/pp", "en": "a startling revelation", "ja": "驚きの新発見"}, {"id": 278, "category": "ing/pp", "en": "a startled technician", "ja": "驚いた技術者"}, {"id": 279, "category": "ing/pp", "en": "terrifying events", "ja": "恐ろしい出来事"}, {"id": 280, "category": "ing/pp", "en": "terrified parents", "ja": "怯えた両親"}, {"id": 281, "category": "ing/pp", "en": "a threatening storm", "ja": "脅威となる嵐"}, {"id": 282, "category": "ing/pp", "en": "threatened species", "ja": "絶滅危惧種"}, {"id": 283, "category": "ing/pp", "en": "a thrilling adventure", "ja": "スリリングな冒険"}, {"id": 284, "category": "ing/pp", "en": "a thrilled explorer", "ja": "興奮した探検家"}, {"id": 285, "category": "ful/able", "en": "comparable data", "ja": "比較可能なデータ"}, {"id": 286, "category": "ful/able", "en": "a comparative study", "ja": "比較研究"}, {"id": 287, "category": "ful/able", "en": "a desirable outcome", "ja": "望ましい結果"}, {"id": 288, "category": "ful/able", "en": "a desirous youth", "ja": "切望する青年"}, {"id": 289, "category": "ful/able", "en": "an imaginable scenario", "ja": "想像可能なシナリオ"}, {"id": 290, "category": "ful/able", "en": "an imaginary friend", "ja": "空想の友人"}, {"id": 291, "category": "ful/able", "en": "an imaginative director", "ja": "想像力のある演出家"}, {"id": 292, "category": "ful/able", "en": "perceptible differences", "ja": "知覚可能な違い"}, {"id": 293, "category": "ful/able", "en": "perceptive observers", "ja": "洞察力のある観察者"}, {"id": 294, "category": "ful/able", "en": "a regretful manager", "ja": "後悔する経営者"}, {"id": 295, "category": "ful/able", "en": "regrettable mistakes", "ja": "悔やまれるミス"}, {"id": 296, "category": "ful/able", "en": "respectable members", "ja": "尊敬される仲間"}, {"id": 297, "category": "ful/able", "en": "respectful attitudes", "ja": "尊敬の態度"}, {"id": 298, "category": "ful/able", "en": "respective roles", "ja": "それぞれの役割"}, {"id": 299, "category": "ful/able", "en": "sensible behavior", "ja": "賢明な行動"}, {"id": 300, "category": "ful/able", "en": "a sensitive character", "ja": "敏感な性格"}, {"id": 301, "category": "混 a/b", "en": "acceptable risk", "ja": "許容範囲のリスク"}];
+
+const CATEGORY_ORDER = ["反形①","反形②","反形③","反形④","反形⑤","ing/pp","ful/able","混 a/b"];
+const CATEGORY_LABELS = {
+  "反形①":"反形①",
+  "反形②":"反形②",
+  "反形③":"反形③",
+  "反形④":"反形④",
+  "反形⑤":"反形⑤",
+  "ing/pp":"ing / p.p.",
+  "ful/able":"ful / able",
+  "混 a/b":"混 a/b"
+};
+
+const state = {
+  category: null,
+  count: 10,
+  mode: "en-ja",
+  questions: [],
+  current: 0,
+  correct: 0,
+  wrong: [],
+  startTime: 0,
+  timerId: null,
+  locked: false
+};
+
+const $ = id => document.getElementById(id);
+
+function show(id) {
+  ["home","setup","quiz","result"].forEach(x => $(x).classList.add("hidden"));
+  $(id).classList.remove("hidden");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i=a.length-1;i>0;i--) {
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+
+function formatTime(sec) {
+  sec = Math.max(0, Math.round(sec));
+  const m = Math.floor(sec/60);
+  const s = sec%60;
+  return `${m}:${String(s).padStart(2,"0")}`;
+}
+
+function buildRangeButtons() {
+  const holder = $("rangeButtons");
+  holder.innerHTML = "";
+  CATEGORY_ORDER.forEach(cat => {
+    const items = WORDS.filter(w => w.category === cat);
+    if (!items.length) return;
+    const btn = document.createElement("button");
+    btn.className = "range-btn";
+    btn.innerHTML = `${CATEGORY_LABELS[cat]}<small>${items.length}語</small>`;
+    btn.onclick = () => selectRange(cat);
+    holder.appendChild(btn);
+  });
+
+  const allBtn = document.createElement("button");
+  allBtn.className = "range-btn";
+  allBtn.innerHTML = `全範囲ランダム<small>${WORDS.length}語</small>`;
+  allBtn.onclick = () => selectRange("ALL");
+  holder.appendChild(allBtn);
+}
+
+function selectRange(cat) {
+  state.category = cat;
+  const n = cat === "ALL" ? WORDS.length : WORDS.filter(w => w.category === cat).length;
+  $("selectedRange").textContent = cat === "ALL"
+    ? `全範囲ランダム（${n}語）`
+    : `${CATEGORY_LABELS[cat]}（${n}語）`;
+
+  document.querySelectorAll("[data-count]").forEach(b => b.classList.remove("selected"));
+  document.querySelector('[data-count="10"]').classList.add("selected");
+  state.count = 10;
+  show("setup");
+}
+
+document.querySelectorAll("[data-count]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-count]").forEach(b => b.classList.remove("selected"));
+    btn.classList.add("selected");
+    state.count = btn.dataset.count === "all" ? "all" : Number(btn.dataset.count);
+  });
+});
+
+document.querySelectorAll("[data-mode]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.remove("selected"));
+    btn.classList.add("selected");
+    state.mode = btn.dataset.mode;
+  });
+});
+
+function poolForCurrentRange() {
+  return state.category === "ALL"
+    ? [...WORDS]
+    : WORDS.filter(w => w.category === state.category);
+}
+
+function makeQuestions(baseItems=null) {
+  const pool = poolForCurrentRange();
+  let selected;
+  if (baseItems) {
+    selected = [...baseItems];
+  } else {
+    const n = state.count === "all" ? pool.length : Math.min(state.count, pool.length);
+    selected = shuffle(pool).slice(0,n);
+  }
+
+  return selected.map(item => {
+    const distractorPool = pool.filter(w => w.id !== item.id);
+    const choicesSource = shuffle(distractorPool).slice(0,3);
+    const correctText = state.mode === "en-ja" ? item.ja : item.en;
+    const choices = shuffle([
+      correctText,
+      ...choicesSource.map(w => state.mode === "en-ja" ? w.ja : w.en)
+    ]);
+
+    return {
+      item,
+      questionText: state.mode === "en-ja" ? item.en : item.ja,
+      correctText,
+      choices
+    };
+  });
+}
+
+function startQuiz(baseItems=null) {
+  clearInterval(state.timerId);
+  state.questions = makeQuestions(baseItems);
+  state.current = 0;
+  state.correct = 0;
+  state.wrong = [];
+  state.startTime = Date.now();
+  state.locked = false;
+  state.timerId = setInterval(updateTimer, 250);
+  show("quiz");
+  renderQuestion();
+}
+
+function updateTimer() {
+  const sec = (Date.now()-state.startTime)/1000;
+  $("timer").textContent = formatTime(sec);
+}
+
+function renderQuestion() {
+  state.locked = false;
+  $("feedback").textContent = "";
+  const q = state.questions[state.current];
+  const total = state.questions.length;
+
+  $("progressText").textContent = `${state.current+1} / ${total}`;
+  $("progressBar").style.width = `${(state.current/total)*100}%`;
+  $("qId").textContent = `No. ${q.item.id} ｜ ${q.item.category}`;
+  $("question").textContent = q.questionText;
+
+  const holder = $("answers");
+  holder.innerHTML = "";
+  q.choices.forEach(choice => {
+    const btn = document.createElement("button");
+    btn.className = "answer";
+    btn.textContent = choice;
+    btn.onclick = () => answerQuestion(btn, choice);
+    holder.appendChild(btn);
+  });
+}
+
+function answerQuestion(btn, choice) {
+  if (state.locked) return;
+  state.locked = true;
+  const q = state.questions[state.current];
+  const buttons = [...document.querySelectorAll(".answer")];
+
+  buttons.forEach(b => {
+    b.disabled = true;
+    if (b.textContent === q.correctText) b.classList.add("correct");
+  });
+
+  if (choice === q.correctText) {
+    state.correct++;
+    $("feedback").textContent = "○ 正解";
+    $("feedback").style.color = "var(--ok)";
+  } else {
+    btn.classList.add("wrong");
+    state.wrong.push(q.item);
+    $("feedback").textContent = `× 正解：${q.correctText}`;
+    $("feedback").style.color = "var(--ng)";
+  }
+
+  setTimeout(() => {
+    state.current++;
+    if (state.current >= state.questions.length) {
+      finishQuiz();
+    } else {
+      renderQuestion();
+    }
+  }, 750);
+}
+
+function finishQuiz() {
+  clearInterval(state.timerId);
+  const elapsed = (Date.now()-state.startTime)/1000;
+  const total = state.questions.length;
+  const pct = Math.round((state.correct/total)*100);
+
+  $("progressBar").style.width = "100%";
+  $("score").textContent = `${state.correct} / ${total}`;
+  $("scoreSub").textContent = state.category === "ALL"
+    ? "全範囲ランダム"
+    : CATEGORY_LABELS[state.category];
+  $("accuracy").textContent = `${pct}%`;
+  $("totalTime").textContent = formatTime(elapsed);
+  $("avgTime").textContent = `${(elapsed/total).toFixed(1)}秒`;
+
+  const area = $("wrongArea");
+  if (state.wrong.length === 0) {
+    area.innerHTML = `<div style="text-align:center;font-weight:800;color:var(--ok);margin:14px 0;">全問正解！</div>`;
+    $("retryWrongBtn").classList.add("hidden");
+  } else {
+    $("retryWrongBtn").classList.remove("hidden");
+    const ids = state.wrong.map(w => w.id).join(" / ");
+    area.innerHTML = `
+      <div style="font-weight:800;margin-top:14px;">間違えた番号</div>
+      <div style="font-size:18px;margin:6px 0 12px;">${ids}</div>
+      <div class="wrong-list">
+        ${state.wrong.map(w => `
+          <div class="wrong-item">
+            <b>No. ${w.id}</b><br>
+            ${escapeHtml(w.en)}<br>
+            <span style="color:var(--sub)">${escapeHtml(w.ja)}</span>
+          </div>
+        `).join("")}
+      </div>`;
+  }
+  show("result");
+}
+
+function escapeHtml(s) {
+  return String(s)
+    .replaceAll("&","&amp;")
+    .replaceAll("<","&lt;")
+    .replaceAll(">","&gt;")
+    .replaceAll('"',"&quot;")
+    .replaceAll("'","&#039;");
+}
+
+$("startBtn").onclick = () => startQuiz();
+$("backHomeBtn").onclick = () => show("home");
+$("resultHomeBtn").onclick = () => show("home");
+$("retrySameBtn").onclick = () => startQuiz();
+$("retryWrongBtn").onclick = () => {
+  const items = [...state.wrong];
+  if (items.length) startQuiz(items);
+};
+
+buildRangeButtons();
+show("home");
+</script>
+</body>
+</html>
