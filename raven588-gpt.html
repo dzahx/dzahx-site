@@ -1,14 +1,64 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="RAVEN588 GPT音声入力トレーニング"><title>GPT音声入力トレーニング | RAVEN588</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="RAVEN588 Voice Input Training"><title>Voice Input Training | RAVEN588</title>
 <style>
 :root{color-scheme:dark;--bg:#030303;--panel:#111113;--strong:#18181b;--line:rgba(255,255,255,.14);--hot:rgba(255,255,255,.3);--text:#f7f7f2;--muted:#b7b7aa;--lime:#e9ff2f;--cyan:#00d7ff;--pink:#ff4d9d}*{box-sizing:border-box}html{background:var(--bg)}body{min-height:100vh;margin:0;background:radial-gradient(circle at 50% -8%,rgba(0,215,255,.16),transparent 34%),linear-gradient(180deg,rgba(255,255,255,.06),transparent 28%),var(--bg);color:var(--text);font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}.page{width:min(100% - 28px,680px);margin:auto;padding:22px 0 48px}.back{display:inline-flex;align-items:center;min-height:48px;color:var(--muted);font-size:14px;font-weight:800;text-decoration:none}.hero{padding:22px 0 28px}.eyebrow{margin:0 0 10px;color:var(--cyan);font-size:12px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}h1{max-width:10em;margin:0;font-size:clamp(34px,10vw,58px);font-weight:950;line-height:1.04;text-shadow:0 0 22px rgba(0,215,255,.25),2px 0 rgba(233,255,47,.3),-2px 0 rgba(255,77,157,.28)}.intro{white-space:pre-line;margin:18px 0 0;padding:16px;border-left:3px solid var(--lime);border-radius:0 8px 8px 0;background:rgba(255,255,255,.045);color:var(--muted);font-size:15px;font-weight:700;line-height:1.8}.categories{display:grid;gap:12px}.category{overflow:hidden;border:1px solid var(--line);border-radius:10px;background:rgba(17,17,19,.88);box-shadow:0 12px 30px rgba(0,0,0,.24)}summary{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;min-height:70px;padding:15px 16px;cursor:pointer;list-style:none;font-size:18px;font-weight:900}summary::-webkit-details-marker{display:none}.count{color:var(--muted);font-size:12px;font-weight:800}.chevron{color:var(--lime);font-size:22px;transition:transform 160ms ease}details[open] .chevron{transform:rotate(90deg)}.volumes{display:grid;grid-template-columns:1fr;gap:10px;padding:2px 12px 14px;border-top:1px solid var(--line)}.volume-link{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;min-height:62px;margin-top:10px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--strong);color:inherit;text-decoration:none}.volume-label{font-size:16px;font-weight:900}.external{display:inline-flex;gap:6px;align-items:center;color:var(--cyan);font-size:11px;font-weight:800}.status{color:var(--muted);line-height:1.7}.error{color:#ff7b9f}a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}@media(hover:hover){.back:hover{color:var(--text)}summary:hover,.volume-link:hover{background:#202024;border-color:var(--hot)}}@media(min-width:560px){.volumes{grid-template-columns:repeat(2,1fr)}.volume-link{min-height:68px}}@media(min-width:680px){.page{padding-top:34px}.hero{padding-top:32px}}
+
+.volume-link{grid-template-columns:42px minmax(0,1fr);gap:2px 12px}
+.badge{grid-row:1/3;display:grid;place-items:center;height:42px;border:1px solid var(--hot);border-radius:8px;color:var(--cyan);font-size:14px;font-weight:950}
+.volume-link.app{grid-column:1/-1;padding:16px;border-color:rgba(233,255,47,.5);background:linear-gradient(135deg,rgba(233,255,47,.14),rgba(0,215,255,.09)),var(--strong)}
+.app .badge,.app .external{color:var(--lime)}
+.app:hover{border-color:var(--lime)}
 </style>
 </head>
-<body><main class="page"><a class="back" href="./raven588.html">‹ RAVEN588へ戻る</a><header class="hero"><p class="eyebrow">Voice input training</p><h1 id="page-title">GPT音声入力トレーニング</h1><p id="page-description" class="intro">トレーニングデータを読み込んでいます…</p></header><section id="categories" class="categories" aria-label="文法項目"><p class="status">文法項目を読み込んでいます…</p></section></main>
+<body><main class="page"><a class="back" href="./raven588.html">‹ RAVEN588へ戻る</a><header class="hero"><p class="eyebrow">RAVEN588</p><h1 id="page-title">Voice Input Training</h1><p id="page-description" class="intro">トレーニングデータを読み込んでいます…</p></header><section id="categories" class="categories" aria-label="文法項目"><p class="status">文法項目を読み込んでいます…</p></section></main>
 <script>
 const titleElement=document.querySelector("#page-title"),descriptionElement=document.querySelector("#page-description"),categoriesElement=document.querySelector("#categories");
-function createCategory(category,index){const details=document.createElement("details");details.className="category";if(index===0)details.open=true;const summary=document.createElement("summary");const name=document.createElement("span");name.textContent=category.name;const count=document.createElement("span");count.className="count";count.textContent=`${category.volumes.length} volumes`;const chevron=document.createElement("span");chevron.className="chevron";chevron.setAttribute("aria-hidden","true");chevron.textContent="›";summary.append(name,count,chevron);const volumes=document.createElement("div");volumes.className="volumes";category.volumes.forEach(volume=>{const link=document.createElement("a");link.className="volume-link";link.href=volume.url;link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",`${category.name} ${volume.label}をChatGPTで開く（外部リンク）`);const label=document.createElement("span");label.className="volume-label";label.textContent=volume.label;const external=document.createElement("span");external.className="external";external.textContent="外部リンク ↗";link.append(label,external);volumes.append(link)});details.append(summary,volumes);return details}
+function trainingLink(item,categoryName){
+  const url=new URL(item.url,document.baseURI);
+  const internal=url.origin===location.origin;
+  const chatGPT=!internal && /(^|\.)(chatgpt\.com|chat\.openai\.com)$/i.test(url.hostname);
+  const link=document.createElement("a");
+  link.className=internal?"volume-link app":"volume-link";
+  link.href=url.href;
+  link.target="_blank";
+  link.rel="noopener noreferrer";
+  const badge=document.createElement("span");
+  badge.className="badge";
+  badge.textContent=internal?"APP":chatGPT?"GPT":"WEB";
+  const label=document.createElement("span");
+  label.className="volume-label";
+  label.textContent=item.label;
+  const action=document.createElement("span");
+  action.className="external";
+  action.textContent=(internal?"Start Training":chatGPT?"Open ChatGPT":"Open Website")+" ↗";
+  const name=item.label.startsWith(categoryName)?item.label:categoryName+" "+item.label;
+  link.setAttribute("aria-label",name+(chatGPT?"をChatGPTで開く":"を開く")+"（新しいタブ）");
+  link.append(badge,label,action);
+  return link;
+}
+function createCategory(category,index){
+  const details=document.createElement("details");
+  details.className="category";
+  details.open=index===0;
+  const summary=document.createElement("summary");
+  const name=document.createElement("span");
+  name.textContent=category.name;
+  const count=document.createElement("span");
+  count.className="count";
+  count.textContent=(category.app?"1 app · ":"")+category.volumes.length+" volumes";
+  const chevron=document.createElement("span");
+  chevron.className="chevron";
+  chevron.setAttribute("aria-hidden","true");
+  chevron.textContent="›";
+  summary.append(name,count,chevron);
+  const volumes=document.createElement("div");
+  volumes.className="volumes";
+  if(category.app)volumes.append(trainingLink(category.app,category.name));
+  for(const volume of category.volumes)volumes.append(trainingLink(volume,category.name));
+  details.append(summary,volumes);
+  return details;
+}
 fetch("./data/raven588-gpt.json").then(response=>{if(!response.ok)throw new Error();return response.json()}).then(data=>{if(!Array.isArray(data.categories)||!data.categories.length)throw new Error();titleElement.textContent=data.title;descriptionElement.textContent=data.description;categoriesElement.replaceChildren(...data.categories.map(createCategory))}).catch(()=>{descriptionElement.textContent="RAVEN588専用トレーニングです。";const message=document.createElement("p");message.className="status error";message.textContent="トレーニングデータを読み込めませんでした。時間をおいてもう一度お試しください。";categoriesElement.replaceChildren(message)});
 </script></body></html>

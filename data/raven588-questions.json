@@ -1,0 +1,166 @@
+{
+  "chapters": [
+    {
+      "id": "it",
+      "name": "形式のit",
+      "questions": [
+        {
+          "id": "it-001",
+          "volume": null,
+          "english": "It never occurred to me that you betrayed me.",
+          "japanese": "あなたが私を裏切るなんて思い浮かばなかった。"
+        },
+        {
+          "id": "it-002",
+          "volume": null,
+          "english": "It’s careless of you to ignore what I mean.",
+          "japanese": "あなたが私の意図を無視したのは不注意でした。"
+        },
+        {
+          "id": "it-003",
+          "volume": null,
+          "english": "It’s impossible for you to make both ends meet.",
+          "japanese": "あなたが収支を合わせるのは不可能です。"
+        },
+        {
+          "id": "it-004",
+          "volume": null,
+          "english": "It cost me a lot to pay a subscription fee.",
+          "japanese": "購読料を支払うのに多額の費用がかかりました。"
+        },
+        {
+          "id": "it-005",
+          "volume": null,
+          "english": "It took many years for your broken heart to heal.",
+          "japanese": "あなたの傷ついた心が癒えるのに何年もかかりました。"
+        },
+        {
+          "id": "it-006",
+          "volume": null,
+          "english": "It’s clear that nobody in the room wants to be here.",
+          "japanese": "この部屋にいる誰もがここにいたくないことは明らかです。"
+        },
+        {
+          "id": "it-007",
+          "volume": null,
+          "english": "It’s natural that they should look pale with fear.",
+          "japanese": "彼らが恐怖で青ざめているのは当然です。"
+        },
+        {
+          "id": "it-008",
+          "volume": null,
+          "english": "It’s safe to say that the situation will be clear.",
+          "japanese": "状況がはっきりすると言っても差し支えない。"
+        },
+        {
+          "id": "it-009",
+          "volume": null,
+          "english": "It’s no wonder that they think the end is near.",
+          "japanese": "彼らが終わりが近いと思うのも無理はありません。"
+        },
+        {
+          "id": "it-010",
+          "volume": null,
+          "english": "It’s not too much to say that a big surprise will come with me.",
+          "japanese": "私と共に大きな驚きが来ると言っても過言ではありません。"
+        },
+        {
+          "id": "it-011",
+          "volume": null,
+          "english": "It makes no difference to me which tool is made of steel.",
+          "japanese": "どの道具がスチール製かは私にとって関係ありません。"
+        },
+        {
+          "id": "it-012",
+          "volume": null,
+          "english": "It goes without saying that this is the real deal.",
+          "japanese": "これが本物であることは言うまでもありません。"
+        },
+        {
+          "id": "it-013",
+          "volume": null,
+          "english": "It’s nice taking a walk after tea.",
+          "japanese": "お茶の後に散歩するのは気持ちがいいです。"
+        },
+        {
+          "id": "it-014",
+          "volume": null,
+          "english": "It’s no use trying to persuade me.",
+          "japanese": "私を説得しようとしても無駄です。"
+        },
+        {
+          "id": "it-015",
+          "volume": null,
+          "english": "It won’t be long before they set you free.",
+          "japanese": "間もなく彼らがあなたを自由にするでしょう。"
+        },
+        {
+          "id": "it-016",
+          "volume": null,
+          "english": "It’s been a long time since I went on a journey.",
+          "japanese": "旅に出てから長い時間が経ちました。"
+        },
+        {
+          "id": "it-017",
+          "volume": null,
+          "english": "It happens that the CEO is looking for a new attorney.",
+          "japanese": "たまたまCEOが新しい弁護士を探しています。"
+        },
+        {
+          "id": "it-018",
+          "volume": null,
+          "english": "It doesn’t matter to me who will be the nominee.",
+          "japanese": "誰が候補者になるかは私にとって重要ではありません。"
+        },
+        {
+          "id": "it-019",
+          "volume": null,
+          "english": "It depends on you whether we are thought of as a promising team.",
+          "japanese": "私たちが有望なチームと見なされるかどうかは、あなた次第です。"
+        },
+        {
+          "id": "it-020",
+          "volume": null,
+          "english": "It follows that he will be chosen as the leader of his faculty.",
+          "japanese": "彼が学部のリーダーに選ばれるのは当然の成り行きです。"
+        },
+        {
+          "id": "it-021",
+          "volume": null,
+          "english": "I think it easy for you to get along with a new employee.",
+          "japanese": "あなたが新しい社員とうまくやっていくのは簡単だと思います。"
+        },
+        {
+          "id": "it-022",
+          "volume": null,
+          "english": "I found it evident that the suspect was guilty.",
+          "japanese": "容疑者が有罪であることは明白だと分かりました。"
+        },
+        {
+          "id": "it-023",
+          "volume": null,
+          "english": "I owe it to you that we can conduct a worldwide survey.",
+          "japanese": "私たちが世界的な調査を行えるのは、あなたのおかげです。"
+        },
+        {
+          "id": "it-024",
+          "volume": null,
+          "english": "I take it for granted that we should work like busy bees.",
+          "japanese": "私たちが忙しい蜂のように働くのは当然のことだと考えています。"
+        },
+        {
+          "id": "it-025",
+          "volume": null,
+          "english": "I made it clear that a man in authority is not always an authority.",
+          "japanese": "権力を持つ人が必ずしも権威であるとは限らないことを明らかにしました。"
+        },
+        {
+          "id": "it-026",
+          "volume": null,
+          "english": "I made it known that my favorite dish is my mom’s spaghetti.",
+          "japanese": "私の好きな料理が母のスパゲッティであることを公表しました。"
+        }
+      ]
+    }
+  ]
+}

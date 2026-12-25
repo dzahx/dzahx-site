@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAVEN588 | DzahX</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101827;color:#eef4ff;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:24px}h1{color:#7cbaff;margin:0;font-size:36px}small{color:#aabbd0}section{background:#1c293c;border:1px solid #34465f;border-radius:16px;padding:20px;margin:16px 0}label{display:block;margin:10px 0 5px}button,select,input{font:inherit;border-radius:9px;padding:12px;border:1px solid #526580;background:#25364d;color:white}button{cursor:pointer;margin:4px}button:disabled{opacity:.4;cursor:default}button.primary{background:#1768b5;border-color:#5aabff}input{width:100%;margin:10px 0}select{max-width:100%}#prompt{font-size:26px;font-weight:bold;color:#9bceff}.passiveSuffix{color:#ff9a9a}#base{font-size:23px}#feedback{min-height:2em;white-space:pre-wrap}progress{width:100%;accent-color:#65adff}#mic{font-size:20px;padding:16px 24px} .good{color:#83e6b1}.bad{color:#ffd08a} [hidden]{display:none!important}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a9d4ff} 
+textarea{display:block;resize:vertical;width:100%;font:inherit;font-size:18px;line-height:1.5;padding:12px;margin:10px 0;border:1px solid #526580;border-radius:9px;background:#25364d;color:white}
+summary{cursor:pointer;color:#9bceff}li{padding:12px 0;border-bottom:1px solid #34465f}li div{margin-top:5px;color:#cad9ed}
+#prompt{font-size:clamp(20px,4vw,26px);line-height:1.5}
+#quiz,#result{scroll-margin:10px;overflow-wrap:anywhere}
+@media(max-width:540px){main{padding:12px}section{padding:14px}h1{font-size:30px}button{margin:4px 2px}#mic{padding:12px;font-size:17px}select{width:100%}ol{padding-left:24px}}
+</style>
+<main>
+<header>
+<small>DzahX ENGLISH LEARNING</small>
+<h1>RAVEN588</h1>
+<small>Voice Training / 和文英訳</small>
+</header>
+<section>
+<label for="course">出題範囲</label>
+<select id="course">
+</select>
+<label for="order">出題順</label>
+<select id="order">
+<option value="normal">順番通り</option>
+<option value="random">ランダム</option>
+</select>
+<label>
+<input id="auto" type="checkbox" style="width:auto" checked> 正解後に自動で次へ</label>
+<label>
+<input id="voice" type="checkbox" style="width:auto" checked> 判定を英語で読み上げる</label>
+<button class="primary" id="start" disabled>START / 最初から</button>
+<small role="status" id="loading">読み込み中…</small>
+</section>
+<section id="quiz" hidden>
+<div id="progressText">
+</div>
+<progress id="progress">
+</progress>
+<p>
+<small id="chapter">
+</small>
+</p>
+<div id="prompt">
+</div>
+<p>
+<button class="primary" id="mic">🎙 音声入力開始</button>
+<button id="stop" disabled>音声入力終了</button>
+</p>
+<small id="status" role="status">
+</small>
+<label for="answer">認識結果 / 自由に修正可能</label>
+<textarea id="answer" lang="en" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="English answer">
+</textarea>
+<button id="check">判定</button>
+<button id="model">模範解答・音声</button>
+<button id="next">次の問題</button>
+<p id="feedback" role="status" aria-live="polite">
+</p>
+</section>
+<section id="result" hidden>
+<h2>RESULT</h2>
+<p id="score">
+</p>
+<div id="details">
+</div>
+<button id="review">間違い・未正解の問題を復習</button>
+</section>
+<section>
+<small>音声入力終了後、認識結果を自由に修正して「判定」を押してください。途中で認識が終了した場合は自動再開を試みます。音声認識は Chrome 推奨。HTTPS または localhost で利用し、マイクを許可してください。ブラウザの音声認識サービスに音声が送信される場合があります。判定は認識された英文の一致を確認するもので、発音の精密評価ではありません。</small>
+</section>
+<section>
+<details id="list">
+<summary>英文・和訳一覧</summary>
+<ol id="pairs">
+</ol>
+</details>
+</section>
+</main>
+<script src="./scripts/raven588-training.js"></script>
+</html>
