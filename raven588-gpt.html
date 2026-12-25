@@ -47,7 +47,7 @@ function createCategory(category,index){
   name.textContent=category.name;
   const count=document.createElement("span");
   count.className="count";
-  count.textContent=[category.app?"1 app":"",category.volumes.length?category.volumes.length+" volumes":""].filter(Boolean).join(" · ");
+  count.textContent=category.volumes.length ? category.volumes.length+" volumes + 全問" : "1 app";
   const chevron=document.createElement("span");
   chevron.className="chevron";
   chevron.setAttribute("aria-hidden","true");
@@ -55,8 +55,8 @@ function createCategory(category,index){
   summary.append(name,count,chevron);
   const volumes=document.createElement("div");
   volumes.className="volumes";
-  if(category.app)volumes.append(trainingLink(category.app,category.name));
   for(const volume of category.volumes)volumes.append(trainingLink(volume,category.name));
+  if(category.app)volumes.append(trainingLink(category.app,category.name));
   details.append(summary,volumes);
   return details;
 }

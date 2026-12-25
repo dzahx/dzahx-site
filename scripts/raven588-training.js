@@ -1,11 +1,11 @@
 'use strict';
 
 const $ = id => document.getElementById(id);
-const ranges = [];
-function addRange(name, questions) {
+const ranges = new Map();
+function addRange(key, name, questions) {
   if (!questions.length) return;
-  $('course').add(new Option(name + '（' + questions.length + '問）', String(ranges.length)));
-  ranges.push(questions);
+  $('course').add(new Option(name + '（' + questions.length + '問）', key));
+  ranges.set(key, questions);
 }
 async function loadQuestions() {
   try {
@@ -21,16 +21,18 @@ async function loadQuestions() {
         chapter: chapter.name,
         answer: q.english
       }));
-      addRange(chapter.name, questions);
+      addRange(chapter.id, chapter.name, questions);
       // Only expose volumes explicitly assigned in the source data.
       const volumes = new Set(questions.map(q => q.volume).filter(v => v != null));
-      for (const v of volumes) addRange(chapter.name + ' Vol.' + v, questions.filter(q => q.volume === v));
+      for (const v of volumes) addRange(chapter.id + '-' + v, chapter.name + ' Vol.' + v, questions.filter(q => q.volume === v));
       all.push(...questions);
     }
     if (!all.length) throw Error('Empty question bank');
-    addRange('全範囲', all);
+    addRange('all', '全範囲', all);
+    const course = new URLSearchParams(location.search).get('course');
+    if (ranges.has(course)) $('course').value = course;
     $('course').onchange = () => {
-      const selected = ranges[$('course').value];
+      const selected = ranges.get($('course').value);
       $('pairs').replaceChildren();
       for (const q of selected) {
         const li = document.createElement('li'),
@@ -47,6 +49,7 @@ async function loadQuestions() {
     $('course').onchange();
     $('loading').hidden = true;
     $('start').disabled = false;
+    if (ranges.has(course)) $('start').click();
   } catch (error) {
     $('loading').textContent = '問題を読み込めません。HTTPS または localhost から開いてください。';
   }
@@ -136,7 +139,8 @@ function show() {
   $('progress').max = queue.length;
   $('progress').value = i + 1;
   $('prompt').textContent = instruction();
-  $('chapter').textContent = queue[i].chapter + ' ｜ 英文全体を答えてください';
+  const q = queue[i];
+  $('chapter').textContent = q.chapter + (q.volume ? ' Vol.' + q.volume : '') + ' ｜ 英文全体を答えてください';
   $('answer').value = '';
   $('feedback').textContent = '';
   $('check').disabled = false;
@@ -202,7 +206,7 @@ function check() {
 }
 $('start').onclick = () => {
   const c = $('course').value;
-  const list = ranges[c].slice();
+  const list = ranges.get(c).slice();
   if ($('order').value === 'random') for (let j = list.length - 1; j > 0; j--) {
     const k = Math.floor(Math.random() * (j + 1));
     [list[j], list[k]] = [list[k], list[j]];

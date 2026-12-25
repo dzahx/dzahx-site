@@ -1,19 +1,290 @@
 {
   "title": "Voice Input Training",
-  "description": "英文を音声で答えるRAVEN588専用トレーニングです。\nGPTで途中から問題が表示されない場合は “Next” と言ってください。",
+  "description": "日本語訳を見て、英文全体を音声で答えてください。\nVol.別の練習と章ごとの総復習ができます。",
   "categories": [
-    {"name":"形式のit","app":{"label":"形式のit 全26問","url":"./raven588-training.html"},"volumes":[]},
-    {"name":"不定詞","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fd097747988191aa5ef85c81c8d5df-raven588-bu-ding-ci-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fd0a0c2414819187c62e35f3e4f205-raven588-bu-ding-ci-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fd0a9f186c8191814e4eb384bd50bc-raven588-bu-ding-ci-gou-wen-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fd0b56e5dc81919ff11d95c1bf3a35-raven588-bu-ding-ci-gou-wen-vol-4"}]},
-    {"name":"動名詞","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fd110d36e8819186c4de8329fb7b62-raven588-dong-ming-ci-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fd117eab38819196b96340e5a19fdb-raven588-dong-ming-ci-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fd11deeb8881919eeefd254e5e6f8f-raven588-dong-ming-ci-gou-wen-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fd1251cea881919d9c6ba982d5a81b-raven588-dong-ming-ci-gou-wen-vol-4"},{"label":"Vol.5","url":"https://chatgpt.com/g/g-68fd12a970dc81919f397d7ca5f1c589-raven588-dong-ming-ci-gou-wen-vol-5"}]},
-    {"name":"分詞","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fd16820be881919a346ba6f31aa1b8-raven1712-fen-ci-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fd16d0a8f48191884cee54e898b010-raven1712-fen-ci-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fd17b2a01c8191b1ab17c6b5eea280-raven1712-fen-ci-gou-wen-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fd18a6785881918f78cb1c304b5b2d-raven588-fen-ci-gou-wen-vol-4"},{"label":"Vol.5","url":"https://chatgpt.com/g/g-68fd193d76848191863876e2e8517f47-raven588-fen-ci-gou-wen-vol-5"}]},
-    {"name":"助動詞構文","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fd1c07ebb081918a27a22ab7f1d80e-raven588-zhu-dong-ci-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fd1d76607c8191a78e0cdbbb671bed-raven588-zhu-dong-ci-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fd1dbb24a08191865b688dd854f346-raven588-zhu-dong-ci-gou-wen-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fd1e0cb5408191b82abe50634534a5-raven588-zhu-dong-ci-gou-wen-vol-4"},{"label":"Vol.5","url":"https://chatgpt.com/g/g-68fd1e678ebc8191a705b9ac458cb038-raven588-zhu-dong-ci-gou-wen-vol-5"}]},
-    {"name":"仮定法","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdb848d82c8191a6c0fd6ea6632f7b-raven588-jia-ding-fa-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdb89018fc8191920a1ec5b1cc48b6-raven588-jia-ding-fa-gou-wen-vol-2"}]},
-    {"name":"関係詞1","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdc8ff3d888191b970d9aa92ec3255-raven588-guan-xi-ci-1-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdc93d7dc481918969c2d3358aa447-raven588-guan-xi-ci-1-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fdc97c9a148191ad9fabeb36c938b8-raven588-guan-xi-ci-1-vol-3"}]},
-    {"name":"関係詞2","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdc9dc80d48191b3253bd6053caa06-raven588-guan-xi-ci-2-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdca1c7e6c81918c5baab08854becc-raven588-guan-xi-ci-2-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fdca65c5748191b079355b0686a220-raven588-guan-xi-ci-2-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fdcaa5416881918e15fedcfae436f5-raven588-guan-xi-ci-2-vol-4"}]},
-    {"name":"比較構文","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdcae3190c8191b05b879ea656d736-raven588-bi-jiao-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdcb23aa6c819183ce6bfc8b4cf910-raven588-bi-jiao-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fdcb688a58819190890a24edf5b6bb-raven588-bi-jiao-gou-wen-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fdcbb3bf7c819199f9564a0fd6210d-raven588-bi-jiao-gou-wen-vol-4"},{"label":"Vol.5","url":"https://chatgpt.com/g/g-68fdcc18deec8191b22212dcc0da0a0a-raven588-bi-jiao-gou-wen-vol-5"}]},
-    {"name":"否定構文","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdcc92b7fc8191895d4a7ef2885d19-raven588-fou-ding-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdccf42a4c81919d0aedebd00b4df9-raven588-fou-ding-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fdcd7d61388191a28910d5f241c723-raven588-fou-ding-gou-wen-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fdce048e6081919b2ced1e951140f1-raven588-fou-ding-gou-wen-vol-4"}]},
-    {"name":"強調構文","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdce4e15288191b30b6654885783d3-raven588-qiang-diao-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdceae35a081918f7451e18f0f2ff9-raven588-qiang-diao-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fdcef293b48191aab0afc4203356ad-raven588-qiang-diao-gou-wen-vol-3"}]},
-    {"name":"接続詞","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdcf65c09c8191b092bc10e90f4a67-raven588-jie-sok-ci-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdcf9fb2b48191a4b239abaf829823-raven588-jie-sok-ci-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fdcfd7e99c81919a1f02ae897ae8c9-raven588-jie-sok-ci-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fdd01490a881919b3ba81b70a34d65-raven588-jie-sok-ci-vol-4"}]},
-    {"name":"名詞構文","volumes":[{"label":"Vol.1","url":"https://chatgpt.com/g/g-68fdd09b03a8819199ba02fc2de681ee-raven588-ming-ci-gou-wen-vol-1"},{"label":"Vol.2","url":"https://chatgpt.com/g/g-68fdd0e280b48191bddb454063613779-raven588-ming-ci-gou-wen-vol-2"},{"label":"Vol.3","url":"https://chatgpt.com/g/g-68fdd12d6b148191824b1e510686010e-raven588-ming-ci-gou-wen-vol-3"},{"label":"Vol.4","url":"https://chatgpt.com/g/g-68fdd167f5a481919523d7079a37aaa8-raven588-ming-ci-gou-wen-vol-4"}]}
+    {
+      "name": "形式のit",
+      "volumes": [],
+      "app": {
+        "label": "形式のit 全26問",
+        "url": "./raven588-training.html?course=it"
+      }
+    },
+    {
+      "name": "不定詞",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–12）",
+          "url": "./raven588-training.html?course=inf-1"
+        },
+        {
+          "label": "Vol.2（No.13–24）",
+          "url": "./raven588-training.html?course=inf-2"
+        },
+        {
+          "label": "Vol.3（No.25–36）",
+          "url": "./raven588-training.html?course=inf-3"
+        },
+        {
+          "label": "Vol.4（No.37–48）",
+          "url": "./raven588-training.html?course=inf-4"
+        }
+      ],
+      "app": {
+        "label": "全48問",
+        "url": "./raven588-training.html?course=inf"
+      }
+    },
+    {
+      "name": "動名詞",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–14）",
+          "url": "./raven588-training.html?course=ger-1"
+        },
+        {
+          "label": "Vol.2（No.15–28）",
+          "url": "./raven588-training.html?course=ger-2"
+        },
+        {
+          "label": "Vol.3（No.29–42）",
+          "url": "./raven588-training.html?course=ger-3"
+        },
+        {
+          "label": "Vol.4（No.43–55）",
+          "url": "./raven588-training.html?course=ger-4"
+        }
+      ],
+      "app": {
+        "label": "全55問",
+        "url": "./raven588-training.html?course=ger"
+      }
+    },
+    {
+      "name": "分詞",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–13）",
+          "url": "./raven588-training.html?course=part-1"
+        },
+        {
+          "label": "Vol.2（No.14–26）",
+          "url": "./raven588-training.html?course=part-2"
+        },
+        {
+          "label": "Vol.3（No.27–39）",
+          "url": "./raven588-training.html?course=part-3"
+        },
+        {
+          "label": "Vol.4（No.40–51）",
+          "url": "./raven588-training.html?course=part-4"
+        }
+      ],
+      "app": {
+        "label": "全51問",
+        "url": "./raven588-training.html?course=part"
+      }
+    },
+    {
+      "name": "助動詞構文",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–15）",
+          "url": "./raven588-training.html?course=modal-1"
+        },
+        {
+          "label": "Vol.2（No.16–29）",
+          "url": "./raven588-training.html?course=modal-2"
+        },
+        {
+          "label": "Vol.3（No.30–43）",
+          "url": "./raven588-training.html?course=modal-3"
+        },
+        {
+          "label": "Vol.4（No.44–57）",
+          "url": "./raven588-training.html?course=modal-4"
+        },
+        {
+          "label": "Vol.5（No.58–71）",
+          "url": "./raven588-training.html?course=modal-5"
+        }
+      ],
+      "app": {
+        "label": "全71問",
+        "url": "./raven588-training.html?course=modal"
+      }
+    },
+    {
+      "name": "仮定法",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–14）",
+          "url": "./raven588-training.html?course=katei-1"
+        },
+        {
+          "label": "Vol.2（No.15–27）",
+          "url": "./raven588-training.html?course=katei-2"
+        }
+      ],
+      "app": {
+        "label": "全27問",
+        "url": "./raven588-training.html?course=katei"
+      }
+    },
+    {
+      "name": "関係詞1",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–15）",
+          "url": "./raven588-training.html?course=rel1-1"
+        },
+        {
+          "label": "Vol.2（No.16–30）",
+          "url": "./raven588-training.html?course=rel1-2"
+        }
+      ],
+      "app": {
+        "label": "全30問",
+        "url": "./raven588-training.html?course=rel1"
+      }
+    },
+    {
+      "name": "関係詞2",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–15）",
+          "url": "./raven588-training.html?course=rel2-1"
+        },
+        {
+          "label": "Vol.2（No.16–29）",
+          "url": "./raven588-training.html?course=rel2-2"
+        },
+        {
+          "label": "Vol.3（No.30–43）",
+          "url": "./raven588-training.html?course=rel2-3"
+        }
+      ],
+      "app": {
+        "label": "全43問",
+        "url": "./raven588-training.html?course=rel2"
+      }
+    },
+    {
+      "name": "比較構文",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–13）",
+          "url": "./raven588-training.html?course=compare-1"
+        },
+        {
+          "label": "Vol.2（No.14–25）",
+          "url": "./raven588-training.html?course=compare-2"
+        },
+        {
+          "label": "Vol.3（No.26–37）",
+          "url": "./raven588-training.html?course=compare-3"
+        },
+        {
+          "label": "Vol.4（No.38–49）",
+          "url": "./raven588-training.html?course=compare-4"
+        },
+        {
+          "label": "Vol.5（No.50–61）",
+          "url": "./raven588-training.html?course=compare-5"
+        }
+      ],
+      "app": {
+        "label": "全61問",
+        "url": "./raven588-training.html?course=compare"
+      }
+    },
+    {
+      "name": "否定構文",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–13）",
+          "url": "./raven588-training.html?course=neg-1"
+        },
+        {
+          "label": "Vol.2（No.14–25）",
+          "url": "./raven588-training.html?course=neg-2"
+        },
+        {
+          "label": "Vol.3（No.26–37）",
+          "url": "./raven588-training.html?course=neg-3"
+        },
+        {
+          "label": "Vol.4（No.38–49）",
+          "url": "./raven588-training.html?course=neg-4"
+        }
+      ],
+      "app": {
+        "label": "全49問",
+        "url": "./raven588-training.html?course=neg"
+      }
+    },
+    {
+      "name": "強調構文",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–15）",
+          "url": "./raven588-training.html?course=emph-1"
+        },
+        {
+          "label": "Vol.2（No.16–30）",
+          "url": "./raven588-training.html?course=emph-2"
+        }
+      ],
+      "app": {
+        "label": "全30問",
+        "url": "./raven588-training.html?course=emph"
+      }
+    },
+    {
+      "name": "接続詞",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–14）",
+          "url": "./raven588-training.html?course=conj-1"
+        },
+        {
+          "label": "Vol.2（No.15–28）",
+          "url": "./raven588-training.html?course=conj-2"
+        },
+        {
+          "label": "Vol.3（No.29–42）",
+          "url": "./raven588-training.html?course=conj-3"
+        },
+        {
+          "label": "Vol.4（No.43–55）",
+          "url": "./raven588-training.html?course=conj-4"
+        }
+      ],
+      "app": {
+        "label": "全55問",
+        "url": "./raven588-training.html?course=conj"
+      }
+    },
+    {
+      "name": "名詞構文",
+      "volumes": [
+        {
+          "label": "Vol.1（No.1–14）",
+          "url": "./raven588-training.html?course=noun-1"
+        },
+        {
+          "label": "Vol.2（No.15–28）",
+          "url": "./raven588-training.html?course=noun-2"
+        },
+        {
+          "label": "Vol.3（No.29–41）",
+          "url": "./raven588-training.html?course=noun-3"
+        }
+      ],
+      "app": {
+        "label": "全41問",
+        "url": "./raven588-training.html?course=noun"
+      }
+    }
   ]
 }

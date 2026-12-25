@@ -161,6 +161,3444 @@
           "japanese": "私の好きな料理が母のスパゲッティであることを公表しました。"
         }
       ]
+    },
+    {
+      "id": "inf",
+      "name": "不定詞",
+      "questions": [
+        {
+          "id": "inf-001",
+          "volume": 1,
+          "english": "To learn another language is to learn another culture.",
+          "japanese": "別の言語を学ぶことは別の文化を学ぶことです。"
+        },
+        {
+          "id": "inf-002",
+          "volume": 1,
+          "english": "New space station began to send the message over the world.",
+          "japanese": "新しい宇宙ステーションが世界中にメッセージを送り始めました。"
+        },
+        {
+          "id": "inf-003",
+          "volume": 1,
+          "english": "There was nobody to take care of the stray dog.",
+          "japanese": "その迷子の犬の世話をする人は誰もいませんでした。"
+        },
+        {
+          "id": "inf-004",
+          "volume": 1,
+          "english": "I have six children to clothe to feed and to house.",
+          "japanese": "私は服を着せ、食べさせ、家に住まわせるべき6人の子どもがいます。"
+        },
+        {
+          "id": "inf-005",
+          "volume": 1,
+          "english": "There is a lot of information to deal with.",
+          "japanese": "対処すべき情報がたくさんあります。"
+        },
+        {
+          "id": "inf-006",
+          "volume": 1,
+          "english": "I need someone to talk about the matter with.",
+          "japanese": "その件について話し合う相手が必要です。"
+        },
+        {
+          "id": "inf-007",
+          "volume": 1,
+          "english": "There was no need for you to explain it.",
+          "japanese": "それを説明する必要はありませんでした。"
+        },
+        {
+          "id": "inf-008",
+          "volume": 1,
+          "english": "I need something to write on.",
+          "japanese": "書くための何か（用紙など）が必要です。"
+        },
+        {
+          "id": "inf-009",
+          "volume": 1,
+          "english": "I need something to write with.",
+          "japanese": "書くための何か（ペンなど）が必要です。"
+        },
+        {
+          "id": "inf-010",
+          "volume": 1,
+          "english": "I need something to write about.",
+          "japanese": "書くための題材が必要です。"
+        },
+        {
+          "id": "inf-011",
+          "volume": 1,
+          "english": "I need something to put my groceries in.",
+          "japanese": "買い物したものを入れる何か（袋など）が必要です。"
+        },
+        {
+          "id": "inf-012",
+          "volume": 1,
+          "english": "I need something to put my laptop under.",
+          "japanese": "ノートパソコンの下に敷くものが必要です。"
+        },
+        {
+          "id": "inf-013",
+          "volume": 2,
+          "english": "What to say is often harder than how to say it.",
+          "japanese": "何を言うべきかは、どう言うべきかよりも難しいことがよくあります。"
+        },
+        {
+          "id": "inf-014",
+          "volume": 2,
+          "english": "She went to the library to study.",
+          "japanese": "彼女は勉強するために図書館へ行きました。"
+        },
+        {
+          "id": "inf-015",
+          "volume": 2,
+          "english": "They left early in order to avoid traffic.",
+          "japanese": "彼らは交通渋滞を避けるために早く出発しました。"
+        },
+        {
+          "id": "inf-016",
+          "volume": 2,
+          "english": "He avoided spicy food in order not to upset his stomach.",
+          "japanese": "彼は胃を壊さないように辛い食べ物を避けました。"
+        },
+        {
+          "id": "inf-017",
+          "volume": 2,
+          "english": "He took extra lessons so as to improve his English skills.",
+          "japanese": "彼は英語力を向上させるために追加の授業を受けました。"
+        },
+        {
+          "id": "inf-018",
+          "volume": 2,
+          "english": "She lowered her voice so as not to disturb others.",
+          "japanese": "彼女は他の人を邪魔しないように声を落としました。"
+        },
+        {
+          "id": "inf-019",
+          "volume": 2,
+          "english": "She is kind enough to help anyone in need.",
+          "japanese": "彼女は困っている人は誰でも助けるほど親切です。"
+        },
+        {
+          "id": "inf-020",
+          "volume": 2,
+          "english": "She was so brave as to face the danger alone.",
+          "japanese": "彼女は危険に一人で立ち向かうほど勇敢でした。"
+        },
+        {
+          "id": "inf-021",
+          "volume": 2,
+          "english": "The coffee is too hot to drink.",
+          "japanese": "そのコーヒーは熱すぎて飲めません。"
+        },
+        {
+          "id": "inf-022",
+          "volume": 2,
+          "english": "It’s not too late to apologize.",
+          "japanese": "謝罪するのに遅すぎることはありません。"
+        },
+        {
+          "id": "inf-023",
+          "volume": 2,
+          "english": "The offer was too good not to accept.",
+          "japanese": "その申し出は受け入れないには良すぎました。"
+        },
+        {
+          "id": "inf-024",
+          "volume": 2,
+          "english": "I’m happy to hear your news.",
+          "japanese": "あなたの知らせを聞いて嬉しいです。"
+        },
+        {
+          "id": "inf-025",
+          "volume": 3,
+          "english": "She was surprised to see the results.",
+          "japanese": "彼女は結果を見て驚きました。"
+        },
+        {
+          "id": "inf-026",
+          "volume": 3,
+          "english": "I’m delighted to hear of your success in the exam.",
+          "japanese": "試験で成功したと聞いて喜んでいます。"
+        },
+        {
+          "id": "inf-027",
+          "volume": 3,
+          "english": "He woke up to find himself alone.",
+          "japanese": "彼は目を覚ますと、一人であることに気づきました。"
+        },
+        {
+          "id": "inf-028",
+          "volume": 3,
+          "english": "I don’t think I’ll live to see you rise in the world.",
+          "japanese": "私は、あなたが世間で成功するのを見るまで生きられないと思います。"
+        },
+        {
+          "id": "inf-029",
+          "volume": 3,
+          "english": "He grew up to be a doctor.",
+          "japanese": "彼は成長して医者になりました。"
+        },
+        {
+          "id": "inf-030",
+          "volume": 3,
+          "english": "Few people live to be a hundred.",
+          "japanese": "100歳まで生きる人はほとんどいません。"
+        },
+        {
+          "id": "inf-031",
+          "volume": 3,
+          "english": "They worked hard only to fail.",
+          "japanese": "彼らは一生懸命働きましたが、結局失敗しました。"
+        },
+        {
+          "id": "inf-032",
+          "volume": 3,
+          "english": "We are to meet there at three.",
+          "japanese": "私たちは3時にそこで会うことになっています。"
+        },
+        {
+          "id": "inf-033",
+          "volume": 3,
+          "english": "No one was to be seen on the street.",
+          "japanese": "通りには誰の姿も見えませんでした。"
+        },
+        {
+          "id": "inf-034",
+          "volume": 3,
+          "english": "If you are to succeed, you must work hard.",
+          "japanese": "成功したいのであれば、一生懸命働かなければなりません。"
+        },
+        {
+          "id": "inf-035",
+          "volume": 3,
+          "english": "You are not to smoke in this room.",
+          "japanese": "この部屋でタバコを吸ってはいけません。"
+        },
+        {
+          "id": "inf-036",
+          "volume": 3,
+          "english": "He seems to live in the city.",
+          "japanese": "彼はその街に住んでいるようです。"
+        },
+        {
+          "id": "inf-037",
+          "volume": 4,
+          "english": "He seems to have lived in the city many years ago.",
+          "japanese": "彼は何年も前にその街に住んでいたようです。"
+        },
+        {
+          "id": "inf-038",
+          "volume": 4,
+          "english": "He seemed to live in the city.",
+          "japanese": "彼はその街に住んでいたようでした。"
+        },
+        {
+          "id": "inf-039",
+          "volume": 4,
+          "english": "He seemed to have lived in the city.",
+          "japanese": "彼はその街に住んでいたように見えました。"
+        },
+        {
+          "id": "inf-040",
+          "volume": 4,
+          "english": "They expected to have solved the problem before the deadline.",
+          "japanese": "彼らは締切前に問題を解決していると期待していましたが…"
+        },
+        {
+          "id": "inf-041",
+          "volume": 4,
+          "english": "I would like to have seen that movie.",
+          "japanese": "その映画を観たかったのですが…"
+        },
+        {
+          "id": "inf-042",
+          "volume": 4,
+          "english": "They were to have left at noon.",
+          "japanese": "彼らは正午に出発するはずでしたが…"
+        },
+        {
+          "id": "inf-043",
+          "volume": 4,
+          "english": "The tremendous sound caused everybody to wake up.",
+          "japanese": "そのものすごい音でみんな目覚めた。"
+        },
+        {
+          "id": "inf-044",
+          "volume": 4,
+          "english": "The tiger saw a deer approach the river.",
+          "japanese": "そのトラは鹿が川に近づくのを見ました。"
+        },
+        {
+          "id": "inf-045",
+          "volume": 4,
+          "english": "They made him sing the song against his will.",
+          "japanese": "彼らは彼に嫌々その歌を歌わせました。"
+        },
+        {
+          "id": "inf-046",
+          "volume": 4,
+          "english": "They let him sing the song, for he wanted to.",
+          "japanese": "彼らは彼がその歌を歌いたがっていたので、歌わせました。"
+        },
+        {
+          "id": "inf-047",
+          "volume": 4,
+          "english": "He had the doctor check his eyes.",
+          "japanese": "彼は医者に目を診てもらいました。"
+        },
+        {
+          "id": "inf-048",
+          "volume": 4,
+          "english": "He got the doctor to check his eyes.",
+          "japanese": "彼は医者に頼んで目を診てもらいました。"
+        }
+      ]
+    },
+    {
+      "id": "ger",
+      "name": "動名詞",
+      "questions": [
+        {
+          "id": "ger-001",
+          "volume": 1,
+          "english": "I look forward to meeting you soon.",
+          "japanese": "近いうちにお会いできるのを楽しみにしています。"
+        },
+        {
+          "id": "ger-002",
+          "volume": 1,
+          "english": "I'm used to waking up before noon.",
+          "japanese": "私は正午前に起きることに慣れています。"
+        },
+        {
+          "id": "ger-003",
+          "volume": 1,
+          "english": "He is accustomed to working late.",
+          "japanese": "彼は遅くまで働くことに慣れています。"
+        },
+        {
+          "id": "ger-004",
+          "volume": 1,
+          "english": "When it comes to cooking, she's truly great.",
+          "japanese": "料理のこととなると、彼女は本当に素晴らしいです。"
+        },
+        {
+          "id": "ger-005",
+          "volume": 1,
+          "english": "What do you say to going for a walk.",
+          "japanese": "散歩に行くのはどうですか？"
+        },
+        {
+          "id": "ger-006",
+          "volume": 1,
+          "english": "With a view to improving, we had a long talk.",
+          "japanese": "改善を目指して、私たちは長い話し合いをしました。"
+        },
+        {
+          "id": "ger-007",
+          "volume": 1,
+          "english": "She objects to working on the weekend.",
+          "japanese": "彼女は週末に働くことに反対しています。"
+        },
+        {
+          "id": "ger-008",
+          "volume": 1,
+          "english": "He devoted his life to helping a friend.",
+          "japanese": "彼は友人を助けることに人生を捧げました。"
+        },
+        {
+          "id": "ger-009",
+          "volume": 1,
+          "english": "I am opposed to changing the plan.",
+          "japanese": "私は計画を変更することに反対です。"
+        },
+        {
+          "id": "ger-010",
+          "volume": 1,
+          "english": "She came close to winning as fast as she ran.",
+          "japanese": "彼女は全力で走り、もう少しで勝ちそうでした。"
+        },
+        {
+          "id": "ger-011",
+          "volume": 1,
+          "english": "I have trouble understanding this book.",
+          "japanese": "この本を理解するのに苦労しています。"
+        },
+        {
+          "id": "ger-012",
+          "volume": 1,
+          "english": "He has difficulty finding work worth a look.",
+          "japanese": "彼は注目に値する仕事を見つけるのに苦労しています。"
+        },
+        {
+          "id": "ger-013",
+          "volume": 1,
+          "english": "She spent the afternoon reading a tale.",
+          "japanese": "彼女は午後を物語を読むのに費やしました。"
+        },
+        {
+          "id": "ger-014",
+          "volume": 1,
+          "english": "He's busy preparing, hoping not to fail.",
+          "japanese": "彼は失敗しないことを願いつつ、準備に追われています。"
+        },
+        {
+          "id": "ger-015",
+          "volume": 2,
+          "english": "The company came near closing its doors.",
+          "japanese": "その会社は閉鎖寸前まで追い込まれました。"
+        },
+        {
+          "id": "ger-016",
+          "volume": 2,
+          "english": "She never leaves home without checking once more.",
+          "japanese": "彼女は必ずもう一度確認してから家を出ます。"
+        },
+        {
+          "id": "ger-017",
+          "volume": 2,
+          "english": "I cannot help feeling nervous about speaking.",
+          "japanese": "話すことについて緊張せずにはいられません。"
+        },
+        {
+          "id": "ger-018",
+          "volume": 2,
+          "english": "Do you feel like going out this week.",
+          "japanese": "今週出かける気分ですか？"
+        },
+        {
+          "id": "ger-019",
+          "volume": 2,
+          "english": "He wrote a book of his own making.",
+          "japanese": "彼は自作の本を書きました。"
+        },
+        {
+          "id": "ger-020",
+          "volume": 2,
+          "english": "There is no denying that his talent is awakening.",
+          "japanese": "彼の才能が目覚めていることは否定できません。"
+        },
+        {
+          "id": "ger-021",
+          "volume": 2,
+          "english": "On arriving at the station, give me a ring.",
+          "japanese": "駅に着いたら、電話をください。"
+        },
+        {
+          "id": "ger-022",
+          "volume": 2,
+          "english": "In planning this event, we thought of everything.",
+          "japanese": "このイベントを計画する際、私たちはすべてを考慮しました。"
+        },
+        {
+          "id": "ger-023",
+          "volume": 2,
+          "english": "It goes without saying that truth is the key.",
+          "japanese": "真実が鍵であることは言うまでもありません。"
+        },
+        {
+          "id": "ger-024",
+          "volume": 2,
+          "english": "It is no use crying over what used to be.",
+          "japanese": "過去のことを嘆いても無駄です。"
+        },
+        {
+          "id": "ger-025",
+          "volume": 2,
+          "english": "There is no point in waiting too long.",
+          "japanese": "長く待つ意味はありません。"
+        },
+        {
+          "id": "ger-026",
+          "volume": 2,
+          "english": "Let's go fishing where we belong.",
+          "japanese": "いつもの場所に釣りに行きましょう。"
+        },
+        {
+          "id": "ger-027",
+          "volume": 2,
+          "english": "She went on talking despite the delay.",
+          "japanese": "彼女は遅れているにもかかわらず話し続けました。"
+        },
+        {
+          "id": "ger-028",
+          "volume": 2,
+          "english": "He lost no time in calling that day.",
+          "japanese": "彼はその日すぐに電話をかけました。"
+        },
+        {
+          "id": "ger-029",
+          "volume": 3,
+          "english": "You're wasting time arguing without reason.",
+          "japanese": "理由もなく議論して時間を無駄にしています。"
+        },
+        {
+          "id": "ger-030",
+          "volume": 3,
+          "english": "Many earn a living freelancing this season.",
+          "japanese": "この時期、多くの人がフリーランスで生計を立てています。"
+        },
+        {
+          "id": "ger-031",
+          "volume": 3,
+          "english": "I like to pass time reading on rainy nights.",
+          "japanese": "雨の夜に読書をして時間を過ごすのが好きです。"
+        },
+        {
+          "id": "ger-032",
+          "volume": 3,
+          "english": "The car needs washing to shine so brightly.",
+          "japanese": "その車は輝かせるため、洗う必要があります。"
+        },
+        {
+          "id": "ger-033",
+          "volume": 3,
+          "english": "The garden wants weeding to keep it neat.",
+          "japanese": "その庭は整えるために草取りが必要です。"
+        },
+        {
+          "id": "ger-034",
+          "volume": 3,
+          "english": "This form requires filling out completely.",
+          "japanese": "このフォームは完全に記入する必要があります。"
+        },
+        {
+          "id": "ger-035",
+          "volume": 3,
+          "english": "The idea deserves considering with care.",
+          "japanese": "そのアイデアは慎重に検討する価値があります。"
+        },
+        {
+          "id": "ger-036",
+          "volume": 3,
+          "english": "The document bears checking once more to be fair.",
+          "japanese": "その書類は公平のためにもう一度確認する必要があります。"
+        },
+        {
+          "id": "ger-037",
+          "volume": 3,
+          "english": "Would you mind my opening the window.",
+          "japanese": "窓を開けてもいいですか？"
+        },
+        {
+          "id": "ger-038",
+          "volume": 3,
+          "english": "Would you mind opening the window.",
+          "japanese": "窓を開けていただけますか？"
+        },
+        {
+          "id": "ger-039",
+          "volume": 3,
+          "english": "He is proud of being a rich man.",
+          "japanese": "彼は自分が金持ちであることを誇りに思っています。"
+        },
+        {
+          "id": "ger-040",
+          "volume": 3,
+          "english": "He is sure of your being a good boy.",
+          "japanese": "彼はあなたが良い子だと確信しています。"
+        },
+        {
+          "id": "ger-041",
+          "volume": 3,
+          "english": "I insisted on your going there at once.",
+          "japanese": "私はあなたがすぐそこに行くべきだと主張しました。"
+        },
+        {
+          "id": "ger-042",
+          "volume": 3,
+          "english": "He is ashamed of not having studied hard.",
+          "japanese": "彼は学生時代に一生懸命勉強しなかったことを恥じています。"
+        },
+        {
+          "id": "ger-043",
+          "volume": 4,
+          "english": "He complained about the room not having been cleaned.",
+          "japanese": "彼は部屋が掃除されていなかったことについて不満を述べました。"
+        },
+        {
+          "id": "ger-044",
+          "volume": 4,
+          "english": "This book is worth reading.",
+          "japanese": "この本は読む価値があります。"
+        },
+        {
+          "id": "ger-045",
+          "volume": 4,
+          "english": "It is worth reading this book.",
+          "japanese": "この本は読む価値があります。"
+        },
+        {
+          "id": "ger-046",
+          "volume": 4,
+          "english": "This book is worthy of being read.",
+          "japanese": "この本は読むに値します。"
+        },
+        {
+          "id": "ger-047",
+          "volume": 4,
+          "english": "Reading this book is worthwhile.",
+          "japanese": "この本を読むことは有意義です。"
+        },
+        {
+          "id": "ger-048",
+          "volume": 4,
+          "english": "I remember to meet him next Sunday.",
+          "japanese": "来週の日曜日に彼に会うことを覚えています。"
+        },
+        {
+          "id": "ger-049",
+          "volume": 4,
+          "english": "I remember meeting him last Sunday.",
+          "japanese": "先週の日曜日に彼に会ったことを覚えています。"
+        },
+        {
+          "id": "ger-050",
+          "volume": 4,
+          "english": "I forgot to meet him last Sunday.",
+          "japanese": "先週の日曜日に彼に会うのを忘れました。"
+        },
+        {
+          "id": "ger-051",
+          "volume": 4,
+          "english": "I forgot meeting him last Sunday.",
+          "japanese": "先週の日曜日に彼に会ったことを忘れました。"
+        },
+        {
+          "id": "ger-052",
+          "volume": 4,
+          "english": "I tried to do it.",
+          "japanese": "それをしようとしました。"
+        },
+        {
+          "id": "ger-053",
+          "volume": 4,
+          "english": "I tried doing it.",
+          "japanese": "それを試してみました。"
+        },
+        {
+          "id": "ger-054",
+          "volume": 4,
+          "english": "I regret to say so.",
+          "japanese": "残念ながらそう言わなければなりません。"
+        },
+        {
+          "id": "ger-055",
+          "volume": 4,
+          "english": "I regret saying so.",
+          "japanese": "そう言ったことを後悔しています。"
+        }
+      ]
+    },
+    {
+      "id": "part",
+      "name": "分詞",
+      "questions": [
+        {
+          "id": "part-001",
+          "volume": 1,
+          "english": "Running water is relentless.",
+          "japanese": "流れる水は絶え間ない。"
+        },
+        {
+          "id": "part-002",
+          "volume": 1,
+          "english": "Water running below the bridge is restless.",
+          "japanese": "この橋の下を流れる水は途絶えることが無い。"
+        },
+        {
+          "id": "part-003",
+          "volume": 1,
+          "english": "Discovered gold is priceless.",
+          "japanese": "発見された金は非常に貴重です。"
+        },
+        {
+          "id": "part-004",
+          "volume": 1,
+          "english": "Gold discovered in Cambridge is marvelous.",
+          "japanese": "ケンブリッジで発見された金は素晴らしいです。"
+        },
+        {
+          "id": "part-005",
+          "volume": 1,
+          "english": "The sights seemed disappointing to the tourists.",
+          "japanese": "その光景は観光客にとってがっかりするもののように思えた。"
+        },
+        {
+          "id": "part-006",
+          "volume": 1,
+          "english": "The tourists looked disappointed at the sights.",
+          "japanese": "観光客はその光景にがっかりしているように見えた。"
+        },
+        {
+          "id": "part-007",
+          "volume": 1,
+          "english": "The gate got closed.",
+          "japanese": "門は閉じられた。"
+        },
+        {
+          "id": "part-008",
+          "volume": 1,
+          "english": "The gate remained closed.",
+          "japanese": "門は閉まったままでした。"
+        },
+        {
+          "id": "part-009",
+          "volume": 1,
+          "english": "We can see people making strides in the factory.",
+          "japanese": "工場で人々が進歩を遂げているのを見ることができます。"
+        },
+        {
+          "id": "part-010",
+          "volume": 1,
+          "english": "We can see people thrown aside in the factory.",
+          "japanese": "工場で人々が脇へ追いやられているのを見ることができます。"
+        },
+        {
+          "id": "part-011",
+          "volume": 1,
+          "english": "I kept her waiting on the road for hours.",
+          "japanese": "私は彼女を何時間も路上で待たせました。"
+        },
+        {
+          "id": "part-012",
+          "volume": 1,
+          "english": "I kept the truth hidden in a code for years.",
+          "japanese": "私はその真実を何年もコードに隠していました。"
+        },
+        {
+          "id": "part-013",
+          "volume": 1,
+          "english": "He had his eyes checked by the doctor.",
+          "japanese": "彼は医者に目を診てもらいました。"
+        },
+        {
+          "id": "part-014",
+          "volume": 2,
+          "english": "He had his car stolen last night.",
+          "japanese": "彼は昨夜車を盗まれました。"
+        },
+        {
+          "id": "part-015",
+          "volume": 2,
+          "english": "He got his car stolen last night.",
+          "japanese": "彼は昨夜車を盗まれてしまいました。"
+        },
+        {
+          "id": "part-016",
+          "volume": 2,
+          "english": "She made herself understood in English.",
+          "japanese": "彼女は英語で自分の意思を伝えることができました。"
+        },
+        {
+          "id": "part-017",
+          "volume": 2,
+          "english": "She sat on the sofa with her eyes wide.",
+          "japanese": "彼女は目を大きく見開いてソファに座っていました。"
+        },
+        {
+          "id": "part-018",
+          "volume": 2,
+          "english": "She sat on the sofa with her eyes shining.",
+          "japanese": "彼女は目を輝かせながらソファに座っていました。"
+        },
+        {
+          "id": "part-019",
+          "volume": 2,
+          "english": "She sat on the sofa with her eyes closed.",
+          "japanese": "彼女は目を閉じてソファに座っていました。"
+        },
+        {
+          "id": "part-020",
+          "volume": 2,
+          "english": "She sat on the sofa with her coat on.",
+          "japanese": "彼女はコートを着たままソファに座っていました。"
+        },
+        {
+          "id": "part-021",
+          "volume": 2,
+          "english": "She sat on the sofa with her hands in the pockets.",
+          "japanese": "彼女は手をポケットに入れてソファに座っていました。"
+        },
+        {
+          "id": "part-022",
+          "volume": 2,
+          "english": "She sat on the sofa with her face stone.",
+          "japanese": "彼女は無表情でソファに座っていました。"
+        },
+        {
+          "id": "part-023",
+          "volume": 2,
+          "english": "Turning to the right, you will see the theater on your left.",
+          "japanese": "右に曲がると、左手に劇場が見えます。"
+        },
+        {
+          "id": "part-024",
+          "volume": 2,
+          "english": "Admitting what you say, I still think you are wrong.",
+          "japanese": "あなたの言うことを認めますが、それでもあなたが間違っていると思います。"
+        },
+        {
+          "id": "part-025",
+          "volume": 2,
+          "english": "Never having seen him before, I didn't recognize him.",
+          "japanese": "以前彼に会ったことがなかったので、彼だとわかりませんでした。"
+        },
+        {
+          "id": "part-026",
+          "volume": 2,
+          "english": "The machine working, he fell asleep.",
+          "japanese": "機械が動いている間に、彼は眠りに落ちました。"
+        },
+        {
+          "id": "part-027",
+          "volume": 3,
+          "english": "This done, he locked the door and went downstairs.",
+          "japanese": "これが終わると、彼はドアを閉めて階下に降りました。"
+        },
+        {
+          "id": "part-028",
+          "volume": 3,
+          "english": "The boys marched on, talking with each other.",
+          "japanese": "少年たちはお互いに話しながら行進し続けました。"
+        },
+        {
+          "id": "part-029",
+          "volume": 3,
+          "english": "The train starts from here at nine, arriving in London at ten.",
+          "japanese": "電車はここを9時に出発し、10時にロンドンに到着します。"
+        },
+        {
+          "id": "part-030",
+          "volume": 3,
+          "english": "Ignoring the traffic signal, John was run over by the car.",
+          "japanese": "交通信号を無視したため、ジョンは車にひかれました。"
+        },
+        {
+          "id": "part-031",
+          "volume": 3,
+          "english": "John, ignoring the traffic signal, was run over by the car.",
+          "japanese": "ジョンは交通信号を無視し、その結果車にひかれました。"
+        },
+        {
+          "id": "part-032",
+          "volume": 3,
+          "english": "Swimming in the sea, the children were attacked by a shark.",
+          "japanese": "海で泳いでいるときに、子どもたちはサメに襲われました。"
+        },
+        {
+          "id": "part-033",
+          "volume": 3,
+          "english": "The children, swimming in the sea, were attacked by a shark.",
+          "japanese": "子どもたちは、海で泳いでいるときに、サメに襲われました。"
+        },
+        {
+          "id": "part-034",
+          "volume": 3,
+          "english": "Written in haste, the letter is clumsy in style.",
+          "japanese": "急いで書かれたため、その手紙は文体がおかしいです。"
+        },
+        {
+          "id": "part-035",
+          "volume": 3,
+          "english": "The letter, written in haste, is clumsy in style.",
+          "japanese": "その手紙は、急いで書かれたので、文体が不格好です。"
+        },
+        {
+          "id": "part-036",
+          "volume": 3,
+          "english": "Not knowing what to do, she applied to me for advice.",
+          "japanese": "何をすべきかわからなかったので、彼女（ジェーン）は私に助言を求めました。"
+        },
+        {
+          "id": "part-037",
+          "volume": 3,
+          "english": "Jane, not knowing what to do, applied to me for advice.",
+          "japanese": "ジェーンは、何をすべきかわからなかったので、私に助言を求めました。"
+        },
+        {
+          "id": "part-038",
+          "volume": 3,
+          "english": "Low in price, paperbacks are popular among young people.",
+          "japanese": "価格が安いため、ペーパーバックは若者の間で人気です。"
+        },
+        {
+          "id": "part-039",
+          "volume": 3,
+          "english": "Paperbacks, low in price, are popular among young people.",
+          "japanese": "ペーパーバックは、価格が安いため、若者の間で人気です。"
+        },
+        {
+          "id": "part-040",
+          "volume": 4,
+          "english": "All things considered, the project was a success.",
+          "japanese": "すべてを考慮すると、そのプロジェクトは成功でした。"
+        },
+        {
+          "id": "part-041",
+          "volume": 4,
+          "english": "Considering all things, the outcome was better than expected.",
+          "japanese": "すべてを考慮すると、結果は予想以上でした。"
+        },
+        {
+          "id": "part-042",
+          "volume": 4,
+          "english": "Supposing that it rains tomorrow, we'll have to cancel the picnic.",
+          "japanese": "もし明日雨が降れば、ピクニックを中止する必要があります。"
+        },
+        {
+          "id": "part-043",
+          "volume": 4,
+          "english": "Assuming that he agrees, we can start the project next week.",
+          "japanese": "彼が同意するとすれば、来週プロジェクトを開始できます。"
+        },
+        {
+          "id": "part-044",
+          "volume": 4,
+          "english": "Granting that he is talented, he still needs more experience.",
+          "japanese": "彼が才能あることを認めても、まだ経験が必要です。"
+        },
+        {
+          "id": "part-045",
+          "volume": 4,
+          "english": "Rich as they are, they live a simple life.",
+          "japanese": "裕福であっても、彼らは質素な生活を送っています。"
+        },
+        {
+          "id": "part-046",
+          "volume": 4,
+          "english": "Working as I do in the tech industry, I have to stay updated on the latest trends.",
+          "japanese": "技術業界で働いているため、最新のトレンドを常に把握しておく必要があります。"
+        },
+        {
+          "id": "part-047",
+          "volume": 4,
+          "english": "Working as I do in the tech industry, I have difficulty catching up with the latest trends.",
+          "japanese": "技術業界で働いているにもかかわらず、最新のトレンドに追いつくのが難しいです。"
+        },
+        {
+          "id": "part-048",
+          "volume": 4,
+          "english": "Defeated as they were, they didn’t lose hope.",
+          "japanese": "敗北しても、彼らは希望を失いませんでした。"
+        },
+        {
+          "id": "part-049",
+          "volume": 4,
+          "english": "Defeated as they were, they got disappointed.",
+          "japanese": "敗北したため、彼らは落胆しました。"
+        },
+        {
+          "id": "part-050",
+          "volume": 4,
+          "english": "Singing as loudly as she was, everybody noticed her.",
+          "japanese": "彼女が大声で歌っていたため、誰もが彼女に気付きました。"
+        },
+        {
+          "id": "part-051",
+          "volume": 4,
+          "english": "Singing as loudly as she was, she still didn’t get noticed.",
+          "japanese": "彼女は大声で歌っていたにもかかわらず、誰にも気付かれませんでした。"
+        }
+      ]
+    },
+    {
+      "id": "modal",
+      "name": "助動詞構文",
+      "questions": [
+        {
+          "id": "modal-001",
+          "volume": 1,
+          "english": "You must finish your work before heading out.",
+          "japanese": "出かける前に仕事を終わらせなければなりません。"
+        },
+        {
+          "id": "modal-002",
+          "volume": 1,
+          "english": "She must feel tired without a doubt.",
+          "japanese": "彼女は間違いなく疲れているに違いありません。"
+        },
+        {
+          "id": "modal-003",
+          "volume": 1,
+          "english": "He must have the last word in every argument.",
+          "japanese": "彼はどんな議論でも最後の発言をしたがります。"
+        },
+        {
+          "id": "modal-004",
+          "volume": 1,
+          "english": "I will visit you tomorrow.",
+          "japanese": "私は明日あなたを訪れるつもりです。"
+        },
+        {
+          "id": "modal-005",
+          "volume": 1,
+          "english": "He will visit you tomorrow.",
+          "japanese": "彼は明日あなたを訪れるでしょう。"
+        },
+        {
+          "id": "modal-006",
+          "volume": 1,
+          "english": "The car won’t start on cold mornings.",
+          "japanese": "その車は寒い朝にはなかなかエンジンがかかりません。"
+        },
+        {
+          "id": "modal-007",
+          "volume": 1,
+          "english": "He will always help his friends.",
+          "japanese": "彼はいつも友達を助けます。"
+        },
+        {
+          "id": "modal-008",
+          "volume": 1,
+          "english": "This key will open the door.",
+          "japanese": "この鍵でドアを開けられます。"
+        },
+        {
+          "id": "modal-009",
+          "volume": 1,
+          "english": "Dogs will bark at strangers.",
+          "japanese": "犬は見知らぬ人に吠えます。"
+        },
+        {
+          "id": "modal-010",
+          "volume": 1,
+          "english": "A simple answer will do.",
+          "japanese": "簡単な答えで構いません。"
+        },
+        {
+          "id": "modal-011",
+          "volume": 1,
+          "english": "Any pen will do for now.",
+          "japanese": "今はどんなペンでも大丈夫です。"
+        },
+        {
+          "id": "modal-012",
+          "volume": 1,
+          "english": "He would often stay with his grandparents each Saturday.",
+          "japanese": "彼は毎週土曜日に祖父母の家によく泊まっていました。"
+        },
+        {
+          "id": "modal-013",
+          "volume": 1,
+          "english": "She used to play the piano everyday when young.",
+          "japanese": "彼女は若い頃、毎日ピアノを弾いていました。"
+        },
+        {
+          "id": "modal-014",
+          "volume": 1,
+          "english": "There used to be a grand stone gate.",
+          "japanese": "かつて立派な石の門がありました。"
+        },
+        {
+          "id": "modal-015",
+          "volume": 1,
+          "english": "She can swim with great speed.",
+          "japanese": "彼女はとても速く泳ぐことができます。"
+        },
+        {
+          "id": "modal-016",
+          "volume": 2,
+          "english": "Such accidents can happen in any place.",
+          "japanese": "そのような事故はどこでも起こり得ます。"
+        },
+        {
+          "id": "modal-017",
+          "volume": 2,
+          "english": "This can’t be true.",
+          "japanese": "これは本当であるはずがありません。"
+        },
+        {
+          "id": "modal-018",
+          "volume": 2,
+          "english": "Won't you join us for dinner?",
+          "japanese": "夕食をご一緒しませんか？"
+        },
+        {
+          "id": "modal-019",
+          "volume": 2,
+          "english": "Could you help me with this?",
+          "japanese": "これを手伝っていただけますか？"
+        },
+        {
+          "id": "modal-020",
+          "volume": 2,
+          "english": "Would you pass the salt, please?",
+          "japanese": "塩を取っていただけますか？"
+        },
+        {
+          "id": "modal-021",
+          "volume": 2,
+          "english": "Will you come with me?",
+          "japanese": "私と一緒に来てくれますか？"
+        },
+        {
+          "id": "modal-022",
+          "volume": 2,
+          "english": "Can you open the window?",
+          "japanese": "窓を開けてくれますか？"
+        },
+        {
+          "id": "modal-023",
+          "volume": 2,
+          "english": "Can’t you see I’m busy?",
+          "japanese": "私が忙しいのが分からないんですか？"
+        },
+        {
+          "id": "modal-024",
+          "volume": 2,
+          "english": "You may leave the room now.",
+          "japanese": "今、部屋を出て構いません。"
+        },
+        {
+          "id": "modal-025",
+          "volume": 2,
+          "english": "It may rain tomorrow.",
+          "japanese": "明日雨が降るかもしれません。"
+        },
+        {
+          "id": "modal-026",
+          "volume": 2,
+          "english": "Study hard so that you may succeed.",
+          "japanese": "成功するために一生懸命勉強しなさい。"
+        },
+        {
+          "id": "modal-027",
+          "volume": 2,
+          "english": "May you find happiness!",
+          "japanese": "あなたが幸せを見つけられますように！"
+        },
+        {
+          "id": "modal-028",
+          "volume": 2,
+          "english": "I shall return before noon.",
+          "japanese": "私は正午前に戻ります。"
+        },
+        {
+          "id": "modal-029",
+          "volume": 2,
+          "english": "He shall do as I say.",
+          "japanese": "彼に私の言うとおりにさせます。"
+        },
+        {
+          "id": "modal-030",
+          "volume": 3,
+          "english": "You shall treat everyone with respect.",
+          "japanese": "あなたは、すべての人を尊重しなければなりません。"
+        },
+        {
+          "id": "modal-031",
+          "volume": 3,
+          "english": "You should get some rest.",
+          "japanese": "あなたは少し休んだほうがいいです。"
+        },
+        {
+          "id": "modal-032",
+          "volume": 3,
+          "english": "Why should I go there for you?",
+          "japanese": "一体、なぜ私があなたのためにそこに行かなければならないのですか？"
+        },
+        {
+          "id": "modal-033",
+          "volume": 3,
+          "english": "It is essential that he should be informed.",
+          "japanese": "彼に知らせることが重要です。"
+        },
+        {
+          "id": "modal-034",
+          "volume": 3,
+          "english": "You needn’t have brought so much food.",
+          "japanese": "そんなにたくさんの食べ物を持ってくる必要はありませんでした。"
+        },
+        {
+          "id": "modal-035",
+          "volume": 3,
+          "english": "How dare you enter my room without permission!",
+          "japanese": "よくも許可なく私の部屋に入ってこれたものですね！"
+        },
+        {
+          "id": "modal-036",
+          "volume": 3,
+          "english": "I dare say that’s true.",
+          "japanese": "それは本当だと言ってもいいでしょう。"
+        },
+        {
+          "id": "modal-037",
+          "volume": 3,
+          "english": "You had better leave early to avoid traffic.",
+          "japanese": "交通渋滞を避けるために早く出発したほうがいいです。"
+        },
+        {
+          "id": "modal-038",
+          "volume": 3,
+          "english": "I had better not say anything if I don’t know the details.",
+          "japanese": "詳細を知らないのであれば、何も言わないほうがいいです。"
+        },
+        {
+          "id": "modal-039",
+          "volume": 3,
+          "english": "He must be Mike.",
+          "japanese": "彼はマイクに違いありません。"
+        },
+        {
+          "id": "modal-040",
+          "volume": 3,
+          "english": "He will be Mike.",
+          "japanese": "彼はマイクでしょう。"
+        },
+        {
+          "id": "modal-041",
+          "volume": 3,
+          "english": "He may be Mike.",
+          "japanese": "彼はマイクかもしれません。"
+        },
+        {
+          "id": "modal-042",
+          "volume": 3,
+          "english": "He might be Mike.",
+          "japanese": "彼はマイクかもしれません。"
+        },
+        {
+          "id": "modal-043",
+          "volume": 3,
+          "english": "He may not be Mike.",
+          "japanese": "彼はマイクではないかもしれません。"
+        },
+        {
+          "id": "modal-044",
+          "volume": 4,
+          "english": "He will not be Mike.",
+          "japanese": "彼はマイクではないでしょう。"
+        },
+        {
+          "id": "modal-045",
+          "volume": 4,
+          "english": "He cannot be Mike.",
+          "japanese": "彼がマイクであるはずがありません。"
+        },
+        {
+          "id": "modal-046",
+          "volume": 4,
+          "english": "He must have received the letter.",
+          "japanese": "彼はその手紙を受け取ったに違いありません。"
+        },
+        {
+          "id": "modal-047",
+          "volume": 4,
+          "english": "He will have received the letter.",
+          "japanese": "彼はその手紙を受け取っているでしょう。"
+        },
+        {
+          "id": "modal-048",
+          "volume": 4,
+          "english": "He may have received the letter.",
+          "japanese": "彼はその手紙を受け取ったかもしれません。"
+        },
+        {
+          "id": "modal-049",
+          "volume": 4,
+          "english": "He might have received the letter.",
+          "japanese": "彼はその手紙を受け取ったかもしれません。"
+        },
+        {
+          "id": "modal-050",
+          "volume": 4,
+          "english": "He may not have received the letter.",
+          "japanese": "彼はその手紙を受け取っていないかもしれません。"
+        },
+        {
+          "id": "modal-051",
+          "volume": 4,
+          "english": "He will not have received the letter.",
+          "japanese": "彼はその手紙を受け取っていないでしょう。"
+        },
+        {
+          "id": "modal-052",
+          "volume": 4,
+          "english": "He cannot have received the letter.",
+          "japanese": "彼がその手紙を受け取ったはずがありません。"
+        },
+        {
+          "id": "modal-053",
+          "volume": 4,
+          "english": "The company should have disclosed the data breach earlier.",
+          "japanese": "その会社はデータ漏洩をもっと早く公表すべきでした。"
+        },
+        {
+          "id": "modal-054",
+          "volume": 4,
+          "english": "The government ought to have anticipated the economic downturn sooner.",
+          "japanese": "政府はもっと早く経済の低迷を予測すべきでした。"
+        },
+        {
+          "id": "modal-055",
+          "volume": 4,
+          "english": "The athlete should not have used prohibited substances.",
+          "japanese": "その選手は禁止された物質を使用すべきではありませんでした。"
+        },
+        {
+          "id": "modal-056",
+          "volume": 4,
+          "english": "The company ought not to have ignored safety protocols.",
+          "japanese": "その会社は安全規定を無視すべきではありませんでした。"
+        },
+        {
+          "id": "modal-057",
+          "volume": 4,
+          "english": "Residents need not have evacuated as the storm changed its course.",
+          "japanese": "嵐が進路を変えたため、住民は避難する必要はありませんでした。"
+        },
+        {
+          "id": "modal-058",
+          "volume": 5,
+          "english": "I would rather you stayed here.",
+          "japanese": "私はむしろあなたにここにいてほしいです。"
+        },
+        {
+          "id": "modal-059",
+          "volume": 5,
+          "english": "I would rather you had told me the truth.",
+          "japanese": "むしろ本当のことを言ってほしかったです。"
+        },
+        {
+          "id": "modal-060",
+          "volume": 5,
+          "english": "I would rather walk than take a taxi.",
+          "japanese": "タクシーに乗るより歩きたいです。"
+        },
+        {
+          "id": "modal-061",
+          "volume": 5,
+          "english": "I would as soon stay home as go to that party.",
+          "japanese": "そのパーティーに行くくらいなら家にいたほうがいいです。"
+        },
+        {
+          "id": "modal-062",
+          "volume": 5,
+          "english": "You may well feel tired after such a long trip.",
+          "japanese": "そんな長い旅の後では、疲れているのも当然です。"
+        },
+        {
+          "id": "modal-063",
+          "volume": 5,
+          "english": "We may as well start now.",
+          "japanese": "私たちは今始めてもいいでしょう。"
+        },
+        {
+          "id": "modal-064",
+          "volume": 5,
+          "english": "You might as well apologize.",
+          "japanese": "謝ったほうがいいでしょう。"
+        },
+        {
+          "id": "modal-065",
+          "volume": 5,
+          "english": "You may as well walk as wait for the bus.",
+          "japanese": "バスを待つくらいなら歩いたほうがいいです。"
+        },
+        {
+          "id": "modal-066",
+          "volume": 5,
+          "english": "I cannot but admire her courage.",
+          "japanese": "彼女の勇気には感嘆せざるを得ません。"
+        },
+        {
+          "id": "modal-067",
+          "volume": 5,
+          "english": "He did nothing but complain.",
+          "japanese": "彼は文句を言うことしかしませんでした。"
+        },
+        {
+          "id": "modal-068",
+          "volume": 5,
+          "english": "She is as kind as can be.",
+          "japanese": "彼女はこれ以上ないくらい親切です。"
+        },
+        {
+          "id": "modal-069",
+          "volume": 5,
+          "english": "I cannot choose but accept the offer.",
+          "japanese": "その申し出を受け入れるしかありません。"
+        },
+        {
+          "id": "modal-070",
+          "volume": 5,
+          "english": "All I can do is wait.",
+          "japanese": "私にできるのは待つことだけです。"
+        },
+        {
+          "id": "modal-071",
+          "volume": 5,
+          "english": "All you have to do is sign here.",
+          "japanese": "あなたがしなければならないのは、ここにサインすることだけです。"
+        }
+      ]
+    },
+    {
+      "id": "katei",
+      "name": "仮定法",
+      "questions": [
+        {
+          "id": "katei-001",
+          "volume": 1,
+          "english": "I wouldn’t be a hero if it were not for your help.",
+          "japanese": "あなたの助けがなければ、私はヒーローにはなれなかったでしょう。"
+        },
+        {
+          "id": "katei-002",
+          "volume": 1,
+          "english": "I wouldn’t be a hero were it not for your help.",
+          "japanese": "あなたの助けがなければ、私はヒーローにはなれなかったでしょう。"
+        },
+        {
+          "id": "katei-003",
+          "volume": 1,
+          "english": "I wouldn’t be a hero but for your help.",
+          "japanese": "あなたの助けがなければ、私はヒーローにはなれなかったでしょう。"
+        },
+        {
+          "id": "katei-004",
+          "volume": 1,
+          "english": "I couldn’t have done it if it had not been for your help.",
+          "japanese": "あなたの助けがなかったら、それを成し遂げることはできなかったでしょう。"
+        },
+        {
+          "id": "katei-005",
+          "volume": 1,
+          "english": "I couldn’t have done it had it not been for your help.",
+          "japanese": "あなたの助けがなかったなら、それを成し遂げることはできなかったでしょう。"
+        },
+        {
+          "id": "katei-006",
+          "volume": 1,
+          "english": "I couldn’t have done it without your help.",
+          "japanese": "あなたの助けなしでは、それを成し遂げることはできなかったでしょう。"
+        },
+        {
+          "id": "katei-007",
+          "volume": 1,
+          "english": "I wouldn’t be here now if you had not helped me then.",
+          "japanese": "もしあのときあなたが助けてくれていなければ、私は今ここにいないでしょう。"
+        },
+        {
+          "id": "katei-008",
+          "volume": 1,
+          "english": "I would have done it then if I were in your place.",
+          "japanese": "もし私があなたの立場だったら、そのときそれをしたでしょう。"
+        },
+        {
+          "id": "katei-009",
+          "volume": 1,
+          "english": "I wish I were young so I could do that.",
+          "japanese": "私が若かったらなぁ、そうならそれができるのに。"
+        },
+        {
+          "id": "katei-010",
+          "volume": 1,
+          "english": "I wish I had known at that time so I could have gotten another.",
+          "japanese": "そのとき知っていたらなぁ、そうなら別のものを手に入れられたのに。"
+        },
+        {
+          "id": "katei-011",
+          "volume": 1,
+          "english": "I wish I had studied English harder.",
+          "japanese": "もっと一生懸命英語を勉強していればなぁ。"
+        },
+        {
+          "id": "katei-012",
+          "volume": 1,
+          "english": "He talks as if he were an Englishman.",
+          "japanese": "彼はまるでイギリス人のように話します。"
+        },
+        {
+          "id": "katei-013",
+          "volume": 1,
+          "english": "He talks as if he had been to the U.S. several times.",
+          "japanese": "彼はまるで何度もアメリカに行ったことがあるかのように話します。"
+        },
+        {
+          "id": "katei-014",
+          "volume": 1,
+          "english": "He talked as if he could have done it.",
+          "japanese": "彼はまるでそれができたかのように話しました。"
+        },
+        {
+          "id": "katei-015",
+          "volume": 2,
+          "english": "If the sun were to rise in the west, I would keep my word.",
+          "japanese": "もし太陽が西から昇るようなことがあっても、私は約束を守ります。"
+        },
+        {
+          "id": "katei-016",
+          "volume": 2,
+          "english": "If you should come on time, I would meet you.",
+          "japanese": "もしあなたが時間通りに来るなら、私はあなたに会うでしょう。"
+        },
+        {
+          "id": "katei-017",
+          "volume": 2,
+          "english": "If you should come on time, please don’t wait for me.",
+          "japanese": "もし時間通りに来るなら、私を待たないでください。"
+        },
+        {
+          "id": "katei-018",
+          "volume": 2,
+          "english": "It’s about time you knew the truth.",
+          "japanese": "そろそろ真実を知るべき時です。"
+        },
+        {
+          "id": "katei-019",
+          "volume": 2,
+          "english": "To see her paint, you would think she’s a professional artist.",
+          "japanese": "彼女が絵を描くのを見ると、彼女がプロの画家だと思うでしょう。"
+        },
+        {
+          "id": "katei-020",
+          "volume": 2,
+          "english": "He would have traveled anywhere to experience that adventure.",
+          "japanese": "彼はその冒険を経験するためならどこへでも行ったでしょう。"
+        },
+        {
+          "id": "katei-021",
+          "volume": 2,
+          "english": "The book would be finished more quickly by skipping the dull chapters.",
+          "japanese": "退屈な章を飛ばせば、その本はより早く読み終わるでしょう。"
+        },
+        {
+          "id": "katei-022",
+          "volume": 2,
+          "english": "Painted bright, this room would feel right.",
+          "japanese": "明るく塗られたら、この部屋は心地よく感じるでしょう。"
+        },
+        {
+          "id": "katei-023",
+          "volume": 2,
+          "english": "The sky, turning bright, would make your spirits take flight.",
+          "japanese": "空が明るくなると、気分も高揚するでしょう。"
+        },
+        {
+          "id": "katei-024",
+          "volume": 2,
+          "english": "She would reject any offer that would make her life tougher.",
+          "japanese": "彼女は自分の生活を厳しくするような申し出はすべて拒否するでしょう。"
+        },
+        {
+          "id": "katei-025",
+          "volume": 2,
+          "english": "A true friend would never pretend to comprehend.",
+          "japanese": "本当の友人なら理解したふりをすることは決してありません。"
+        },
+        {
+          "id": "katei-026",
+          "volume": 2,
+          "english": "A single earlier decision, and the outcome would have been grander.",
+          "japanese": "たった一つの早い決断があれば、結果はもっと素晴らしかったでしょう。"
+        },
+        {
+          "id": "katei-027",
+          "volume": 2,
+          "english": "Suppose you won the lottery, what would you do with the money?",
+          "japanese": "宝くじに当たったとしたら、そのお金で何をしますか？"
+        }
+      ]
+    },
+    {
+      "id": "rel1",
+      "name": "関係詞1",
+      "questions": [
+        {
+          "id": "rel1-001",
+          "volume": 1,
+          "english": "L.A. is a place that particularly attracts musicians.",
+          "japanese": "ロサンゼルスは特にミュージシャンを引きつける場所です。"
+        },
+        {
+          "id": "rel1-002",
+          "volume": 1,
+          "english": "Those who want to become singers should go to L.A.",
+          "japanese": "歌手になりたい人はロサンゼルスに行くべきです。"
+        },
+        {
+          "id": "rel1-003",
+          "volume": 1,
+          "english": "The advertisement we saw on the site was looking for bands for the festival.",
+          "japanese": "私たちがサイトで見た広告は、フェスティバル用のバンドを探していました。"
+        },
+        {
+          "id": "rel1-004",
+          "volume": 1,
+          "english": "all we have to do is attend the audition.",
+          "japanese": "私たちがすべきことはオーディションに参加するだけです。"
+        },
+        {
+          "id": "rel1-005",
+          "volume": 1,
+          "english": "all we can do is wait for his call.",
+          "japanese": "私たちにできることは彼の電話を待つことだけです。"
+        },
+        {
+          "id": "rel1-006",
+          "volume": 1,
+          "english": "The producer we were talking about yesterday has just come to see us.",
+          "japanese": "昨日話していたプロデューサーがちょうど私たちに会いに来ました。"
+        },
+        {
+          "id": "rel1-007",
+          "volume": 1,
+          "english": "The man who I believed was my best friend deceived me.",
+          "japanese": "私が親友だと信じていた男が私を騙しました。"
+        },
+        {
+          "id": "rel1-008",
+          "volume": 1,
+          "english": "The man whom I believed to be my best friend deceived me.",
+          "japanese": "私の親友だと思っていた男が私を騙しました。"
+        },
+        {
+          "id": "rel1-009",
+          "volume": 1,
+          "english": "This is the same guitar that we talked about yesterday.",
+          "japanese": "これが昨日話していたのと同じギターです。"
+        },
+        {
+          "id": "rel1-010",
+          "volume": 1,
+          "english": "This is the same guitar as I saw in the showroom.",
+          "japanese": "これはショールームで見たのと同じようなギターです。"
+        },
+        {
+          "id": "rel1-011",
+          "volume": 1,
+          "english": "She always wears such clothes as are suitable for the occasion.",
+          "japanese": "彼女はいつもその場にふさわしい服を着ています。"
+        },
+        {
+          "id": "rel1-012",
+          "volume": 1,
+          "english": "She sang with as much passion as could be expected.",
+          "japanese": "彼女は期待された情熱を持って歌いました。"
+        },
+        {
+          "id": "rel1-013",
+          "volume": 1,
+          "english": "L.A., whose name sounds sweet to musicians, is a paradise for musicians.",
+          "japanese": "ロサンゼルスは、その名がミュージシャンにとって魅力的に響く、ミュージシャンの楽園です。"
+        },
+        {
+          "id": "rel1-014",
+          "volume": 1,
+          "english": "There was a small audience, who had no interest.",
+          "japanese": "わずかな観客がいたが、彼らは興味を持っていませんでした。"
+        },
+        {
+          "id": "rel1-015",
+          "volume": 1,
+          "english": "There was a small audience who had no interest.",
+          "japanese": "興味を持っていないわずかな観客がいました。"
+        },
+        {
+          "id": "rel1-016",
+          "volume": 2,
+          "english": "He lost confidence, which was the cause of his failure.",
+          "japanese": "彼は自信を失い、それが失敗の原因となりました。"
+        },
+        {
+          "id": "rel1-017",
+          "volume": 2,
+          "english": "He lent me some CDs, none of which I have listened to yet.",
+          "japanese": "彼は私にCDをいくつか貸してくれましたが、そのどれもまだ聴いていません。"
+        },
+        {
+          "id": "rel1-018",
+          "volume": 2,
+          "english": "As is often the case, he was late again.",
+          "japanese": "よくあることですが、彼はまた遅刻しました。"
+        },
+        {
+          "id": "rel1-019",
+          "volume": 2,
+          "english": "Jane won the award, as everyone expected.",
+          "japanese": "ジェーンが受賞したのは、みんなの予想どおりでした。"
+        },
+        {
+          "id": "rel1-020",
+          "volume": 2,
+          "english": "What makes us distinct from our animal relatives is language.",
+          "japanese": "私たちを近縁の動物と区別するものは言語です。"
+        },
+        {
+          "id": "rel1-021",
+          "volume": 2,
+          "english": "This computer is what we call a robot.",
+          "japanese": "このコンピュータは、いわゆるロボットです。"
+        },
+        {
+          "id": "rel1-022",
+          "volume": 2,
+          "english": "The boy disobeyed what his father told him to do.",
+          "japanese": "その少年は父親の言いつけに従いませんでした。"
+        },
+        {
+          "id": "rel1-023",
+          "volume": 2,
+          "english": "He is not what he used to be ten years ago.",
+          "japanese": "彼は10年前の彼とは違います。"
+        },
+        {
+          "id": "rel1-024",
+          "volume": 2,
+          "english": "The relationship between the two countries is not what it should be.",
+          "japanese": "その二国間の関係はあるべき姿ではありません。"
+        },
+        {
+          "id": "rel1-025",
+          "volume": 2,
+          "english": "What the healthcare system should be is accessible and affordable for everyone.",
+          "japanese": "医療制度があるべき姿は、誰もが利用でき、手頃であることです。"
+        },
+        {
+          "id": "rel1-026",
+          "volume": 2,
+          "english": "Creativity is to innovation what fuel is to a car.",
+          "japanese": "創造性は革新に対して、燃料が車に対するのと同じ役割です。"
+        },
+        {
+          "id": "rel1-027",
+          "volume": 2,
+          "english": "There is no rule but has its exceptions.",
+          "japanese": "例外のない規則はありません。"
+        },
+        {
+          "id": "rel1-028",
+          "volume": 2,
+          "english": "There is scarcely a man but desires to be wealthy.",
+          "japanese": "裕福になることを望まない人はほとんどいません。"
+        },
+        {
+          "id": "rel1-029",
+          "volume": 2,
+          "english": "He wants more money than is necessary.",
+          "japanese": "彼は必要以上のお金を欲しがっています。"
+        },
+        {
+          "id": "rel1-030",
+          "volume": 2,
+          "english": "He has more books than are necessary for his research.",
+          "japanese": "彼は研究に必要以上の本を持っています。"
+        }
+      ]
+    },
+    {
+      "id": "rel2",
+      "name": "関係詞2",
+      "questions": [
+        {
+          "id": "rel2-001",
+          "volume": 1,
+          "english": "What little time we have should be used wisely.",
+          "japanese": "少ないながらもこの時間を賢く使うべきです。"
+        },
+        {
+          "id": "rel2-002",
+          "volume": 1,
+          "english": "What few ideas we have can still be developed into a great project.",
+          "japanese": "少ないながらもこれらのアイデアを素晴らしいプロジェクトに発展させることができます。"
+        },
+        {
+          "id": "rel2-003",
+          "volume": 1,
+          "english": "What few comments we received were mostly negative.",
+          "japanese": "少ないながらも受け取ったコメントはほとんどが否定的なものでした。"
+        },
+        {
+          "id": "rel2-004",
+          "volume": 1,
+          "english": "He gave a speech, during which time everyone remained silent.",
+          "japanese": "彼がスピーチをしている間、皆が静かにしていました。"
+        },
+        {
+          "id": "rel2-005",
+          "volume": 1,
+          "english": "They launched a new product, which product attracted a lot of attention in the market.",
+          "japanese": "彼らは新製品を発売し、その製品は市場で大きな注目を集めました。"
+        },
+        {
+          "id": "rel2-006",
+          "volume": 1,
+          "english": "A desert is a great plain where nothing will grow.",
+          "japanese": "砂漠とは何も育たない広大な平原です。"
+        },
+        {
+          "id": "rel2-007",
+          "volume": 1,
+          "english": "He and his wife visited London, where they stayed for two weeks.",
+          "japanese": "彼と彼の妻はロンドンを訪れ、そこで2週間滞在しました。"
+        },
+        {
+          "id": "rel2-008",
+          "volume": 1,
+          "english": "This is where I absolutely disagree with you.",
+          "japanese": "ここが私があなたと全く意見が合わない点です。"
+        },
+        {
+          "id": "rel2-009",
+          "volume": 1,
+          "english": "This is the point I absolutely disagree with you.",
+          "japanese": "ここが私があなたと全く意見が合わない点です。"
+        },
+        {
+          "id": "rel2-010",
+          "volume": 1,
+          "english": "There are times when I feel myself left alone in the world.",
+          "japanese": "世界で自分が一人きりだと感じるときがあります。"
+        },
+        {
+          "id": "rel2-011",
+          "volume": 1,
+          "english": "I was born in 1990, when the Berlin Wall fell.",
+          "japanese": "私は1990年に生まれ、その年にベルリンの壁が崩壊しました。"
+        },
+        {
+          "id": "rel2-012",
+          "volume": 1,
+          "english": "This is why I don’t agree with you.",
+          "japanese": "これが私があなたに同意しない理由です。"
+        },
+        {
+          "id": "rel2-013",
+          "volume": 1,
+          "english": "This is the reason why I don’t agree with you.",
+          "japanese": "これが私があなたに同意しない理由です。"
+        },
+        {
+          "id": "rel2-014",
+          "volume": 1,
+          "english": "He told me how he solved the problem.",
+          "japanese": "彼はその問題をどのように解決したかを私に教えてくれました。"
+        },
+        {
+          "id": "rel2-015",
+          "volume": 1,
+          "english": "The book that I bought, which you recommended, was fascinating.",
+          "japanese": "私が買った、あなたが勧めた本はとても面白かったです。"
+        },
+        {
+          "id": "rel2-016",
+          "volume": 2,
+          "english": "The man who lives next door, whom you met at the party, is a famous writer.",
+          "japanese": "隣に住む、パーティーであなたが会った男性は有名な作家です。"
+        },
+        {
+          "id": "rel2-017",
+          "volume": 2,
+          "english": "This is the place, where I first met her, which I will never forget.",
+          "japanese": "ここは、私が彼女に初めて会った、決して忘れられない場所です。"
+        },
+        {
+          "id": "rel2-018",
+          "volume": 2,
+          "english": "That was the moment, when he decided to quit the job, which changed his life.",
+          "japanese": "あれは、彼が仕事を辞める決断をし、その後の人生を変えた瞬間でした。"
+        },
+        {
+          "id": "rel2-019",
+          "volume": 2,
+          "english": "The car that he bought, which was very expensive, broke down after a month.",
+          "japanese": "彼が買った車、そしてそれは非常に高価でしたが、1か月後に故障しました。"
+        },
+        {
+          "id": "rel2-020",
+          "volume": 2,
+          "english": "The house where they lived, which was built over 50 years ago, is being renovated.",
+          "japanese": "彼らが住んでいた家、50年以上前に建てられたもので、現在改修中です。"
+        },
+        {
+          "id": "rel2-021",
+          "volume": 2,
+          "english": "The movie that she directed, which won several awards, is being released worldwide.",
+          "japanese": "彼女が監督した映画で、いくつかの賞を受賞したものが世界中で公開されています。"
+        },
+        {
+          "id": "rel2-022",
+          "volume": 2,
+          "english": "Whoever says so is a swindler.",
+          "japanese": "そう言う人は誰でも詐欺師です。"
+        },
+        {
+          "id": "rel2-023",
+          "volume": 2,
+          "english": "Anyone who says so is a swindler.",
+          "japanese": "そう言う人は誰でも詐欺師です。"
+        },
+        {
+          "id": "rel2-024",
+          "volume": 2,
+          "english": "Whoever may say so, it’s not true.",
+          "japanese": "誰がそう言おうと、それは真実ではありません。"
+        },
+        {
+          "id": "rel2-025",
+          "volume": 2,
+          "english": "No matter who may say so, it’s not true.",
+          "japanese": "誰がそう言おうと、それは真実ではありません。"
+        },
+        {
+          "id": "rel2-026",
+          "volume": 2,
+          "english": "Whichever option is chosen will lead to success.",
+          "japanese": "どちらの選択肢を選んでも成功につながります。"
+        },
+        {
+          "id": "rel2-027",
+          "volume": 2,
+          "english": "Any option that is chosen will lead to success.",
+          "japanese": "選ばれたどんな選択肢も成功につながります。"
+        },
+        {
+          "id": "rel2-028",
+          "volume": 2,
+          "english": "Whichever path you may choose, it will shape your future.",
+          "japanese": "たとえどの道を選んでも、それがあなたの未来を形作ります。"
+        },
+        {
+          "id": "rel2-029",
+          "volume": 2,
+          "english": "No matter which path you may choose, it will shape your future.",
+          "japanese": "たとえどの道を選ぼうとも、それがあなたの未来を形作ります。"
+        },
+        {
+          "id": "rel2-030",
+          "volume": 3,
+          "english": "Whatever you do requires careful consideration.",
+          "japanese": "あなたが何をするにしても、慎重な考慮が必要です。"
+        },
+        {
+          "id": "rel2-031",
+          "volume": 3,
+          "english": "Anything that you do requires careful consideration.",
+          "japanese": "あなたがすることは何でも、慎重に考える必要があります。"
+        },
+        {
+          "id": "rel2-032",
+          "volume": 3,
+          "english": "Whatever idea you may suggest, they will reject it.",
+          "japanese": "あなたがどんなアイデアを提案しても、彼らは拒否します。"
+        },
+        {
+          "id": "rel2-033",
+          "volume": 3,
+          "english": "No matter what idea you may suggest, they will reject it.",
+          "japanese": "どんなアイデアを提案しようと、彼らは拒否します。"
+        },
+        {
+          "id": "rel2-034",
+          "volume": 3,
+          "english": "Wherever you go, I’ll follow you.",
+          "japanese": "あなたがどこに行っても、私はついて行きます。"
+        },
+        {
+          "id": "rel2-035",
+          "volume": 3,
+          "english": "Anywhere you go, I’ll follow you.",
+          "japanese": "あなたが行くどこでも、私はついて行きます。"
+        },
+        {
+          "id": "rel2-036",
+          "volume": 3,
+          "english": "Wherever he may hide, they will find him.",
+          "japanese": "彼がどこに隠れても、彼らは彼を見つけ出します。"
+        },
+        {
+          "id": "rel2-037",
+          "volume": 3,
+          "english": "No matter where he may hide, they will find him.",
+          "japanese": "彼がどこに隠れても、彼らは彼を見つけ出します。"
+        },
+        {
+          "id": "rel2-038",
+          "volume": 3,
+          "english": "Whenever you feel tired, take a break.",
+          "japanese": "疲れたときは、休憩を取りなさい。"
+        },
+        {
+          "id": "rel2-039",
+          "volume": 3,
+          "english": "Anytime you feel tired, take a break.",
+          "japanese": "疲れたときはいつでも、休憩を取りなさい。"
+        },
+        {
+          "id": "rel2-040",
+          "volume": 3,
+          "english": "Whenever you may come, you’re always welcome here.",
+          "japanese": "たとえいつ来ようと、あなたはここで歓迎されます。"
+        },
+        {
+          "id": "rel2-041",
+          "volume": 3,
+          "english": "No matter when you may come, you’re always welcome here.",
+          "japanese": "いつ来ようとも、あなたはここで歓迎されます。"
+        },
+        {
+          "id": "rel2-042",
+          "volume": 3,
+          "english": "However hard you may try, it won’t be easy to solve the problem.",
+          "japanese": "どんなに頑張っても、その問題を解決するのは簡単ではありません。"
+        },
+        {
+          "id": "rel2-043",
+          "volume": 3,
+          "english": "No matter how hard you may try, it won’t be easy to solve the problem.",
+          "japanese": "どれだけ努力しても、その問題を解決するのは簡単ではありません。"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "name": "比較構文",
+      "questions": [
+        {
+          "id": "compare-001",
+          "volume": 1,
+          "english": "He is not so much swimming in sorrow as diving for tomorrow.",
+          "japanese": "彼は悲しみに浸っているというよりも、明日に向かって飛び込んでいる。"
+        },
+        {
+          "id": "compare-002",
+          "volume": 1,
+          "english": "He is less one who shouts in rage than one who writes a page.",
+          "japanese": "彼は怒りで声を上げる人というよりも、書に起こす人です。"
+        },
+        {
+          "id": "compare-003",
+          "volume": 1,
+          "english": "He is more meek in manner than weak in power.",
+          "japanese": "彼は力が弱いというよりも、態度が穏やかです。"
+        },
+        {
+          "id": "compare-004",
+          "volume": 1,
+          "english": "He is a schemer rather than a dreamer.",
+          "japanese": "彼は夢想家というよりも策士です。"
+        },
+        {
+          "id": "compare-005",
+          "volume": 1,
+          "english": "Nothing is so important as time.",
+          "japanese": "時間ほど重要なものはありません。"
+        },
+        {
+          "id": "compare-006",
+          "volume": 1,
+          "english": "Few places are as beautiful as this clime.",
+          "japanese": "この地ほど美しい場所はほとんどありません。"
+        },
+        {
+          "id": "compare-007",
+          "volume": 1,
+          "english": "He is as brave as any man.",
+          "japanese": "彼はどんな男にも劣らず勇敢です。"
+        },
+        {
+          "id": "compare-008",
+          "volume": 1,
+          "english": "The sunset here is as grand as any land.",
+          "japanese": "ここの夕日はどの地にも劣らず壮大です。"
+        },
+        {
+          "id": "compare-009",
+          "volume": 1,
+          "english": "He is as great a baseball player as ever lived.",
+          "japanese": "彼はこれまでに存在したどの野球選手にも負けず劣らず偉大な選手です。"
+        },
+        {
+          "id": "compare-010",
+          "volume": 1,
+          "english": "She is as talented an artist as ever picked up the wood.",
+          "japanese": "彼女は木材を使ったどの芸術家にも負けず劣らず才能のある芸術家です。"
+        },
+        {
+          "id": "compare-011",
+          "volume": 1,
+          "english": "He is as idle as ever.",
+          "japanese": "彼は相変わらず怠け者です。"
+        },
+        {
+          "id": "compare-012",
+          "volume": 1,
+          "english": "Our team is as united as ever.",
+          "japanese": "私たちのチームは相変わらず団結しています。"
+        },
+        {
+          "id": "compare-013",
+          "volume": 1,
+          "english": "They have tried as hard as ever to achieve their goals.",
+          "japanese": "彼らは目標を達成するためにいつもと変わらず懸命に努力してきました。"
+        },
+        {
+          "id": "compare-014",
+          "volume": 2,
+          "english": "Nothing is more important than time.",
+          "japanese": "時間ほど重要なものはありません。"
+        },
+        {
+          "id": "compare-015",
+          "volume": 2,
+          "english": "He is taller than any other boy in his class.",
+          "japanese": "彼はクラスの他のどの少年よりも背が高いです。"
+        },
+        {
+          "id": "compare-016",
+          "volume": 2,
+          "english": "He is taller than the other boys in his class.",
+          "japanese": "彼はクラスの他の少年たちよりも背が高いです。"
+        },
+        {
+          "id": "compare-017",
+          "volume": 2,
+          "english": "He is taller than the rest of the boys in his class.",
+          "japanese": "彼はクラスの残りの少年たちよりも背が高いです。"
+        },
+        {
+          "id": "compare-018",
+          "volume": 2,
+          "english": "He is stronger than anybody else.",
+          "japanese": "彼は他の誰よりも強いです。"
+        },
+        {
+          "id": "compare-019",
+          "volume": 2,
+          "english": "This magnet is stronger than any force on Earth.",
+          "japanese": "この磁石は地球上のどんな力よりも強いです。"
+        },
+        {
+          "id": "compare-020",
+          "volume": 2,
+          "english": "The sooner it is, the less expensive it is, the better it is.",
+          "japanese": "早ければ早いほど、安ければ安いほど、より良いです。"
+        },
+        {
+          "id": "compare-021",
+          "volume": 2,
+          "english": "The more he drank, the clearer his mind, the colder his heart, the darker the night.",
+          "japanese": "彼が飲めば飲むほど、頭は冴え、心は冷たくなり、夜は暗くなりました。"
+        },
+        {
+          "id": "compare-022",
+          "volume": 2,
+          "english": "Lennox is the taller of the two.",
+          "japanese": "レノックスは二人のうち背の高い方です。"
+        },
+        {
+          "id": "compare-023",
+          "volume": 2,
+          "english": "We were all the more delighted because we had not expected it.",
+          "japanese": "それを予期していなかったので、私たちはなおさら喜びました。"
+        },
+        {
+          "id": "compare-024",
+          "volume": 2,
+          "english": "He worked all the harder as he wanted to meet the deadline.",
+          "japanese": "締切に間に合わせたいと思って、彼はさらに一生懸命働きました。"
+        },
+        {
+          "id": "compare-025",
+          "volume": 2,
+          "english": "We felt all the more grateful on account of their support.",
+          "japanese": "彼らの支援があったので、私たちはなおさら感謝しました。"
+        },
+        {
+          "id": "compare-026",
+          "volume": 3,
+          "english": "She was all the less hopeful owing to the negative feedback.",
+          "japanese": "否定的なフィードバックのために、彼女はなおさら希望を失いました。"
+        },
+        {
+          "id": "compare-027",
+          "volume": 3,
+          "english": "This book is less interesting than the other one.",
+          "japanese": "この本はもう一冊の本ほど面白くありません。"
+        },
+        {
+          "id": "compare-028",
+          "volume": 3,
+          "english": "She was all the less interested because she had heard the story before.",
+          "japanese": "彼女はその話を以前に聞いたことがあったので、なおさら興味がありませんでした。"
+        },
+        {
+          "id": "compare-029",
+          "volume": 3,
+          "english": "Despite the difficulties, they were none the less committed to their goal.",
+          "japanese": "困難にもかかわらず、彼らは目標への取り組みを少しも変えませんでした。"
+        },
+        {
+          "id": "compare-030",
+          "volume": 3,
+          "english": "This point is deepest in this lake.",
+          "japanese": "この湖でこの地点が最も深いです。"
+        },
+        {
+          "id": "compare-031",
+          "volume": 3,
+          "english": "You are my best friend.",
+          "japanese": "あなたは私の一番の友達です。"
+        },
+        {
+          "id": "compare-032",
+          "volume": 3,
+          "english": "He runs fastest in his class.",
+          "japanese": "彼はクラスで一番速く走ります。"
+        },
+        {
+          "id": "compare-033",
+          "volume": 3,
+          "english": "He runs fastest of three boys.",
+          "japanese": "彼は三人の少年の中で最も速く走ります。"
+        },
+        {
+          "id": "compare-034",
+          "volume": 3,
+          "english": "He runs fastest among these team members.",
+          "japanese": "彼はこのチームメンバーの中で最も速く走ります。"
+        },
+        {
+          "id": "compare-035",
+          "volume": 3,
+          "english": "A whale is no more a fish than a horse is.",
+          "japanese": "クジラが魚でないのは、馬が魚でないのと同じです。"
+        },
+        {
+          "id": "compare-036",
+          "volume": 3,
+          "english": "A whale is not a fish any more than a horse is.",
+          "japanese": "クジラが魚でないのは、馬が魚でないのと同じです。"
+        },
+        {
+          "id": "compare-037",
+          "volume": 3,
+          "english": "I am no more able to operate this machine than he is.",
+          "japanese": "私がこの機械を操作できないのは、彼が操作できないのと同じです。"
+        },
+        {
+          "id": "compare-038",
+          "volume": 4,
+          "english": "I am not able to operate this machine any more than he is.",
+          "japanese": "私がこの機械を操作できないのは、彼が操作できないのと同じです。"
+        },
+        {
+          "id": "compare-039",
+          "volume": 4,
+          "english": "Sunlight is no less necessary to good health than fresh air is.",
+          "japanese": "日光が健康に必要であるのは、新鮮な空気が必要であるのと同じです。"
+        },
+        {
+          "id": "compare-040",
+          "volume": 4,
+          "english": "Sunlight is not less necessary to good health than fresh air is.",
+          "japanese": "日光が健康に必要であるのは、新鮮な空気が必要であるのと同じです。"
+        },
+        {
+          "id": "compare-041",
+          "volume": 4,
+          "english": "This task is no easier than the last one.",
+          "japanese": "この仕事が前の仕事と同じくらいキツイです。"
+        },
+        {
+          "id": "compare-042",
+          "volume": 4,
+          "english": "He is no more skilled than his coworkers.",
+          "japanese": "彼は同僚と同じくらい熟練していません。"
+        },
+        {
+          "id": "compare-043",
+          "volume": 4,
+          "english": "She is no less determined than anyone else in the team.",
+          "japanese": "彼女がチーム内の他の誰にも劣らず決意を持っているのは確かです。"
+        },
+        {
+          "id": "compare-044",
+          "volume": 4,
+          "english": "She is less determined than anyone else in the team.",
+          "japanese": "彼女はチームの他の誰よりも決意が弱いです。"
+        },
+        {
+          "id": "compare-045",
+          "volume": 4,
+          "english": "He has no more than 1 million dollars.",
+          "japanese": "彼はたった100万ドルしか持っていません。"
+        },
+        {
+          "id": "compare-046",
+          "volume": 4,
+          "english": "He has not more than 1 million dollars.",
+          "japanese": "彼はせいぜい100万ドルしか持っていません。"
+        },
+        {
+          "id": "compare-047",
+          "volume": 4,
+          "english": "He has no less than 1 million dollars.",
+          "japanese": "彼は100万ドルも持っています。"
+        },
+        {
+          "id": "compare-048",
+          "volume": 4,
+          "english": "He has not less than 1 million dollars.",
+          "japanese": "彼は少なくとも100万ドル持っています。"
+        },
+        {
+          "id": "compare-049",
+          "volume": 4,
+          "english": "Her intelligence is superior to his.",
+          "japanese": "彼女の知性は彼よりも優れています。"
+        },
+        {
+          "id": "compare-050",
+          "volume": 5,
+          "english": "He is inferior to her in intelligence.",
+          "japanese": "彼は知性において彼女よりも劣っています。"
+        },
+        {
+          "id": "compare-051",
+          "volume": 5,
+          "english": "She is younger than he by two years.",
+          "japanese": "彼女は彼よりも2歳若いです。"
+        },
+        {
+          "id": "compare-052",
+          "volume": 5,
+          "english": "She is two years junior to him.",
+          "japanese": "彼女は彼より2歳年下です。"
+        },
+        {
+          "id": "compare-053",
+          "volume": 5,
+          "english": "He is her senior by two years.",
+          "japanese": "彼は彼女より2歳年上です。"
+        },
+        {
+          "id": "compare-054",
+          "volume": 5,
+          "english": "He is two years older than she.",
+          "japanese": "彼は彼女より2歳年上です。"
+        },
+        {
+          "id": "compare-055",
+          "volume": 5,
+          "english": "He is about twice as heavy as she.",
+          "japanese": "彼は彼女の約2倍の体重があります。"
+        },
+        {
+          "id": "compare-056",
+          "volume": 5,
+          "english": "He has three times as much money as she.",
+          "japanese": "彼は彼女の3倍のお金を持っています。"
+        },
+        {
+          "id": "compare-057",
+          "volume": 5,
+          "english": "His room is three times the size of hers.",
+          "japanese": "彼の部屋は彼女の部屋の3倍の広さです。"
+        },
+        {
+          "id": "compare-058",
+          "volume": 5,
+          "english": "This container holds three times the volume of the smaller one.",
+          "japanese": "この容器は、小さい方の容器の3倍の容量を持っています。"
+        },
+        {
+          "id": "compare-059",
+          "volume": 5,
+          "english": "He speaks French, much more English.",
+          "japanese": "彼はフランス語を話します、もちろん英語はもっと話せます。"
+        },
+        {
+          "id": "compare-060",
+          "volume": 5,
+          "english": "He knows little English, much less French.",
+          "japanese": "彼は英語をほとんど知りませんし、ましてやフランス語はさらに知りません。"
+        },
+        {
+          "id": "compare-061",
+          "volume": 5,
+          "english": "San Francisco is the 13th largest city in the U.S..",
+          "japanese": "サンフランシスコはアメリカで13番目に大きな都市です。"
+        }
+      ]
+    },
+    {
+      "id": "neg",
+      "name": "否定構文",
+      "questions": [
+        {
+          "id": "neg-001",
+          "volume": 1,
+          "english": "Few people live to be ninety years old.",
+          "japanese": "90歳まで生きる人はほとんどいません。"
+        },
+        {
+          "id": "neg-002",
+          "volume": 1,
+          "english": "There is little whiskey left in the bottle.",
+          "japanese": "瓶の中にウイスキーはほとんど残っていません。"
+        },
+        {
+          "id": "neg-003",
+          "volume": 1,
+          "english": "Don't despise a man because he is poor.",
+          "japanese": "貧しいからといって人を見下してはいけません。"
+        },
+        {
+          "id": "neg-004",
+          "volume": 1,
+          "english": "Not all students knew the fact.",
+          "japanese": "すべての生徒がその事実を知っていたわけではありません。"
+        },
+        {
+          "id": "neg-005",
+          "volume": 1,
+          "english": "I have not read either book.",
+          "japanese": "私は2冊のどちらの本も読んでいません。"
+        },
+        {
+          "id": "neg-006",
+          "volume": 1,
+          "english": "I have not read both books.",
+          "japanese": "私は両方の本を読んだわけではありません。"
+        },
+        {
+          "id": "neg-007",
+          "volume": 1,
+          "english": "We cannot do anything.",
+          "japanese": "私たちは何もできません。"
+        },
+        {
+          "id": "neg-008",
+          "volume": 1,
+          "english": "We cannot do everything.",
+          "japanese": "私たちはすべてをできるわけではない。"
+        },
+        {
+          "id": "neg-009",
+          "volume": 1,
+          "english": "The story he told was not the whole story.",
+          "japanese": "彼が話したのは完全な話ではありませんでした。"
+        },
+        {
+          "id": "neg-010",
+          "volume": 1,
+          "english": "His answer was not quite what I had in mind.",
+          "japanese": "彼の答えは必ずしも私が考えていたものと同じだったわけではありません。"
+        },
+        {
+          "id": "neg-011",
+          "volume": 1,
+          "english": "Success is not always achieved by those who strive for fame.",
+          "japanese": "成功は必ずしも名声を求める人々によって達成されるわけではありません。"
+        },
+        {
+          "id": "neg-012",
+          "volume": 1,
+          "english": "Wealth does not necessarily guarantee a life without pain.",
+          "japanese": "富が必ずしも痛みのない生活を保証するわけではありません。"
+        },
+        {
+          "id": "neg-013",
+          "volume": 1,
+          "english": "Her decision was not altogether free from blame.",
+          "japanese": "彼女の決断は完全に非難を免れるものではありませんでした。"
+        },
+        {
+          "id": "neg-014",
+          "volume": 2,
+          "english": "The project was not wholly a success.",
+          "japanese": "そのプロジェクトは完全な成功ではありませんでした。"
+        },
+        {
+          "id": "neg-015",
+          "volume": 2,
+          "english": "It's no small risk he is taking.",
+          "japanese": "彼が冒しているのは小さなリスクではありません。"
+        },
+        {
+          "id": "neg-016",
+          "volume": 2,
+          "english": "You can never hurt another without hurting yourself.",
+          "japanese": "他人を傷つけるときは、必ず自分自身を傷つけることになります。"
+        },
+        {
+          "id": "neg-017",
+          "volume": 2,
+          "english": "There's no denying that he is not perfect.",
+          "japanese": "彼が完璧ではないことは否定できません。"
+        },
+        {
+          "id": "neg-018",
+          "volume": 2,
+          "english": "No man is so old but he can learn.",
+          "japanese": "学ぶことができないほど年を取った人はいません。"
+        },
+        {
+          "id": "neg-019",
+          "volume": 2,
+          "english": "He was the last man to tell a lie.",
+          "japanese": "彼は決して嘘をつかない人でした。"
+        },
+        {
+          "id": "neg-020",
+          "volume": 2,
+          "english": "He was the last person that I expected to meet here.",
+          "japanese": "彼はここで会うとは全く思っていなかった人です。"
+        },
+        {
+          "id": "neg-021",
+          "volume": 2,
+          "english": "It's more than I could bear.",
+          "japanese": "それは私には耐えられないほどのものです。"
+        },
+        {
+          "id": "neg-022",
+          "volume": 2,
+          "english": "She's yet to come here.",
+          "japanese": "彼女はまだここに来ていません。"
+        },
+        {
+          "id": "neg-023",
+          "volume": 2,
+          "english": "She is above telling a lie.",
+          "japanese": "彼女は嘘をつくような人ではありません。"
+        },
+        {
+          "id": "neg-024",
+          "volume": 2,
+          "english": "I cannot thank you enough.",
+          "japanese": "あなたにはいくら感謝しても足りません。"
+        },
+        {
+          "id": "neg-025",
+          "volume": 2,
+          "english": "We cannot prepare too thoroughly for the upcoming exam.",
+          "japanese": "次の試験に向けて準備を念入りにしすぎることはありません。"
+        },
+        {
+          "id": "neg-026",
+          "volume": 3,
+          "english": "He is nothing but a scholar.",
+          "japanese": "彼は学者にすぎません。"
+        },
+        {
+          "id": "neg-027",
+          "volume": 3,
+          "english": "He is anything but a scholar.",
+          "japanese": "彼は学者では決してありません。"
+        },
+        {
+          "id": "neg-028",
+          "volume": 3,
+          "english": "He is by no means a genius.",
+          "japanese": "彼は決して天才ではありません。"
+        },
+        {
+          "id": "neg-029",
+          "volume": 3,
+          "english": "He is in no way a genius.",
+          "japanese": "彼は決して天才ではありません。"
+        },
+        {
+          "id": "neg-030",
+          "volume": 3,
+          "english": "He is not in the least a genius.",
+          "japanese": "彼は決して天才ではありません。"
+        },
+        {
+          "id": "neg-031",
+          "volume": 3,
+          "english": "He is not a genius at all.",
+          "japanese": "彼は全く天才ではありません。"
+        },
+        {
+          "id": "neg-032",
+          "volume": 3,
+          "english": "Who can believe him?",
+          "japanese": "誰が彼を信じられるでしょうか？"
+        },
+        {
+          "id": "neg-033",
+          "volume": 3,
+          "english": "Is there anyone who could believe him?",
+          "japanese": "彼を信じられる人がいるでしょうか？"
+        },
+        {
+          "id": "neg-034",
+          "volume": 3,
+          "english": "How could anyone believe him?",
+          "japanese": "一体誰が彼を信じられるでしょうか？"
+        },
+        {
+          "id": "neg-035",
+          "volume": 3,
+          "english": "What’s the use of telling him the truth?",
+          "japanese": "彼に真実を話して何の意味があるのでしょうか？"
+        },
+        {
+          "id": "neg-036",
+          "volume": 3,
+          "english": "Is there any point in telling him the truth?",
+          "japanese": "彼に真実を話すことに意味はあるのでしょうか？"
+        },
+        {
+          "id": "neg-037",
+          "volume": 3,
+          "english": "Why on earth should we tell the truth?",
+          "japanese": "一体なぜ私たちが真実を話すべきなのでしょうか？"
+        },
+        {
+          "id": "neg-038",
+          "volume": 4,
+          "english": "She had to refrain from showing her despair.",
+          "japanese": "彼女は絶望を見せないようにしなければなりませんでした。"
+        },
+        {
+          "id": "neg-039",
+          "volume": 4,
+          "english": "The operation was quite free from danger.",
+          "japanese": "その手術は全く危険がありませんでした。"
+        },
+        {
+          "id": "neg-040",
+          "volume": 4,
+          "english": "The rain prevented us from going there.",
+          "japanese": "雨のために私たちはそこへ行けませんでした。"
+        },
+        {
+          "id": "neg-041",
+          "volume": 4,
+          "english": "Don’t look down on a man just because he is poor.",
+          "japanese": "貧しいからといって人を見下してはいけません。"
+        },
+        {
+          "id": "neg-042",
+          "volume": 4,
+          "english": "He is not a teacher but an artist.",
+          "japanese": "彼は教師ではなく、芸術家です。"
+        },
+        {
+          "id": "neg-043",
+          "volume": 4,
+          "english": "He is an artist, not a teacher.",
+          "japanese": "彼は芸術家であって、教師ではありません。"
+        },
+        {
+          "id": "neg-044",
+          "volume": 4,
+          "english": "She cried not because she was sad but because she was relieved.",
+          "japanese": "彼女が泣いたのは、悲しいからではなく、安心したからでした。"
+        },
+        {
+          "id": "neg-045",
+          "volume": 4,
+          "english": "He is not only a singer but a writer.",
+          "japanese": "彼は歌手であるだけでなく、作家でもあります。"
+        },
+        {
+          "id": "neg-046",
+          "volume": 4,
+          "english": "He is a writer as well as a singer.",
+          "japanese": "彼は歌手であると同時に作家でもあります。"
+        },
+        {
+          "id": "neg-047",
+          "volume": 4,
+          "english": "She not only apologized for her mistake but also promised to fix it.",
+          "japanese": "彼女は自分のミスを謝罪しただけでなく、それを直すことも約束しました。"
+        },
+        {
+          "id": "neg-048",
+          "volume": 4,
+          "english": "She apologized for her mistake as well as promised to fix it.",
+          "japanese": "彼女は自分のミスを謝罪すると同時に、それを直すことも約束しました。"
+        },
+        {
+          "id": "neg-049",
+          "volume": 4,
+          "english": "Not only did she apologize for her mistake but she also promised to fix it.",
+          "japanese": "彼女は自分のミスを謝罪しただけでなく、それを直すことも約束しました。"
+        }
+      ]
+    },
+    {
+      "id": "emph",
+      "name": "強調構文",
+      "questions": [
+        {
+          "id": "emph-001",
+          "volume": 1,
+          "english": "It was I who bought this dictionary at the bookstore two days ago.",
+          "japanese": "2日前に本屋でこの辞書を買ったのは私です。"
+        },
+        {
+          "id": "emph-002",
+          "volume": 1,
+          "english": "It was this dictionary which I bought at the bookstore two days ago.",
+          "japanese": "2日前に本屋で買ったのはこの辞書です。"
+        },
+        {
+          "id": "emph-003",
+          "volume": 1,
+          "english": "It was at the bookstore that I bought this dictionary two days ago.",
+          "japanese": "2日前にこの辞書を買ったのはこの本屋です。"
+        },
+        {
+          "id": "emph-004",
+          "volume": 1,
+          "english": "Where was it that you bought this dictionary two days ago?",
+          "japanese": "2日前にこの辞書を買ったのはどこですか？"
+        },
+        {
+          "id": "emph-005",
+          "volume": 1,
+          "english": "It was two days ago that I bought this dictionary at the bookstore.",
+          "japanese": "この辞書を本屋で買ったのは2日前のことです。"
+        },
+        {
+          "id": "emph-006",
+          "volume": 1,
+          "english": "When was it that you bought this dictionary at the bookstore?",
+          "japanese": "この辞書を本屋で買ったのはいつですか？"
+        },
+        {
+          "id": "emph-007",
+          "volume": 1,
+          "english": "It is because he stands by his principles that everyone gives him respect.",
+          "japanese": "みんなが彼を尊敬するのは、彼が自分の信念を貫くからです。"
+        },
+        {
+          "id": "emph-008",
+          "volume": 1,
+          "english": "It was not until he was ten years old that he learned to read and write the English alphabet.",
+          "japanese": "彼が英語のアルファベットを読み書きできるようになったのは10歳のときでした。"
+        },
+        {
+          "id": "emph-009",
+          "volume": 1,
+          "english": "What will happen in the future no one can tell.",
+          "japanese": "未来に何が起こるかは誰にも分かりません。"
+        },
+        {
+          "id": "emph-010",
+          "volume": 1,
+          "english": "Those books which have contributed to mankind we call great books.",
+          "japanese": "人類に貢献した本を私たちは偉大な本と呼びます。"
+        },
+        {
+          "id": "emph-011",
+          "volume": 1,
+          "english": "Happy is the man who has a sound mind in a sound body.",
+          "japanese": "健全な体に健全な精神を持つ人は幸せです。"
+        },
+        {
+          "id": "emph-012",
+          "volume": 1,
+          "english": "Well do I remember the first day we met.",
+          "japanese": "私たちが初めて会った日をよく覚えています。"
+        },
+        {
+          "id": "emph-013",
+          "volume": 1,
+          "english": "Up came the cargo net from the ship slowly.",
+          "japanese": "貨物ネットが船からゆっくりと上がってきました。"
+        },
+        {
+          "id": "emph-014",
+          "volume": 1,
+          "english": "Never in my life have I heard or seen such a thing.",
+          "japanese": "こんなことを見たり聞いたりしたのは人生で初めてです。"
+        },
+        {
+          "id": "emph-015",
+          "volume": 1,
+          "english": "Little did I dream a letter would come from him.",
+          "japanese": "彼から手紙が来るなんて夢にも思いませんでした。"
+        },
+        {
+          "id": "emph-016",
+          "volume": 2,
+          "english": "Under no circumstances must the door be left unlocked.",
+          "japanese": "どんな状況でもドアを施錠しないままにしてはいけません。"
+        },
+        {
+          "id": "emph-017",
+          "volume": 2,
+          "english": "Only seldom did she take part in conversation.",
+          "japanese": "彼女が会話に参加することはめったにありませんでした。"
+        },
+        {
+          "id": "emph-018",
+          "volume": 2,
+          "english": "Not until years later did the whole truth become known.",
+          "japanese": "何年も経ってからようやく真実が明らかになりました。"
+        },
+        {
+          "id": "emph-019",
+          "volume": 2,
+          "english": "Not until he was ten years old did he learn to read and write the English alphabet.",
+          "japanese": "彼が英語のアルファベットを読み書きできるようになったのは10歳になってからでした。"
+        },
+        {
+          "id": "emph-020",
+          "volume": 2,
+          "english": "Hardly had he seen me when he began to run toward me.",
+          "japanese": "彼は私を見た途端にこちらに走り始めました。"
+        },
+        {
+          "id": "emph-021",
+          "volume": 2,
+          "english": "Scarcely had he seen me before he began to run toward me.",
+          "japanese": "彼は私を見た途端にこちらに走り始めました。"
+        },
+        {
+          "id": "emph-022",
+          "volume": 2,
+          "english": "No sooner had she read the letter than she began to cry.",
+          "japanese": "彼女はその手紙を読んだ途端に泣き始めました。"
+        },
+        {
+          "id": "emph-023",
+          "volume": 2,
+          "english": "Such was his strength that everyone was awed.",
+          "japanese": "彼の力は素晴らしく、みんなが畏敬の念を抱きました。"
+        },
+        {
+          "id": "emph-024",
+          "volume": 2,
+          "english": "Such strength he possessed that everyone was awed.",
+          "japanese": "彼は誰もが畏敬するほどの力を持っていました。"
+        },
+        {
+          "id": "emph-025",
+          "volume": 2,
+          "english": "So great was the noise that I couldn't make myself heard.",
+          "japanese": "騒音があまりにも大きくて、自分の声が届きませんでした。"
+        },
+        {
+          "id": "emph-026",
+          "volume": 2,
+          "english": "He did not approve of the way we spoke, nor did he like the way we dressed.",
+          "japanese": "彼は私たちの話し方を気に入らず、服装も好きではありませんでした。"
+        },
+        {
+          "id": "emph-027",
+          "volume": 2,
+          "english": "People often say that I pay close attention to details, and so I do.",
+          "japanese": "人々はよく私が細部に気を配ると言いますが、その通りです。"
+        },
+        {
+          "id": "emph-028",
+          "volume": 2,
+          "english": "She believes that jogging every morning refreshes her mind, and so do I.",
+          "japanese": "彼女は毎朝ジョギングすることで心がリフレッシュすると信じていますし、私もそう思います。"
+        },
+        {
+          "id": "emph-029",
+          "volume": 2,
+          "english": "He has no trust in that plan, and neither do I.",
+          "japanese": "彼はその計画を信用していませんし、私もそうです。"
+        },
+        {
+          "id": "emph-030",
+          "volume": 2,
+          "english": "Many people are not yet accustomed to the new system, nor am I.",
+          "japanese": "多くの人がまだ新しいシステムに慣れていませんし、私もそうです。"
+        }
+      ]
+    },
+    {
+      "id": "conj",
+      "name": "接続詞",
+      "questions": [
+        {
+          "id": "conj-001",
+          "volume": 1,
+          "english": "That you don't believe me is quite a tragedy.",
+          "japanese": "あなたが私を信じないというのはかなりの悲劇です。"
+        },
+        {
+          "id": "conj-002",
+          "volume": 1,
+          "english": "It is surprising that such a famous man should stay so gallantly.",
+          "japanese": "そのような有名な人がこんなに紳士的に振る舞うとは驚きです。"
+        },
+        {
+          "id": "conj-003",
+          "volume": 1,
+          "english": "We may say that this is truly a delight.",
+          "japanese": "これが本当に喜ばしいことであると言えるでしょう。"
+        },
+        {
+          "id": "conj-004",
+          "volume": 1,
+          "english": "Anyone can see that this is clear in sight.",
+          "japanese": "これが明らかであることは誰にでも分かります。"
+        },
+        {
+          "id": "conj-005",
+          "volume": 1,
+          "english": "See to it that the report is submitted on time.",
+          "japanese": "その報告書が期限内に提出されるよう注意してください。"
+        },
+        {
+          "id": "conj-006",
+          "volume": 1,
+          "english": "Whether the rumor is true or false will be known in time.",
+          "japanese": "その噂が真実か否かはいずれ分かるでしょう。"
+        },
+        {
+          "id": "conj-007",
+          "volume": 1,
+          "english": "Whether the rumor is true or false, I have no part in it.",
+          "japanese": "その噂が真実であろうとなかろうと、私はそれに関与していません。"
+        },
+        {
+          "id": "conj-008",
+          "volume": 1,
+          "english": "Please check in the refrigerator and see if the jelly’s all set.",
+          "japanese": "冷蔵庫を確認して、ゼリーが固まっているか見てください。"
+        },
+        {
+          "id": "conj-009",
+          "volume": 1,
+          "english": "Please check in the refrigerator if you’re free.",
+          "japanese": "もし時間があれば、冷蔵庫を確認してください。"
+        },
+        {
+          "id": "conj-010",
+          "volume": 1,
+          "english": "We will finish the work even if there is an extra fee.",
+          "japanese": "たとえ追加料金が発生しても、私たちはその仕事を終えるつもりです。"
+        },
+        {
+          "id": "conj-011",
+          "volume": 1,
+          "english": "I have written fifty pages while he has written only twenty pages.",
+          "japanese": "私は50ページ書きましたが、一方彼はたった20ページしか書いていません。"
+        },
+        {
+          "id": "conj-012",
+          "volume": 1,
+          "english": "Now that you are not a child, you must act your age.",
+          "japanese": "もう子供ではないのだから、年相応の行動をしなければなりません。"
+        },
+        {
+          "id": "conj-013",
+          "volume": 1,
+          "english": "Humans differ from animals in that they can reflect.",
+          "japanese": "人間は反省することができる点で動物と異なります。"
+        },
+        {
+          "id": "conj-014",
+          "volume": 1,
+          "english": "This table will do except that it exceeds our budget.",
+          "japanese": "このテーブルで十分です、予算を超えている点をのぞけば。"
+        },
+        {
+          "id": "conj-015",
+          "volume": 2,
+          "english": "You should not despise someone for what they endure.",
+          "japanese": "誰かが耐えていることを理由にその人を軽蔑してはいけません。"
+        },
+        {
+          "id": "conj-016",
+          "volume": 2,
+          "english": "I stayed up late last night, for I had much to secure.",
+          "japanese": "昨晩は遅くまで起きていました、というのも、多くのことを成し遂げる必要があったからです。"
+        },
+        {
+          "id": "conj-017",
+          "volume": 2,
+          "english": "As I was about to leave, someone knocked on the door.",
+          "japanese": "私が出かけようとしたとき、誰かがドアをノックしました。"
+        },
+        {
+          "id": "conj-018",
+          "volume": 2,
+          "english": "As she grew older, she became so pure.",
+          "japanese": "彼女は年を重ねるにつれて、とても純粋になりました。"
+        },
+        {
+          "id": "conj-019",
+          "volume": 2,
+          "english": "I tried to see things as they occur.",
+          "japanese": "私は物事をありのままに見ようとしました。"
+        },
+        {
+          "id": "conj-020",
+          "volume": 2,
+          "english": "As you already know the rules, let’s start with a stir.",
+          "japanese": "すでにルールを知っているので、早速始めましょう。"
+        },
+        {
+          "id": "conj-021",
+          "volume": 2,
+          "english": "As far as I know, she hasn't arrived yet.",
+          "japanese": "私の知る限りでは、彼女はまだ到着していません。"
+        },
+        {
+          "id": "conj-022",
+          "volume": 2,
+          "english": "As far as the road stretches, there are fields that are wet.",
+          "japanese": "道が続く限り、濡れた畑が広がっています。"
+        },
+        {
+          "id": "conj-023",
+          "volume": 2,
+          "english": "So far as I can see, there are no errors in this report.",
+          "japanese": "私が見た限り、この報告書に誤りはありません。"
+        },
+        {
+          "id": "conj-024",
+          "volume": 2,
+          "english": "You can stay here, as long as you keep the place in order.",
+          "japanese": "この場所をきちんと保つ限り、ここに滞在して構いません。"
+        },
+        {
+          "id": "conj-025",
+          "volume": 2,
+          "english": "As long as the sun is shining, we will stay at the beach.",
+          "japanese": "太陽が輝いている限り、私たちはビーチにいます。"
+        },
+        {
+          "id": "conj-026",
+          "volume": 2,
+          "english": "So long as you are happy, I won’t give a speech.",
+          "japanese": "あなたが幸せである限り、私は何も言いません。"
+        },
+        {
+          "id": "conj-027",
+          "volume": 2,
+          "english": "Every time I see her, she is smiling.",
+          "japanese": "彼女に会うたびに、彼女は笑っています。"
+        },
+        {
+          "id": "conj-028",
+          "volume": 2,
+          "english": "Once you finish your work, you can start unwinding.",
+          "japanese": "仕事が終わったら、くつろいでいいですよ。"
+        },
+        {
+          "id": "conj-029",
+          "volume": 3,
+          "english": "Now that you have graduated, what are your plans?",
+          "japanese": "もう卒業したのだから、あなたの計画は何ですか？"
+        },
+        {
+          "id": "conj-030",
+          "volume": 3,
+          "english": "Next time you visit, please bring your glasses.",
+          "japanese": "次に訪れるときは、眼鏡を持ってきてください。"
+        },
+        {
+          "id": "conj-031",
+          "volume": 3,
+          "english": "Long before I met her, I had heard about her deeds.",
+          "japanese": "彼女に会うずっと前から、彼女の行いについて聞いていました。"
+        },
+        {
+          "id": "conj-032",
+          "volume": 3,
+          "english": "The moment I saw the car, I knew it had its needs.",
+          "japanese": "その車を見た瞬間、それがメンテナンスを必要としていると分かりました。"
+        },
+        {
+          "id": "conj-033",
+          "volume": 3,
+          "english": "He spoke softly lest he should wake the baby.",
+          "japanese": "赤ちゃんを起こさないように、彼は静かに話しました。"
+        },
+        {
+          "id": "conj-034",
+          "volume": 3,
+          "english": "She didn't go out for fear that the sky might be shady.",
+          "japanese": "空模様が怪しいと思い、彼女は外出しませんでした。"
+        },
+        {
+          "id": "conj-035",
+          "volume": 3,
+          "english": "She saved money in order that she could buy a new ride.",
+          "japanese": "彼女は新しい車を買うためにお金を貯めました。"
+        },
+        {
+          "id": "conj-036",
+          "volume": 3,
+          "english": "He studied hard so that he could stand with pride.",
+          "japanese": "彼は誇りを持てるように一生懸命勉強しました。"
+        },
+        {
+          "id": "conj-037",
+          "volume": 3,
+          "english": "The soup was so hot that I couldn't take a sip.",
+          "japanese": "スープがあまりにも熱くて、一口も飲めませんでした。"
+        },
+        {
+          "id": "conj-038",
+          "volume": 3,
+          "english": "He missed the bus, so that he had to take a trip.",
+          "japanese": "彼はバスに乗り遅れた、その結果、旅をする羽目になった。"
+        },
+        {
+          "id": "conj-039",
+          "volume": 3,
+          "english": "It was such a beautiful day that we decided to roam.",
+          "japanese": "あまりにも美しい日だったので、私たちは散策することにしました。"
+        },
+        {
+          "id": "conj-040",
+          "volume": 3,
+          "english": "The situation was such that we had to leave home.",
+          "japanese": "状況があまりにも悪かったので、私たちは家を出なければなりませんでした。"
+        },
+        {
+          "id": "conj-041",
+          "volume": 3,
+          "english": "It is true that your suggestion is splendid, but not easy to enforce.",
+          "japanese": "確かにあなたの提案は素晴らしいですが、実行するのは容易ではありません。"
+        },
+        {
+          "id": "conj-042",
+          "volume": 3,
+          "english": "The rumor that they were getting married took its course.",
+          "japanese": "彼らが結婚するという噂は広まりました。"
+        },
+        {
+          "id": "conj-043",
+          "volume": 4,
+          "english": "The rumor is that they will get married soon.",
+          "japanese": "彼らが近々結婚するという噂があります。"
+        },
+        {
+          "id": "conj-044",
+          "volume": 4,
+          "english": "They don't know the fact that she caught them in June.",
+          "japanese": "彼らは彼女が6月に彼らを見つけたという事実を知りません。"
+        },
+        {
+          "id": "conj-045",
+          "volume": 4,
+          "english": "What happened yesterday is hard to explain.",
+          "japanese": "昨日何が起こったのか説明するのは難しいです。"
+        },
+        {
+          "id": "conj-046",
+          "volume": 4,
+          "english": "The boys will learn what life is like in the main.",
+          "japanese": "少年たちは概して人生がどのようなものかを学ぶでしょう。"
+        },
+        {
+          "id": "conj-047",
+          "volume": 4,
+          "english": "What options do you think are available for the new quest.",
+          "japanese": "その新しい探求のために、どのような選択肢があると思いますか？"
+        },
+        {
+          "id": "conj-048",
+          "volume": 4,
+          "english": "Does she know what type of job you would do best.",
+          "japanese": "彼女はあなたがどんな仕事に最適か知っていますか？"
+        },
+        {
+          "id": "conj-049",
+          "volume": 4,
+          "english": "I can't tell which book will do you good.",
+          "japanese": "どの本があなたに役立つかは分かりません。"
+        },
+        {
+          "id": "conj-050",
+          "volume": 4,
+          "english": "They asked me how many languages I could speak.",
+          "japanese": "彼らは私に何か国語話せるか尋ねた。"
+        },
+        {
+          "id": "conj-051",
+          "volume": 4,
+          "english": "We have to discuss how we will raise the funds.",
+          "japanese": "私たちはどのように資金を調達するか話し合う必要があります。"
+        },
+        {
+          "id": "conj-052",
+          "volume": 4,
+          "english": "They told us where they had bought the lovely ones.",
+          "japanese": "彼らはどこでその素敵なものを買ったのか教えてくれました。"
+        },
+        {
+          "id": "conj-053",
+          "volume": 4,
+          "english": "He can’t figure out why she got so upset.",
+          "japanese": "彼は彼女がなぜそんなに怒ったのか分かりません。"
+        },
+        {
+          "id": "conj-054",
+          "volume": 4,
+          "english": "The question is when and where we shall be set.",
+          "japanese": "問題はいつどこで私たちが配置されるかということです。"
+        },
+        {
+          "id": "conj-055",
+          "volume": 4,
+          "english": "She put back the book where she'd found it last.",
+          "japanese": "彼女は最後にそれを見つけた場所に本を戻しました。"
+        }
+      ]
+    },
+    {
+      "id": "noun",
+      "name": "名詞構文",
+      "questions": [
+        {
+          "id": "noun-001",
+          "volume": 1,
+          "english": "The heavy rain caused a delay in the train schedule.",
+          "japanese": "大雨のために列車のスケジュールが遅れました。"
+        },
+        {
+          "id": "noun-002",
+          "volume": 1,
+          "english": "The bright headlight made it hard to see the road.",
+          "japanese": "明るいヘッドライトのせいで道路が見えにくくなりました。"
+        },
+        {
+          "id": "noun-003",
+          "volume": 1,
+          "english": "This document will allow you to enter the restricted area.",
+          "japanese": "この書類があれば制限区域に入ることができます。"
+        },
+        {
+          "id": "noun-004",
+          "volume": 1,
+          "english": "The bad weather didn’t stop the event from being a success.",
+          "japanese": "悪天候にもかかわらず、イベントは成功しました。"
+        },
+        {
+          "id": "noun-005",
+          "volume": 1,
+          "english": "Smartphones enable us to obtain information wherever we are.",
+          "japanese": "スマートフォンがあれば、私たちがどこにいても情報を得ることが可能です。"
+        },
+        {
+          "id": "noun-006",
+          "volume": 1,
+          "english": "The resignation of the CEO shook the entire company.",
+          "japanese": "CEOの辞任は会社全体を揺るがしました。"
+        },
+        {
+          "id": "noun-007",
+          "volume": 1,
+          "english": "The charity’s success depended on the generosity of the donor.",
+          "japanese": "その慈善活動の成功は寄付者の寛大さにかかっていました。"
+        },
+        {
+          "id": "noun-008",
+          "volume": 1,
+          "english": "They marveled at the beauty of the landscape after the rain.",
+          "japanese": "彼らは雨上がりの景色の美しさに驚嘆しました。"
+        },
+        {
+          "id": "noun-009",
+          "volume": 1,
+          "english": "The discovery of a new planet sparked debates among scientists.",
+          "japanese": "新しい惑星の発見は科学者たちの間で議論を引き起こしました。"
+        },
+        {
+          "id": "noun-010",
+          "volume": 1,
+          "english": "The contract's approval hinged on their acceptance of the offer.",
+          "japanese": "その契約の承認は、彼らが提案を受け入れるかどうかにかかっていました。"
+        },
+        {
+          "id": "noun-011",
+          "volume": 1,
+          "english": "The disappearance of fish is a sign of water pollution.",
+          "japanese": "魚の減少は水質汚染の兆候です。"
+        },
+        {
+          "id": "noun-012",
+          "volume": 1,
+          "english": "Her kindness to strangers earned her the admiration of everyone.",
+          "japanese": "彼女の見知らぬ人への優しさは、皆の称賛を集めました。"
+        },
+        {
+          "id": "noun-013",
+          "volume": 1,
+          "english": "They were disappointed because there was little hope of his recovery.",
+          "japanese": "彼の回復の見込みがほとんどないため、彼らは失望しました。"
+        },
+        {
+          "id": "noun-014",
+          "volume": 1,
+          "english": "The consequence of their failure in negotiations was a steep decline in stock prices.",
+          "japanese": "交渉の失敗の結果、株価が急落しました。"
+        },
+        {
+          "id": "noun-015",
+          "volume": 2,
+          "english": "We noticed her reluctance to admit the truth.",
+          "japanese": "私たちは彼女が真実を認めることに消極的であるのに気づきました。"
+        },
+        {
+          "id": "noun-016",
+          "volume": 2,
+          "english": "Everyone admired her readiness to help.",
+          "japanese": "誰もが彼女の助けようとする姿勢を称賛しました。"
+        },
+        {
+          "id": "noun-017",
+          "volume": 2,
+          "english": "You must put an end to your dependence on your parents.",
+          "japanese": "あなたは親への依存を終わらせなければなりません。"
+        },
+        {
+          "id": "noun-018",
+          "volume": 2,
+          "english": "The familiarity of this method to the researchers helped streamline the process.",
+          "japanese": "この方法が研究者に馴染み深いものであったことが、プロセスを効率化するのに役立ちました。"
+        },
+        {
+          "id": "noun-019",
+          "volume": 2,
+          "english": "The understanding of concepts by students can be enhanced through hands-on activities.",
+          "japanese": "学生の概念理解は実践的な活動を通じて向上させることができます。"
+        },
+        {
+          "id": "noun-020",
+          "volume": 2,
+          "english": "The silence in the room reflected his quiet acceptance of the situation.",
+          "japanese": "部屋の静けさは、彼がその状況を静かに受け入れたことを表していました。"
+        },
+        {
+          "id": "noun-021",
+          "volume": 2,
+          "english": "The discussion was fueled by her visible dissatisfaction with the outcome.",
+          "japanese": "その議論は、彼女が結果に対して明らかに不満を抱いていることで白熱しました。"
+        },
+        {
+          "id": "noun-022",
+          "volume": 2,
+          "english": "Her vivid description of the scene moved us.",
+          "japanese": "彼女の生き生きとした情景描写に私たちは感動しました。"
+        },
+        {
+          "id": "noun-023",
+          "volume": 2,
+          "english": "His secret admiration for her beauty is expressed in his poems.",
+          "japanese": "彼女の美しさへのひそかな憧れは、彼の詩に表れています。"
+        },
+        {
+          "id": "noun-024",
+          "volume": 2,
+          "english": "The mere thought of his presence at the party made her happier.",
+          "japanese": "彼がパーティーにいると考えるだけで、彼女はうれしくなりました。"
+        },
+        {
+          "id": "noun-025",
+          "volume": 2,
+          "english": "The mere thought of his presence at the party would make her happier.",
+          "japanese": "彼がパーティーにいると考えるだけで、彼女はもっと幸せになるでしょう。"
+        },
+        {
+          "id": "noun-026",
+          "volume": 2,
+          "english": "Listen carefully, and you'll understand the instructions.",
+          "japanese": "注意深く聞けば、その指示が理解できるでしょう。"
+        },
+        {
+          "id": "noun-027",
+          "volume": 2,
+          "english": "Turn off the lights, or the battery will run out.",
+          "japanese": "ライトを消さないと、バッテリーが切れてしまいます。"
+        },
+        {
+          "id": "noun-028",
+          "volume": 2,
+          "english": "A little patience, and you’ll succeed.",
+          "japanese": "少しの忍耐があれば、あなたは成功します。"
+        },
+        {
+          "id": "noun-029",
+          "volume": 3,
+          "english": "Proper tools, and you can fix it yourself.",
+          "japanese": "適切な道具があれば、自分で修理できます。"
+        },
+        {
+          "id": "noun-030",
+          "volume": 3,
+          "english": "A careless mistake, or you’ll regret it later.",
+          "japanese": "軽率なミスをすれば、後で後悔するでしょう。"
+        },
+        {
+          "id": "noun-031",
+          "volume": 3,
+          "english": "A missed deadline, or the project will fail.",
+          "japanese": "締め切りを逃せば、プロジェクトは失敗するでしょう。"
+        },
+        {
+          "id": "noun-032",
+          "volume": 3,
+          "english": "A wrong move, or you’ll lose the game.",
+          "japanese": "間違った一手を打てば、ゲームに負けるでしょう。"
+        },
+        {
+          "id": "noun-033",
+          "volume": 3,
+          "english": "A little more effort, and success is yours.",
+          "japanese": "あと少し努力すれば、成功はあなたのものです。"
+        },
+        {
+          "id": "noun-034",
+          "volume": 3,
+          "english": "Not paying attention, or you’ll miss the opportunity.",
+          "japanese": "注意を払わなければ、その機会を逃してしまいます。"
+        },
+        {
+          "id": "noun-035",
+          "volume": 3,
+          "english": "Some of the girls spoke French and others Italian.",
+          "japanese": "少女たちの中にはフランス語を話す人もいれば、イタリア語を話す人もいました。"
+        },
+        {
+          "id": "noun-036",
+          "volume": 3,
+          "english": "Betty wore a white dress and Mary a red one.",
+          "japanese": "ベティは白いドレスを着ており、メアリーは赤いドレスを着ていました。"
+        },
+        {
+          "id": "noun-037",
+          "volume": 3,
+          "english": "Poverty is not a shame but being ashamed of poverty is.",
+          "japanese": "貧困は恥ではありませんが、貧困を恥じることは恥です。"
+        },
+        {
+          "id": "noun-038",
+          "volume": 3,
+          "english": "We can and must do what is right.",
+          "japanese": "私たちは正しいことをすることができ、そしてしなければなりません。"
+        },
+        {
+          "id": "noun-039",
+          "volume": 3,
+          "english": "Language is meant to be spoken and written day by day.",
+          "japanese": "言語は日々話され、書かれるべきものです。"
+        },
+        {
+          "id": "noun-040",
+          "volume": 3,
+          "english": "We are always suspicious and a little afraid of things we do not understand.",
+          "japanese": "私たちは常に、理解できないものに対して疑念を抱き、少し恐れを感じます。"
+        },
+        {
+          "id": "noun-041",
+          "volume": 3,
+          "english": "With age, passion weakens but habits strengthen.",
+          "japanese": "年を取るにつれて情熱は弱まりますが、習慣は強化されます。"
+        }
+      ]
     }
   ]
 }
