@@ -47,7 +47,7 @@ function createCategory(category,index){
   name.textContent=category.name;
   const count=document.createElement("span");
   count.className="count";
-  count.textContent=(category.app?"1 app · ":"")+category.volumes.length+" volumes";
+  count.textContent=[category.app?"1 app":"",category.volumes.length?category.volumes.length+" volumes":""].filter(Boolean).join(" · ");
   const chevron=document.createElement("span");
   chevron.className="chevron";
   chevron.setAttribute("aria-hidden","true");
