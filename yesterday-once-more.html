@@ -5,7 +5,32 @@
 </style></head><body><main class="page"><a class="back" href="./index.html">‹ DzahX Linksへ戻る</a><header class="hero"><p class="eyebrow">English Grammar Training</p><h1 id="page-title">Yesterday, Once More.</h1><p id="page-subtitle" class="intro">12 Tenses / Passive Voice / Irregular Verbs</p></header><div id="content" aria-live="polite"><p class="status">教材データを読み込んでいます…</p></div></main>
 <script>
 const content=document.querySelector("#content"),external=(a,url,label)=>{a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label",`${label}（新しいタブ）`)};
-function training(data){const section=document.createElement("section");section.className="training";const kicker=document.createElement("p");kicker.className="section-kicker";kicker.textContent="GPT Voice Input Training";const h=document.createElement("h2");h.textContent=data.title;const grid=document.createElement("div");grid.className="gpt-grid";data.items.forEach(item=>{const a=document.createElement("a");a.className="gpt-entry";external(a,item.url,`${item.title}をChatGPTで開く`);a.innerHTML='<span class="gpt-icon" aria-hidden="true">GPT</span><span class="gpt-copy"><strong></strong><span>Voice input training · Open ChatGPT ↗</span></span><span class="arrow" aria-hidden="true">›</span>';a.querySelector("strong").textContent=item.title;grid.append(a)});section.append(kicker,h,grid);return section}
+function training(data){
+  const section=document.createElement("section");
+  section.className="training";
+  const kicker=document.createElement("p");
+  kicker.className="section-kicker";
+  kicker.textContent=data.title;
+  const h=document.createElement("h2");
+  h.textContent=data.title;
+  const grid=document.createElement("div");
+  grid.className="gpt-grid";
+  data.items.forEach(item=>{
+    const url=new URL(item.url,document.baseURI);
+    const internal=url.origin===location.origin;
+    const chatGPT=!internal && /(^|\.)(chatgpt\.com|chat\.openai\.com)$/i.test(url.hostname);
+    const badge=internal?"APP":chatGPT?"GPT":"WEB";
+    const action=internal?"Start Training":chatGPT?"Open ChatGPT":"Open Website";
+    const a=document.createElement("a");
+    a.className="gpt-entry";
+    external(a,item.url,item.title+(chatGPT?"をChatGPTで開く":"を開く"));
+    a.innerHTML='<span class="gpt-icon" aria-hidden="true">'+badge+'</span><span class="gpt-copy"><strong></strong><span>Voice input training · '+action+' ↗</span></span><span class="arrow" aria-hidden="true">›</span>';
+    a.querySelector("strong").textContent=item.title;
+    grid.append(a);
+  });
+  section.append(kicker,h,grid);
+  return section;
+}
 function video(item,index){const card=document.createElement("article");card.className="video-card";const embed=document.createElement("div");embed.className="embed";const iframe=document.createElement("iframe");iframe.src=`https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.youtubeId)}`;iframe.title=item.title;iframe.loading="lazy";iframe.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";iframe.allowFullscreen=true;const a=document.createElement("a");a.className="video-copy";external(a,item.url,`${item.title}をYouTubeで開く`);const title=document.createElement("strong");title.textContent=`${index}. ${item.title}`;const jp=document.createElement("span");jp.className="jp-title";jp.textContent=item.japaneseTitle;const note=document.createElement("span");note.className="youtube-note";note.textContent="WATCH ON YOUTUBE ↗";a.append(title,jp,note);embed.append(iframe);card.append(embed,a);return card}
 function mediaSection(section,start){const el=document.createElement("section");el.className="media-section";const kicker=document.createElement("p");kicker.className="section-kicker";kicker.textContent="Video Lessons";const h=document.createElement("h2");h.textContent=section.title;const list=document.createElement("div");list.className="videos";section.videos.forEach((item,i)=>list.append(video(item,start+i)));el.append(kicker,h,list);return el}
 fetch("./data/yesterday-once-more.json").then(r=>{if(!r.ok)throw new Error();return r.json()}).then(data=>{document.querySelector("#page-title").textContent=data.title;document.querySelector("#page-subtitle").textContent=data.subtitle;const nodes=[training(data.gptTraining)];let number=1;data.sections.forEach(section=>{nodes.push(mediaSection(section,number));number+=section.videos.length});content.replaceChildren(...nodes)}).catch(()=>{const p=document.createElement("p");p.className="status error";p.textContent="教材データを読み込めませんでした。ローカルサーバー経由でもう一度お試しください。";content.replaceChildren(p)});

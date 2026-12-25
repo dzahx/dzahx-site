@@ -1,8 +1,8 @@
 {
   "title": "Yesterday, Once More.",
   "subtitle": "12 Tenses / Passive Voice / Irregular Verbs",
-  "gptTraining": { "title": "GPT Voice Input Training", "items": [
-    {"title":"12 Tenses","url":"https://chatgpt.com/g/g-69037f79d09c81918ff5a19f01e78198-shi-zhi-tesuto"},
+  "gptTraining": { "title": "Voice Input Training", "items": [
+    {"title":"12 Tenses","url":"./12Tenses_v1.6.html"},
     {"title":"Passive Voice","url":"https://chatgpt.com/g/g-690632da5fbc8191bca23722e579a993-shou-dong-tai"}
   ]},
   "sections": [
