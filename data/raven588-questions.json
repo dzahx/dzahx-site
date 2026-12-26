@@ -56,7 +56,10 @@
           "id": "it-009",
           "volume": null,
           "english": "It’s no wonder that they think the end is near.",
-          "japanese": "彼らが終わりが近いと思うのも無理はありません。"
+          "japanese": "彼らが終わりが近いと思うのも無理はありません。",
+          "alternatives": [
+            "It’s no wonder that they think that the end is near."
+          ]
         },
         {
           "id": "it-010",
@@ -577,8 +580,11 @@
         {
           "id": "ger-020",
           "volume": 2,
-          "english": "There is no denying that his talent is awakening.",
-          "japanese": "彼の才能が目覚めていることは否定できません。"
+          "english": "There is no denying that his talent’s awakening.",
+          "japanese": "彼の才能が目覚めていることは否定できません。",
+          "alternatives": [
+            "There is no denying that his talent is awakening."
+          ]
         },
         {
           "id": "ger-021",
@@ -649,8 +655,11 @@
         {
           "id": "ger-032",
           "volume": 3,
-          "english": "The car needs washing to shine so brightly.",
-          "japanese": "その車は輝かせるため、洗う必要があります。"
+          "english": "The car needs washing to shine so bright.",
+          "japanese": "その車をピカピカにするには、洗う必要があります。",
+          "alternatives": [
+            "The car needs washing to shine so brightly."
+          ]
         },
         {
           "id": "ger-033",
@@ -709,7 +718,7 @@
         {
           "id": "ger-042",
           "volume": 3,
-          "english": "He is ashamed of not having studied hard.",
+          "english": "He is ashamed of not having studied hard during his school days.",
           "japanese": "彼は学生時代に一生懸命勉強しなかったことを恥じています。"
         },
         {
@@ -1010,7 +1019,10 @@
           "id": "part-036",
           "volume": 3,
           "english": "Not knowing what to do, she applied to me for advice.",
-          "japanese": "何をすべきかわからなかったので、彼女（ジェーン）は私に助言を求めました。"
+          "japanese": "何をすべきかわからなかったので、彼女（ジェーン）は私に助言を求めました。",
+          "alternatives": [
+            "Not knowing what to do, Jane applied to me for advice."
+          ]
         },
         {
           "id": "part-037",
@@ -1183,8 +1195,13 @@
         {
           "id": "modal-013",
           "volume": 1,
-          "english": "She used to play the piano everyday when young.",
-          "japanese": "彼女は若い頃、毎日ピアノを弾いていました。"
+          "english": "She used to play the piano when young every day.",
+          "japanese": "彼女は若い頃、毎日ピアノを弾いていました。",
+          "alternatives": [
+            "She used to play the piano when she was young every day.",
+            "She used to play the piano every day when young.",
+            "She used to play the piano every day when she was young."
+          ]
         },
         {
           "id": "modal-014",
@@ -1195,8 +1212,8 @@
         {
           "id": "modal-015",
           "volume": 1,
-          "english": "She can swim with great speed.",
-          "japanese": "彼女はとても速く泳ぐことができます。"
+          "english": "She can swim with great haste.",
+          "japanese": "彼女は素早く泳ぐことができます。"
         },
         {
           "id": "modal-016",
@@ -1291,8 +1308,11 @@
         {
           "id": "modal-031",
           "volume": 3,
-          "english": "You should get some rest.",
-          "japanese": "あなたは少し休んだほうがいいです。"
+          "english": "You should take some rest.",
+          "japanese": "あなたは少し休んだほうがいいです。",
+          "alternatives": [
+            "You should get some rest."
+          ]
         },
         {
           "id": "modal-032",
@@ -1597,14 +1617,17 @@
         {
           "id": "katei-010",
           "volume": 1,
-          "english": "I wish I had known at that time so I could have gotten another.",
-          "japanese": "そのとき知っていたらなぁ、そうなら別のものを手に入れられたのに。"
+          "english": "I wish I had known at that time, so I could have got another.",
+          "japanese": "そのとき知っていたらなぁ、そうなら別のものを手に入れられたのに。",
+          "alternatives": [
+            "I wish I had known at that time so I could have gotten another."
+          ]
         },
         {
           "id": "katei-011",
           "volume": 1,
-          "english": "I wish I had studied English harder.",
-          "japanese": "もっと一生懸命英語を勉強していればなぁ。"
+          "english": "I wish I could have studied English harder.",
+          "japanese": "もっと一生懸命英語を勉強できていればなぁ。"
         },
         {
           "id": "katei-012",
@@ -1723,7 +1746,7 @@
         {
           "id": "rel1-003",
           "volume": 1,
-          "english": "The advertisement we saw on the site was looking for bands for the festival.",
+          "english": "The advertisement we saw at the site was looking for bands for the festival.",
           "japanese": "私たちがサイトで見た広告は、フェスティバル用のバンドを探していました。"
         },
         {
@@ -1753,8 +1776,11 @@
         {
           "id": "rel1-008",
           "volume": 1,
-          "english": "The man whom I believed to be my best friend deceived me.",
-          "japanese": "私の親友だと思っていた男が私を騙しました。"
+          "english": "The man whom I believed my best friend deceived me.",
+          "japanese": "私の親友だと思っていた男が私を騙しました。",
+          "alternatives": [
+            "The man whom I believed to be my best friend deceived me."
+          ]
         },
         {
           "id": "rel1-009",
@@ -1969,185 +1995,199 @@
         {
           "id": "rel2-013",
           "volume": 1,
-          "english": "This is the reason why I don’t agree with you.",
-          "japanese": "これが私があなたに同意しない理由です。"
+          "english": "This is the reason I don’t agree with you.",
+          "japanese": "これが私があなたに同意しない理由です。",
+          "alternatives": [
+            "This is the reason why I don’t agree with you."
+          ]
         },
         {
           "id": "rel2-014",
           "volume": 1,
-          "english": "He told me how he solved the problem.",
-          "japanese": "彼はその問題をどのように解決したかを私に教えてくれました。"
+          "english": "He told me the way he solved the problem.",
+          "japanese": "彼はその問題をどのように解決したかを私に教えてくれました。",
+          "hint": "the wayを使って"
         },
         {
           "id": "rel2-015",
           "volume": 1,
+          "english": "He told me how he solved the problem.",
+          "japanese": "彼はその問題をどのように解決したかを私に教えてくれました。",
+          "hint": "howを使って"
+        },
+        {
+          "id": "rel2-016",
+          "volume": 2,
           "english": "The book that I bought, which you recommended, was fascinating.",
           "japanese": "私が買った、あなたが勧めた本はとても面白かったです。"
         },
         {
-          "id": "rel2-016",
+          "id": "rel2-017",
           "volume": 2,
           "english": "The man who lives next door, whom you met at the party, is a famous writer.",
           "japanese": "隣に住む、パーティーであなたが会った男性は有名な作家です。"
         },
         {
-          "id": "rel2-017",
+          "id": "rel2-018",
           "volume": 2,
           "english": "This is the place, where I first met her, which I will never forget.",
           "japanese": "ここは、私が彼女に初めて会った、決して忘れられない場所です。"
         },
         {
-          "id": "rel2-018",
+          "id": "rel2-019",
           "volume": 2,
-          "english": "That was the moment, when he decided to quit the job, which changed his life.",
-          "japanese": "あれは、彼が仕事を辞める決断をし、その後の人生を変えた瞬間でした。"
+          "english": "That was the moment when he decided to quit the job that changed his life.",
+          "japanese": "あれが、彼が自分の人生を変えた仕事を辞める決心をした瞬間でした。"
         },
         {
-          "id": "rel2-019",
+          "id": "rel2-020",
           "volume": 2,
           "english": "The car that he bought, which was very expensive, broke down after a month.",
           "japanese": "彼が買った車、そしてそれは非常に高価でしたが、1か月後に故障しました。"
         },
         {
-          "id": "rel2-020",
+          "id": "rel2-021",
           "volume": 2,
           "english": "The house where they lived, which was built over 50 years ago, is being renovated.",
           "japanese": "彼らが住んでいた家、50年以上前に建てられたもので、現在改修中です。"
         },
         {
-          "id": "rel2-021",
+          "id": "rel2-022",
           "volume": 2,
           "english": "The movie that she directed, which won several awards, is being released worldwide.",
           "japanese": "彼女が監督した映画で、いくつかの賞を受賞したものが世界中で公開されています。"
         },
         {
-          "id": "rel2-022",
+          "id": "rel2-023",
           "volume": 2,
           "english": "Whoever says so is a swindler.",
           "japanese": "そう言う人は誰でも詐欺師です。"
         },
         {
-          "id": "rel2-023",
+          "id": "rel2-024",
           "volume": 2,
-          "english": "Anyone who says so is a swindler.",
-          "japanese": "そう言う人は誰でも詐欺師です。"
+          "english": "Anyone that says so is a swindler.",
+          "japanese": "そう言う人は誰でも詐欺師です。",
+          "alternatives": [
+            "Anyone who says so is a swindler."
+          ]
         },
         {
-          "id": "rel2-024",
+          "id": "rel2-025",
           "volume": 2,
           "english": "Whoever may say so, it’s not true.",
           "japanese": "誰がそう言おうと、それは真実ではありません。"
         },
         {
-          "id": "rel2-025",
+          "id": "rel2-026",
           "volume": 2,
           "english": "No matter who may say so, it’s not true.",
           "japanese": "誰がそう言おうと、それは真実ではありません。"
         },
         {
-          "id": "rel2-026",
+          "id": "rel2-027",
           "volume": 2,
           "english": "Whichever option is chosen will lead to success.",
           "japanese": "どちらの選択肢を選んでも成功につながります。"
         },
         {
-          "id": "rel2-027",
+          "id": "rel2-028",
           "volume": 2,
           "english": "Any option that is chosen will lead to success.",
           "japanese": "選ばれたどんな選択肢も成功につながります。"
         },
         {
-          "id": "rel2-028",
+          "id": "rel2-029",
           "volume": 2,
           "english": "Whichever path you may choose, it will shape your future.",
           "japanese": "たとえどの道を選んでも、それがあなたの未来を形作ります。"
         },
         {
-          "id": "rel2-029",
+          "id": "rel2-030",
           "volume": 2,
           "english": "No matter which path you may choose, it will shape your future.",
           "japanese": "たとえどの道を選ぼうとも、それがあなたの未来を形作ります。"
         },
         {
-          "id": "rel2-030",
+          "id": "rel2-031",
           "volume": 3,
           "english": "Whatever you do requires careful consideration.",
           "japanese": "あなたが何をするにしても、慎重な考慮が必要です。"
         },
         {
-          "id": "rel2-031",
+          "id": "rel2-032",
           "volume": 3,
           "english": "Anything that you do requires careful consideration.",
           "japanese": "あなたがすることは何でも、慎重に考える必要があります。"
         },
         {
-          "id": "rel2-032",
+          "id": "rel2-033",
           "volume": 3,
           "english": "Whatever idea you may suggest, they will reject it.",
           "japanese": "あなたがどんなアイデアを提案しても、彼らは拒否します。"
         },
         {
-          "id": "rel2-033",
+          "id": "rel2-034",
           "volume": 3,
           "english": "No matter what idea you may suggest, they will reject it.",
           "japanese": "どんなアイデアを提案しようと、彼らは拒否します。"
         },
         {
-          "id": "rel2-034",
+          "id": "rel2-035",
           "volume": 3,
           "english": "Wherever you go, I’ll follow you.",
           "japanese": "あなたがどこに行っても、私はついて行きます。"
         },
         {
-          "id": "rel2-035",
+          "id": "rel2-036",
           "volume": 3,
           "english": "Anywhere you go, I’ll follow you.",
           "japanese": "あなたが行くどこでも、私はついて行きます。"
         },
         {
-          "id": "rel2-036",
+          "id": "rel2-037",
           "volume": 3,
           "english": "Wherever he may hide, they will find him.",
           "japanese": "彼がどこに隠れても、彼らは彼を見つけ出します。"
         },
         {
-          "id": "rel2-037",
+          "id": "rel2-038",
           "volume": 3,
           "english": "No matter where he may hide, they will find him.",
           "japanese": "彼がどこに隠れても、彼らは彼を見つけ出します。"
         },
         {
-          "id": "rel2-038",
+          "id": "rel2-039",
           "volume": 3,
           "english": "Whenever you feel tired, take a break.",
           "japanese": "疲れたときは、休憩を取りなさい。"
         },
         {
-          "id": "rel2-039",
+          "id": "rel2-040",
           "volume": 3,
           "english": "Anytime you feel tired, take a break.",
           "japanese": "疲れたときはいつでも、休憩を取りなさい。"
         },
         {
-          "id": "rel2-040",
+          "id": "rel2-041",
           "volume": 3,
           "english": "Whenever you may come, you’re always welcome here.",
           "japanese": "たとえいつ来ようと、あなたはここで歓迎されます。"
         },
         {
-          "id": "rel2-041",
+          "id": "rel2-042",
           "volume": 3,
           "english": "No matter when you may come, you’re always welcome here.",
           "japanese": "いつ来ようとも、あなたはここで歓迎されます。"
         },
         {
-          "id": "rel2-042",
+          "id": "rel2-043",
           "volume": 3,
           "english": "However hard you may try, it won’t be easy to solve the problem.",
           "japanese": "どんなに頑張っても、その問題を解決するのは簡単ではありません。"
         },
         {
-          "id": "rel2-043",
+          "id": "rel2-044",
           "volume": 3,
           "english": "No matter how hard you may try, it won’t be easy to solve the problem.",
           "japanese": "どれだけ努力しても、その問題を解決するのは簡単ではありません。"
@@ -2257,8 +2297,11 @@
         {
           "id": "compare-017",
           "volume": 2,
-          "english": "He is taller than the rest of the boys in his class.",
-          "japanese": "彼はクラスの残りの少年たちよりも背が高いです。"
+          "english": "He is taller than the rest of the boys of his class.",
+          "japanese": "彼はクラスの残りの少年たちよりも背が高いです。",
+          "alternatives": [
+            "He is taller than the rest of the boys in his class."
+          ]
         },
         {
           "id": "compare-018",
@@ -2479,8 +2522,11 @@
         {
           "id": "compare-054",
           "volume": 5,
-          "english": "He is two years older than she.",
-          "japanese": "彼は彼女より2歳年上です。"
+          "english": "He is two years older than she is.",
+          "japanese": "彼は彼女より2歳年上です。",
+          "alternatives": [
+            "He is two years older than she."
+          ]
         },
         {
           "id": "compare-055",
@@ -2581,8 +2627,11 @@
         {
           "id": "neg-009",
           "volume": 1,
-          "english": "The story he told was not the whole story.",
-          "japanese": "彼が話したのは完全な話ではありませんでした。"
+          "english": "The story he told was not whole.",
+          "japanese": "彼が話したのは完全な話ではありませんでした。",
+          "alternatives": [
+            "The story he told was not the whole story."
+          ]
         },
         {
           "id": "neg-010",

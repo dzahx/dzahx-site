@@ -71,10 +71,13 @@ const contractions = {
 function norm(s) {
   return s.toLowerCase().replace(/[’‘]/g, "'").replace(/\bit's been\b/g, 'it has been').replace(/\b(?:it's|doesn't|didn't|won't|isn't|wasn't|hasn't|hadn't|he'll|he's|he'd)\b/g, m => contractions[m]).replace(/[.,!?;:]/g, '').trim().replace(/\s+/g, ' ');
 }
-function matches(s, a) {
-  let n = norm(s),
-    target = norm(a);
-  return n === target || norm(s.replace(/\bhe['’]s\b/gi, 'he has')) === target;
+function matches(s, question) {
+  const input = norm(s);
+  const expanded = norm(s.replace(/\bhe['’]s\b/gi, 'he has'));
+  return [question.answer, ...(question.alternatives || [])].some(answer => {
+    const target = norm(answer);
+    return input === target || expanded === target;
+  });
 }
 let queue = [],
   i = 0,
@@ -125,7 +128,7 @@ function speak(text, lang, done) {
   synth.speak(u);
 }
 function instruction(q = queue[i]) {
-  return q.japanese;
+  return q.hint ? q.japanese + '（' + q.hint + '）' : q.japanese;
 }
 function show() {
   cancel();
@@ -188,7 +191,7 @@ function check() {
   cancel();
   attempts++;
   const q = queue[i];
-  if (matches($('answer').value, q.answer)) {
+  if (matches($('answer').value, q)) {
     solved = true;
     $('feedback').className = 'good';
     $('feedback').textContent = 'Excellent! 正解です。';
@@ -292,7 +295,11 @@ $('mic').onclick = () => {
       for (let j = 0; j < ev.results.length; j++) {
         const result = ev.results[j];
         const choices = Array.from(result, x => x.transcript.trim());
-        const hit = ev.results.length === 1 && !committed ? choices.find(x => matches(x, queue[i].answer)) : null;
+        // Include speech already captured before a recognition restart.
+        const prefix = join(committed, [...finals, ...interims].join(' '));
+        const hit = j === ev.results.length - 1
+          ? choices.find(x => matches(join(prefix, x), queue[i]))
+          : null;
         (result.isFinal ? finals : interims).push(hit || choices[0]);
       }
       finalText = finals.join(' ');
