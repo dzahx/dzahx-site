@@ -563,7 +563,10 @@
           "id": "ger-017",
           "volume": 2,
           "english": "I cannot help feeling nervous about speaking.",
-          "japanese": "話すことについて緊張せずにはいられません。"
+          "japanese": "話すことについて緊張せずにはいられません。",
+          "alternatives": [
+            "I cannot help feeling nervous to speak."
+          ]
         },
         {
           "id": "ger-018",
@@ -3363,7 +3366,10 @@
           "id": "conj-050",
           "volume": 4,
           "english": "They asked me how many languages I could speak.",
-          "japanese": "彼らは私に何か国語話せるか尋ねた。"
+          "japanese": "彼らは私に何か国語話せるか尋ねた。",
+          "alternatives": [
+            "They asked me how many languages I could."
+          ]
         },
         {
           "id": "conj-051",
