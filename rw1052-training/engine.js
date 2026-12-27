@@ -397,3 +397,21 @@ $('mic').onclick = () => {
   launch();
 };
 if (!SR) $('mic').disabled = true;
+
+// Kindle links start a complete group or mode without requesting the microphone.
+function openBookRange() {
+  const params = new URLSearchParams(location.search);
+  if (params.getAll('mode').length !== 1 || params.getAll('group').length !== 1) return;
+  const type = new Map([['A','word'], ['B','sentence'], ['C','poly'], ['D','grammar']])
+    .get(params.get('mode').toUpperCase());
+  if (!type) return;
+  const group = params.get('group').toUpperCase();
+  const all = group === 'ALL';
+  if (!all && !banks[type].some(q => q.id.split('-')[0] === group)) return;
+  $('course').value = type;
+  showRanges();
+  $('range').value = type === 'poly' ? 'G27' : all ? 'all' : group;
+  updateList();
+  $('start').click();
+}
+openBookRange();
