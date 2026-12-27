@@ -244,6 +244,7 @@
 </style>
 </head>
 <body>
+<p style="padding:12px">四択は確認のため出題を保留しています。 <a href="./rw1217-training/">新しい学習アプリへ</a></p>
 <div class="wrap">
   <header>
     <h1>反意語・語法 Web Test</h1>
@@ -451,6 +452,8 @@ function makeQuestions(baseItems=null) {
 }
 
 function startQuiz(baseItems=null) {
+  alert("選択肢の意味的一意性を確認するまで出題を保留しています。新しい学習アプリをご利用ください。");
+  return;
   clearInterval(state.timerId);
   state.questions = makeQuestions(baseItems);
   state.current = 0;

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RW1217 | DzahX</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101827;color:#eef4ff;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:24px}h1{color:#7cbaff;margin:0;font-size:36px}small{color:#aabbd0}section{background:#1c293c;border:1px solid #34465f;border-radius:16px;padding:20px;margin:16px 0}label{display:block;margin:10px 0 5px}button,select,input{font:inherit;border-radius:9px;padding:12px;border:1px solid #526580;background:#25364d;color:white}button{cursor:pointer;margin:4px}button:disabled{opacity:.4;cursor:default}button.primary{background:#1768b5;border-color:#5aabff}input{width:100%;margin:10px 0}select{max-width:100%}#prompt{font-size:26px;font-weight:bold;color:#9bceff}.passiveSuffix{color:#ff9a9a}#base{font-size:23px}#feedback{min-height:2em;white-space:pre-wrap}progress{width:100%;accent-color:#65adff}#mic{font-size:20px;padding:16px 24px} .good{color:#83e6b1}.bad{color:#ffd08a} [hidden]{display:none!important}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a9d4ff} 
+textarea{display:block;resize:vertical;width:100%;font:inherit;font-size:18px;line-height:1.5;padding:12px;margin:10px 0;border:1px solid #526580;border-radius:9px;background:#25364d;color:white}
+summary{cursor:pointer;color:#9bceff}li{padding:12px 0;border-bottom:1px solid #34465f}li div{margin-top:5px;color:#cad9ed}
+#prompt{font-size:clamp(20px,4vw,26px);line-height:1.5}
+#quiz,#result{scroll-margin:10px;overflow-wrap:anywhere}
+@media(max-width:540px){main{padding:12px}section{padding:14px}h1{font-size:30px}button{margin:4px 2px}#mic{padding:12px;font-size:17px}select{width:100%}ol{padding-left:24px}}
+
+body{background:linear-gradient(150deg,#132440,#101827 45%) fixed;min-height:100vh}
+header small:first-child{letter-spacing:.16em;font-weight:600;font-size:11px;color:#8bc4ff}
+h1{line-height:1.18;margin:5px 0 8px}section{box-shadow:0 10px 24px #0001}
+.config{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;align-items:center}
+.config label{margin:0;font-size:14px}.config label[for=course],#course{grid-column:1/-1}
+.config select{width:100%;min-width:0}
+#course{color:#a8d6ff;font-weight:bold}#start{grid-column:1/-1;margin:4px 0 0;font-weight:bold}
+#loading{grid-column:1/-1}#hint{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+#hint span{background:#112036;color:#bed9f7;border:1px solid #385578;padding:6px 10px;border-radius:8px;font-size:14px}
+#progressText{font-weight:700;letter-spacing:.08em;font-size:13px;color:#9bceff}
+#feedback{margin:12px 0 0;line-height:1.55}#prompt{white-space:pre-line}
+.buttons{display:flex;gap:8px}.buttons button{flex:1 0 auto;margin:0}
+#result button{max-width:100%;margin:0}#details{max-height:38vh;overflow:auto;margin:12px 0}
+button:not(:disabled):hover{border-color:#9bceff;filter:brightness(1.1)}
+small{line-height:1.65}textarea{min-height:52px}li{overflow-wrap:anywhere}
+@media(max-width:540px){.config{gap:10px 6px}.config label:not([for]){grid-column:1/-1}
+.buttons{gap:5px;flex-wrap:wrap}.buttons button{font-size:14px;padding:12px 5px}
+#mic{font-size:16px}#hint span{padding:5px 7px}#quiz p{margin:10px 0}}
+#range,.config label[for=range]{grid-column:1/-1}
+.config{grid-template-columns:repeat(2,minmax(0,1fr))}
+.config select{font-size:16px;text-overflow:ellipsis}
+#feedback{font-size:17px;line-height:1.65}
+#hint span{overflow-wrap:anywhere}
+@media(max-width:540px){.config{gap:7px}.config select{padding:9px 7px}#mic,#stop{min-height:48px}.buttons button{min-height:44px}#quiz{scroll-margin:4px}}
+a{color:#9bceff}.notice{font-size:.9rem;color:#c2d3e8;line-height:1.6}
+#progressText{letter-spacing:.05em;color:#aed3fc}#chapter{color:#91dbc8}
+#quiz{overflow-wrap:anywhere}.config #start,#guide,.config label[for=course],#course{grid-column:1/-1}
+#guide{color:#ade2d6;margin:0}#course{width:100%}#start{margin:8px 0 0}
+@media(max-width:540px){main{padding:14px}section{padding:14px}h1{font-size:30px}.config label{font-size:14px}}
+#media a{display:inline-block;margin:6px 12px 4px 0}#media p{margin:4px 0}</style>
+<link rel="icon" href="data:,">
+<main>
+<header>
+<small>DzahX ENGLISH LEARNING</small>
+<h1>RW1217</h1>
+<small>音声入力トレーニング　／　学習トレーニング ・ 2,503問・学習項目</small>
+<p class="notice">ブラウザの音声認識による文字列判定です。発音そのものを精密に評価する機能ではありません。</p>
+<a href="../rw1217-adj.html">RW1217 総合ページへ</a><p>本教材の音声入力機能は、ブラウザの音声認識機能を利用した学習補助機能です。発音そのものを精密に評価する機能ではありません。認識結果は発音、周囲の環境、端末等によって異なる場合があります。</p></header>
+<section class="config">
+<label for="course">学習モード</label>
+<select id="course">
+</select>
+<small id="guide"></small><label for="range">学習範囲</label>
+<select id="range"></select>
+<label for="order">出題順</label>
+<select id="order">
+<option value="normal">順番通り</option>
+<option value="random">ランダム</option>
+</select>
+<label>
+<input id="auto" type="checkbox" style="width:auto" checked> 正解後に自動で次へ</label>
+<label>
+<input id="voice" type="checkbox" style="width:auto" checked> 判定を英語で読む</label>
+<label for="accent">認識・読み上げ</label>
+<select id="accent"><option value="en-US">米国英語</option><option value="en-GB">英国英語</option></select>
+<button class="primary" id="start" disabled>学習を始める</button>
+<small role="status" id="loading">読み込み中…</small>
+</section>
+<section id="quiz" hidden>
+<div id="progressText">
+</div>
+<progress id="progress">
+</progress>
+<p>
+<small id="chapter">
+</small>
+</p>
+<div id="prompt">
+</div>
+<div id="hint"></div><div id="media" class="notice"></div>
+<p class="buttons">
+<button class="primary" id="mic">🎙 音声入力開始</button>
+<button id="stop" disabled>音声入力終了</button>
+</p>
+<small id="status" role="status">
+</small>
+<label for="answer">解答入力・認識結果の修正</label>
+<textarea id="answer" lang="en" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="English answer">
+</textarea>
+<div class="buttons"><button class="primary" id="check">判定</button>
+<button id="model">模範解答・音声</button>
+<button id="next">次の問題</button></div>
+<div id="self" hidden><button id="selfYes">自己採点　正解</button><button id="selfNo">要復習</button></div><p id="feedback" role="status" aria-live="polite">
+</p>
+</section>
+<section id="result" hidden>
+<h2>RESULT</h2>
+<p id="score">
+</p>
+<div id="details">
+</div>
+<button id="review">間違い・未正解の問題を復習</button>
+</section>
+<section>
+<small>音声入力終了後、認識結果を自由に修正して「判定」を押してください。ヒントの文字数は見出し語の英字数です。IPAは米国式の候補を含みます。単語は一回ずつ、連語は話し終えたら「音声入力終了」を押してください。音声認識は Chrome 推奨。HTTPS で利用し、マイクを許可してください。ブラウザの音声認識サービスに音声が送信される場合があります。判定は認識された文字列に基づきます。</small>
+</section>
+<section>
+<details id="list">
+<summary>学習一覧</summary>
+<ol id="pairs">
+</ol>
+</details>
+</section>
+</main>
+<script src="material.js"></script>
+<script src="engine.js"></script>
+</html>
