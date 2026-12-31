@@ -153,6 +153,13 @@ document.querySelectorAll("[data-group]").forEach(btn=>btn.addEventListener("cli
 showBtn.addEventListener("click",showAnswer);
 nextBtn.addEventListener("click",next);
 back.addEventListener("click",backToMenu);
+// Open only a group explicitly present in this checker's data.
+const groupParams=new URLSearchParams(location.search).getAll("group");
+if(groupParams.length===1 && Object.prototype.hasOwnProperty.call(DATA,groupParams[0])
+   && Array.isArray(DATA[groupParams[0]]) && DATA[groupParams[0]].length){
+  openGroup(groupParams[0]);
+}
+
 </script>
 </body>
 </html>
